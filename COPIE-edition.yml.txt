@@ -2,8 +2,10 @@ name: Édition du matin
 
 on:
   schedule:
-    - cron: '23 3 * * *'   # 4 h 23 l'hiver, 5 h 23 l'été
-    - cron: '41 5 * * *'   # deuxième essai, ignoré si l'édition existe déjà
+    # GitHub lance parfois ces tâches avec des heures de retard. On en prévoit donc beaucoup, dès la veille au soir :
+    # la première qui démarre après 4 h du matin prépare l'édition, les autres s'arrêtent aussitôt.
+    - cron: '7,37 17-23 * * *'
+    - cron: '7,37 0-8 * * *'
   push:
     branches: [main]
   workflow_dispatch:
@@ -23,7 +25,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  heure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.h.outputs.go }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: h
+        run: |
+          go=oui
+          if [ "${{ github.event_name }}" = schedule ]; then
+            h=$(TZ=Europe/Paris date +%-H); j=$(TZ=Europe/Paris date +%F)
+            if [ "$h" -lt 4 ] || [ -f "data/$j.json" ]; then go=non; fi
+          fi
+          echo "Édition à préparer : $go"; echo "go=$go" >> "$GITHUB_OUTPUT"
   edition:
+    needs: heure
+    if: needs.heure.outputs.go == 'oui'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment:

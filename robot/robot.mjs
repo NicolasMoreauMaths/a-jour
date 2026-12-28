@@ -16,6 +16,7 @@ await mkdir(DATA, { recursive: true });
 
 const deja = await json(jour + '.json');
 if (deja && !deja.exemple && !FORCE) { console.log(`L'édition du ${jour} existe déjà.`); process.exit(0); }
+if (!FORCE && +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date()) < 4) { console.log('Trop tôt : l\'édition se prépare après 4 h.'); process.exit(0); }
 
 // 1. Lire les flux
 const sante = [];
