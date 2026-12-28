@@ -1,8 +1,8 @@
 {
  "jour": "2026-12-28",
- "exemple": true,
- "redaction": "claude",
- "mot": "Se reposer fait partie du travail bien fait.",
+ "cree": "2026-12-28T00:42:29.274Z",
+ "redaction": "gemini-3.8-flash",
+ "mot": "Les copies ne se sauveront pas. Toi, tu peux.",
  "ville": {
   "nom": "L'Haÿ-les-Roses",
   "lat": 48.78,
@@ -10,327 +10,646 @@
  },
  "meteo": {
   "current": {
+   "time": "2026-12-28T01:30",
+   "interval": 900,
    "temperature_2m": 9.8,
-   "weather_code": 3,
+   "weather_code": 61,
    "is_day": 0
   },
   "hourly": {
+   "time": [
+    "2026-12-28T00:00",
+    "2026-12-28T01:00",
+    "2026-12-28T02:00",
+    "2026-12-28T03:00",
+    "2026-12-28T04:00",
+    "2026-12-28T05:00",
+    "2026-12-28T06:00",
+    "2026-12-28T07:00",
+    "2026-12-28T08:00",
+    "2026-12-28T09:00",
+    "2026-12-28T10:00",
+    "2026-12-28T11:00",
+    "2026-12-28T12:00",
+    "2026-12-28T13:00",
+    "2026-12-28T14:00",
+    "2026-12-28T15:00",
+    "2026-12-28T16:00",
+    "2026-12-28T17:00",
+    "2026-12-28T18:00",
+    "2026-12-28T19:00",
+    "2026-12-28T20:00",
+    "2026-12-28T21:00",
+    "2026-12-28T22:00",
+    "2026-12-28T23:00"
+   ],
    "precipitation_probability": [
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25,
-    25
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    0,
+    3,
+    0,
+    5,
+    15,
+    13,
+    5,
+    8,
+    0,
+    5,
+    5,
+    5
    ]
   },
   "daily": {
+   "time": [
+    "2026-12-28"
+   ],
    "weather_code": [
-    3
+    61
    ],
    "temperature_2m_max": [
-    11.9
+    12.1
    ],
    "temperature_2m_min": [
-    8
+    8.5
    ]
   }
  },
  "ecarte": {
-  "lourd": 5,
-  "sante": 1
+  "lourd": 25,
+  "sante": 27,
+  "bloque": 12
  },
- "flux": [],
+ "flux": [
+  {
+   "r": "france",
+   "nom": "Le Monde",
+   "n": 16
+  },
+  {
+   "r": "france",
+   "nom": "Google Actualités",
+   "n": 34
+  },
+  {
+   "r": "france",
+   "nom": "Le Figaro",
+   "n": 19
+  },
+  {
+   "r": "france",
+   "nom": "franceinfo",
+   "n": 29
+  },
+  {
+   "r": "france",
+   "nom": "20 Minutes",
+   "n": 30
+  },
+  {
+   "r": "education",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "education",
+   "nom": "Google Actualités",
+   "n": 40
+  },
+  {
+   "r": "education",
+   "nom": "Le Café pédagogique",
+   "n": 10
+  },
+  {
+   "r": "monde",
+   "nom": "France 24",
+   "n": 24
+  },
+  {
+   "r": "monde",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "RFI",
+   "n": 23
+  },
+  {
+   "r": "monde",
+   "nom": "Google Actualités",
+   "n": 100
+  },
+  {
+   "r": "usa",
+   "nom": "NPR",
+   "n": 10
+  },
+  {
+   "r": "usa",
+   "nom": "The New York Times",
+   "n": 20
+  },
+  {
+   "r": "usa",
+   "nom": "CBS News",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "RMC Sport",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "So Foot",
+   "n": 50
+  },
+  {
+   "r": "sport",
+   "nom": "franceinfo sport",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "jeux",
+   "nom": "JeuxVideo.com",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "Gamekult",
+   "n": 47
+  },
+  {
+   "r": "jeux",
+   "nom": "Google Actualités",
+   "n": 60
+  },
+  {
+   "r": "trends",
+   "nom": "Know Your Meme",
+   "n": 3
+  },
+  {
+   "r": "trends",
+   "nom": "Presse française",
+   "n": 8
+  },
+  {
+   "r": "trends",
+   "nom": "Presse US",
+   "n": 19
+  },
+  {
+   "r": "trends",
+   "nom": "Google Trends",
+   "n": 10
+  },
+  {
+   "r": "trends",
+   "nom": "L'ADN",
+   "n": 10
+  },
+  {
+   "r": "positif",
+   "nom": "Good News Network",
+   "n": 50
+  },
+  {
+   "r": "positif",
+   "nom": "Positive News",
+   "n": 0,
+   "erreur": "HTTP 403"
+  },
+  {
+   "r": "positif",
+   "nom": "Positivr",
+   "n": 30
+  },
+  {
+   "r": "savoir",
+   "nom": "Futura",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "Sciences et Avenir",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "CNRS Le Journal",
+   "n": 10
+  }
+ ],
  "items": [
   {
    "r": "france",
-   "titre": "Le BHV Marais a fermé définitivement ses portes",
-   "resume": "Le grand magasin parisien a baissé le rideau dimanche soir, deux semaines plus tôt que prévu. Il n'a pas trouvé de repreneur.",
-   "cle": "L'enseigne existait depuis 170 ans.",
+   "titre": "La marche citoyenne contre le racisme arrive ce dimanche dans les Yvelines",
+   "resume": "Partie de Marseille le 23 novembre, une marche citoyenne contre le racisme achève son périple ce dimanche à Trappes et à La Verrière. Cette mobilisation avait été initiée après l'assassinat de Pengo Bossio Wangi.",
+   "cle": "Les participants ont marché pendant plus d'un mois à travers le pays pour porter leur message.",
+   "echos": 2,
+   "lourd": true,
    "sources": [
     {
-     "nom": "Sortir à Paris",
-     "lien": "https://www.sortiraparis.com/actualites/a-paris/guides/220535-les-actualites-et-infos-de-ce-a-paris-et-en-ile-de-france"
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4272210-20261227-partie-marseille-plus-mois-marche-contre-racisme-doit-arriver-trappes-dimanche?at_medium=display&at_campaign=149"
     },
     {
      "nom": "Yahoo Actualités",
-     "lien": "https://fr.news.yahoo.com/l-info-jour-27-d%C3%A9cembre-060016623.html"
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RMnJSMlJjV0ZranduQ1RNY2ZhNnlpYVlnbjQzbGtxaVlnX3Nob1dzVFIyOVRfakU3dm9ZQWhnYXpqaHB6dDdEN2lwd1pLbkI4ZGJNRXVHbXlQUmZEanJnVGw3dnluNkdaaDktUmxRNUpYN2dYc3Bxa05n?oc=5"
     }
    ]
   },
   {
    "r": "france",
-   "titre": "Mistral AI confirme avoir été visé par une cyberattaque",
-   "resume": "L'entreprise française d'intelligence artificielle reconnaît des intrusions dans certains de ses espaces de travail.",
-   "cle": "Le même jour, France 2 signalait aussi que le site des amendes était à l'arrêt après une cyberattaque.",
+   "titre": "Fermeture définitive du grand magasin BHV après 170 ans d'existence",
+   "resume": "L'emblématique Bazar de l'Hôtel de Ville a fermé définitivement ses portes ce dimanche à Paris. En difficulté financière depuis plusieurs années, l'enseigne n'a pas trouvé de repreneur et a dû fermer plus tôt que prévu pour des raisons de sécurité.",
+   "cle": "Le rayon bricolage et la longue histoire du magasin en faisaient une véritable institution du commerce parisien.",
+   "echos": 2,
    "sources": [
     {
-     "nom": "franceinfo",
-     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/flash-actu/c-est-un-desastre-ca-me-brise-le-coeur-a-paris-le-bhv-a-vecu-son-dernier-jour-d-existence-20261227"
     },
     {
-     "nom": "JT de France 2",
-     "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/jt-de-20h-du-dimanche-27-decembre-2026_8322693.html"
-    }
-   ]
-  },
-  {
-   "r": "france",
-   "titre": "Présidentielle 2027 : deux candidats font parler d'eux",
-   "resume": "Dans La Tribune dimanche, 120 personnalités signent un texte de soutien à Dominique de Villepin. De son côté, Teddy Riner, candidat sans étiquette, tient son premier meeting en Guadeloupe.",
-   "cle": "",
-   "sources": [
-    {
-     "nom": "Yahoo Actualités",
-     "lien": "https://fr.news.yahoo.com/l-info-jour-27-d%C3%A9cembre-060016623.html"
-    }
-   ]
-  },
-  {
-   "r": "france",
-   "titre": "Partis de Marseille à pied, ils terminent leur marche contre le racisme",
-   "resume": "Les marcheurs étaient attendus dimanche soir à Trappes, après un peu plus d'un mois de route et 800 km parcourus.",
-   "cle": "",
-   "classe": "800 km en un peu plus d'un mois : combien de kilomètres par jour, environ ?",
-   "sources": [
-    {
      "nom": "franceinfo",
-     "lien": "https://www.franceinfo.fr/"
+     "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "Le Parisien",
+     "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPS2hJN3NoX1Z0LWFuOWJDOFNIcVpCalh4U2NFMENGdHo3TWljTnd6clNId1podXZjZXNibS1fRVV4TXpZNERLU2NGRVBsdWVfMWJEdnFZbEJmUG50ak1QdVhqOWd6emwtSTEydFhaQkJDOUphSnNtXzZveVdvZ25lZ1hiSFM2QjBoanVwbVR3RnBmZnV5cWgtTFcwbHp3Q1BqZko4OVdjVUprMFNZWndtdXB1cXZmSmstc1Q0TFVCVm16OTBEb3BmSGt2bHAtWUN5YjhrSThPZ2NIbUtFUmFVemJVbTlWM0Ewd0s5Qy1ocXE0UlJEcjdZcGZqZk9abllGcGRtQzNkR0pTTEhmbGRBaTRyWU1ESVM1d1I4aWZMUVlVblhkWk9RenlpVF9heHZERUdV?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Importation de fromages américains : le gouvernement souhaite une riposte européenne",
+   "resume": "Face à l'arrivée prochaine de camemberts et de bries fabriqués aux États-Unis, le gouvernement français appelle à une réponse concertée à l'échelle européenne. Les agriculteurs réclament de leur côté l'instauration de surtaxes.",
+   "cle": "Les producteurs français s'inquiètent de l'arrivée sur le marché de ces imitations de spécialités traditionnelles.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "BFM",
+     "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdEMyX0tjMVVGWnRSVTNUZjcwZFJJOTUxM25FZ3lraDhtZ0JpVUd4ak9Gc09SVzUxWTVuSnIzUmZ1TDJTOUdza0gweHZkdnhXTFJDangxZTBpSXFrTmNMVWZPOGdYLWNrWHdacV9UbFdwcjNQRElTbVhkbWVaU3czaXdXU1pjMDh4UEctdU9RcHduUjZDU1ZyaExsbjlVZFpkRVJNVC00SnptLUp6TERHVXROenFsc2lrQy1ZZWZwNW90dXlabEJSWUZpTk9xV0hYUmNiSHZBSTBqMGh3M0gtalRYZ2xvMHNnS3VfN19uZEwxVkdrVVI0djV2MDEzVFE5UDFGLXh4SUNoYlE5Yld4ZHhyYThrMlBPOXJWcTgyeUhQQWtKZ0ZRcFBQY1QtN3h5X1FWbjlBQ1Y3VWRJeWJTd0xYZnUzZw?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Livrets d'épargne réglementée : versement prochain des intérêts annuels",
+   "resume": "Les banques s'apprêtent à verser les intérêts annuels accumulés sur les livrets d'épargne comme le Livret A, le LDDS ou le LEP. Selon les établissements bancaires, les dates de versement s'échelonnent entre le 31 décembre et le 6 janvier.",
+   "cle": "Le calendrier exact du calcul et du crédit des gains dépend de chaque enseigne bancaire.",
+   "echos": 2,
+   "sources": [
+    {
+     "nom": "ladepeche.fr",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRDB5ZjdaVGVVc1JxRE5YM09QZGMwRUpLX0tUUERFTGFPTkg1cVI4alhvSjJJYjk4MG56V0plV2daMzVLMkJwZk9FRXg1emQzN3IxVXRiR1FPeUZGZHZEWkpoUElqdXBscWFoQ3dGWVFubElsTGlvLTVrdzJXZWNrLTRPajN4RWNPVkhqNmVrdjlsVGJUYlczZV9wM2ZsM3owZ2hBTmVWS0lXRFBfZjdyVlFaMDRhNG9OV2NXWjhLYUIwdkJHa000ZzhxUFliajYxNFY0azVGMG5PaFd1MG9KQ0ZFZGdYSUk?oc=5"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/economie/4272203-20261227-calendrier-banque-interets-annuels-epargne-2026?at_medium=display&at_campaign=149"
     }
    ]
   },
   {
    "r": "education",
-   "titre": "Vacances d'hiver : la zone C part en premier",
-   "resume": "Créteil, Montpellier, Paris, Toulouse et Versailles seront en congés du 6 au 22 février 2027. La zone A suit, puis la zone B.",
-   "cle": "",
+   "titre": "Concours enseignants à Mayotte : candidatures contrastées entre primaire et secondaire",
+   "resume": "Les chiffres des inscriptions aux concours d'enseignants pour l'académie de Mayotte montrent des dynamiques opposées. Le nombre de candidatures progresse pour les écoles primaires, mais enregistre une baisse pour le Capes local du second degré.",
+   "cle": "L'intérêt pour les carrières enseignantes dans le département présente des écarts notables selon le niveau scolaire visé.",
+   "echos": 1,
    "sources": [
     {
-     "nom": "L'Étudiant",
-     "lien": "https://www.letudiant.fr/lifestyle/vacances-scolaires-2026-2027-et-jours-feries-le-calendrier-devoile-avec-toutes-les-dates.html"
+     "nom": "Le Journal de Mayotte",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ3ZRUXVaVVptMkhXd01KV2FKVnFxUmc2bHhzdUZLaUVwdDd4dE03NTN6eUM2WGhSeFNJVDAxU1JZU3RoNlpHd3Rfd09jS1dhcGNyV2lKRWZBcGNpSExMNTVMcXZ6cW1FaW9SSmswNkFfNUxZcGVZUUk0cEhBZDFzZ19tOWR1Qlp6ckphcEpBQTl6TV96NlF4ZnpnVkkzSmZ6dUdlVzBOUGNhdEpTS01Mc0JBSjh6b1RlN19BbmdwV3dTTFgzWGJqSmIxby1GZTZF?oc=5"
     }
    ]
   },
   {
    "r": "monde",
-   "titre": "Serbie : le candidat des étudiants élu président",
-   "resume": "Radomir Saičić, professeur de chimie de 65 ans, l'emporte dès le premier tour avec 83,7 % des voix, selon l'observatoire électoral CRTA. La participation a été faible.",
-   "cle": "Le mouvement étudiant avait déjà gagné les législatives face au parti d'Aleksandar Vučić. Il tient maintenant aussi la présidence.",
+   "titre": "Élection présidentielle en Serbie : victoire revendiquée par le candidat étudiant Radomir Saicic",
+   "resume": "Le professeur de chimie Radomir Saicic, soutenu par la Liste étudiante, a remporté l'élection présidentielle serbe avec plus de 86 % des voix sur 83 % des bulletins dépouillés. Le scrutin s'est toutefois tenu dans un climat de forte abstention, la participation tournant autour de 30 %.",
+   "cle": "Ce résultat confirme la poussée du mouvement étudiant, qui avait déjà conquis la majorité au Parlement à l'automne.",
+   "classe": "Si la participation est de 30 % et que le vainqueur réunit 86 % des suffrages exprimés, quelle proportion de l'ensemble des inscrits a voté pour lui ?",
+   "echos": 12,
    "sources": [
     {
-     "nom": "Le Courrier des Balkans",
-     "lien": "https://www.courrierdesbalkans.fr/presidentielle-en-serbie-faible-participation-radomir-saicic-elu-avec-837-des-voix-104624/"
+     "nom": "Xinhua - french",
+     "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOckFzakhyQWtQeWo4TDlUWjRkaDRyOEJYQWFLUFV2QW5qQXJGclI3YnVRaWdWLXRwUmx6aVpOaUswZUVRQndRZDgwNXhiSW9zOFJ3Z3lNd042WWw1OUVYa3AxNWw1XzI0MWthVDYwNm5pS21ackE5YUhDd1dWWk03RTF3?oc=5"
     },
     {
-     "nom": "NPR",
-     "lien": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+     "nom": "Les Echos",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUFPSWc2Q05VeU53ckVsVkYyRHJnU3JWckpYLUpyMm5XeG8wWlR6YURDRXd3N3JZZjRiMXBXN1VoSTEwTXl5Y2hmc3JoUExhWFB1TGN0RkZ5My1IVlNxdWM0UUhIOEdhM082SG9xSS10S1FDUk1sYjNXOFVsMjNRLWNyWUdHcHJIcjZUNjQ3bEw1My1RbU1FeDJNcUgyOURfSUluak9XRVhFbTFxRjRPV09VbUJIVVc2Q0ZoaWtZQzM2MFlnci1aaA?oc=5"
+    },
+    {
+     "nom": "ARTE.tv",
+     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZV94UDdOVzY5WXFfMmJ2RHpZSWozemhrNHI2NnB2bjdBSEVPOEwydHJ2ZFhTVjViandIUHJoMkxzb3BUSnJKOFV0blNoaWR6eHNhRU5vMjU3VTRUaWxabFhocDhWRE85TDhvNy1FNmdFZTg?oc=5"
     }
    ]
   },
   {
    "r": "monde",
-   "titre": "Israël : manifestations contre le nouveau gouvernement Eisenkot",
-   "resume": "Des milliers de personnes ont manifesté à Tel-Aviv à l'appel de Benyamin Nétanyahou. Des rassemblements ont dégénéré, et le Premier ministre Gadi Eisenkot met en garde contre l'incitation à la violence.",
-   "cle": "Nétanyahou est désormais dans l'opposition. Selon NPR, ses alliés et lui présentent les citoyens palestiniens d'Israël comme une menace.",
+   "titre": "Finlande : l'enquête confirme l'interception d'un missile de croisière russe",
+   "resume": "L'enquête technique de la police finlandaise a établi que l'engin abattu le 23 décembre était bien un missile de croisière russe Kh-101 armé d'explosifs. Le projectile avait franchi la frontière avant d'être traqué pendant 35 minutes par des avions de chasse puis abattu à Pyhäjärvi.",
+   "cle": "Cette confirmation officielle marque une violation directe de l'espace aérien d'un pays nordique par un armement lourd.",
+   "echos": 3,
    "sources": [
     {
-     "nom": "NPR",
-     "lien": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html"
     },
     {
      "nom": "franceinfo",
-     "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/le-fil-info-apres-midi/le-fil-info-apres-midi-du-dimanche-27-decembre-2026_8343113.html"
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/monde/4272219-20261227-engin-volant-abattu-finlande-enquete-confirme-agit-bien-missile-russe?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Israël : violents affrontements lors d'une manifestation de partisans de Benyamin Netanyahou",
+   "resume": "Des rassemblements de sympathisants radicaux de l'ancien Premier ministre Benyamin Netanyahou ont viré à l'émeute samedi à Tel-Aviv. Les manifestants s'en sont pris physiquement aux forces de police ainsi qu'à des journalistes présents sur place.",
+   "cle": "Les prises de parole récentes de l'ancien chef de gouvernement ont contribué à radicaliser ses soutiens dans la rue.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-%5Bmonde%5D"
     }
    ]
   },
   {
    "r": "usa",
-   "titre": "Le président américain choisira le patron du droit d'auteur",
-   "resume": "La nomination à la tête du Copyright Office revient désormais à la présidence. Des connaisseurs de l'institution craignent qu'elle devienne partisane.",
-   "cle": "Le sujet est sensible : des affaires opposent en ce moment droit d'auteur et intelligence artificielle.",
+   "titre": "États-Unis : des parlementaires mettent en garde contre une intervention à Cuba",
+   "resume": "Des élus démocrates et républicains préviennent l'administration de Donald Trump contre toute action armée à Cuba sans l'accord préalable du Congrès. Le débat s'envenime alors qu'une vingtaine d'avions ravitailleurs américains ont été redéployés en Floride.",
+   "cle": "Les membres du Congrès rappellent qu'une offensive militaire sans vote préalable serait jugée anticonstitutionnelle.",
+   "echos": 3,
    "sources": [
     {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+    },
+    {
+     "nom": "The New York Times",
+     "lien": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
+    },
+    {
      "nom": "NPR",
-     "lien": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+     "lien": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
     }
    ]
   },
   {
    "r": "usa",
-   "titre": "Une tempête menace les retours de Noël sur la côte Est",
-   "resume": "Un « nor'easter », une tempête côtière typique du nord-est des États-Unis, pourrait perturber les trajets de millions de voyageurs.",
-   "cle": "",
+   "titre": "États-Unis : Donald Trump refuse de promulguer une loi sur les semi-conducteurs",
+   "resume": "Le président Donald Trump a fait savoir qu'il ne signerait pas la proposition de loi consacrée aux puces électroniques d'intelligence artificielle. Le texte avait pourtant obtenu une écrasante majorité bipartisane lors de son vote au Congrès.",
+   "cle": "En raison de l'ampleur du soutien parlementaire, le texte devrait devenir effectif même sans la signature de l'exécutif.",
+   "echos": 2,
    "sources": [
     {
-     "nom": "NPR",
-     "lien": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
-    }
-   ]
-  },
-  {
-   "r": "sport",
-   "foot": true,
-   "titre": "Arsenal accroché à Crystal Palace, 1-1",
-   "resume": "Le leader de la Premier League perd deux points à Selhurst Park. Manchester City, vainqueur 2-1 à Newcastle la veille grâce à Haaland et Doku, revient à quatre points.",
-   "cle": "",
-   "sources": [
-    {
-     "nom": "Eurosport",
-     "lien": "https://www.eurosport.fr/football/premier-league/calendrier-resultats.shtml"
+     "nom": "The New York Times",
+     "lien": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
     },
     {
-     "nom": "Vietnam.vn",
-     "lien": "https://www.vietnam.vn/fr/lich-thi-dau-bong-da-hom-nay-27-12-mu-arsenal-va-al-nassr-xuat-tran"
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
     }
    ]
   },
   {
    "r": "sport",
+   "titre": "Premier League : Manchester City domine Newcastle malgré une bévue de son gardien",
+   "resume": "Le club mancunien de Manchester City s'est imposé 2-1 sur la pelouse de Newcastle lors du Boxing Day. Malgré la victoire, l'entraîneur Enzo Maresca a indiqué qu'il songeait à donner du repos au gardien italien Gianluigi Donnarumma après une nouvelle bourde.",
+   "cle": "Le portier titulaire de City traverse un passage compliqué et se retrouve sous le feu des critiques anglaises.",
+   "echos": 4,
    "foot": true,
-   "titre": "Triplé de João Pedro, Chelsea gagne à Coventry",
-   "resume": "Chelsea s'impose 3-1. L'attaquant brésilien marque trois fois avant de sortir touché. Manchester United bat Nottingham Forest 2-0.",
-   "cle": "",
    "sources": [
     {
-     "nom": "Dongqiudi",
-     "lien": "https://m.dongqiudi.com/fr/boxing-day-2026"
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city-maresca-reflechit-a-donner-du-repos-a-donnarumma-apres-sa-bourde-contre-newcastle_AV-202612270036.html"
     },
     {
-     "nom": "Eurosport",
-     "lien": "https://www.eurosport.fr/football/premier-league/calendrier-resultats.shtml"
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/newcastle-manchester-city-apres-la-boulette-de-gianluigi-donnarumma-enzo-maresca-envisage-de-mettre-litalien-sur-le-banc"
+    },
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html#xtor=RSS-3-%5Bsports%5D"
     }
    ]
   },
   {
    "r": "sport",
-   "titre": "Top 14 : Pau reste devant, Bordeaux déroule",
-   "resume": "La Section Paloise bat Clermont 30-26. Bordeaux-Bègles gagne largement à Castres, 45-17, et le Stade Français s'impose 39-37 chez le Racing 92.",
-   "cle": "",
+   "titre": "Premier League : Arsenal cale contre la lanterne rouge Crystal Palace",
+   "resume": "L'équipe londonienne d'Arsenal n'a pas réussi à s'imposer sur le terrain de Crystal Palace, dernier du championnat d'Angleterre. Ce faux pas inattendu des joueurs de Mikel Arteta resserre les écarts en tête du classement.",
+   "cle": "Cette contre-performance des Gunners relance totalement la course au titre au profit direct de leurs poursuivants.",
+   "echos": 2,
+   "foot": true,
    "sources": [
     {
-     "nom": "LNR",
-     "lien": "https://top14.lnr.fr/calendrier-et-resultats"
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGZ2YnE4SDl5TWYzMUxWdEE2Yk9vQzBGdE1XRTcwUUhadi1INE9hcEJMMkZvWnVxVlhfWFdSWVR5eDdhblY4RDdncnFaN05MLUhRazc5R001LUctcXp6QXpEcjV1T21pdGVaeV9zb1NRNUZNVThWNE96eFFnam5MS21Bc09wX0JfamF3aWRFVHZHbUxrWmdGdC1wZF9sMTlKS3FBcXpPS0l5SU1YRVFqWU8wT0hBWWU1NldzMjA4UjNfQ3NLczNGS2pR?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/premier-league-arsenal-concede-le-nul-a-palace-et-cede-du-terrain"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRDE1VFNHYVJBUG1ua1hLZUs0VFV1NWJfVTRzcUo2M20tU3ZqWGRmajJKczlXdzZoZ2VqQmJodU9GeXQ3b1Rxa0tIbkdmRXFuYlRacUlqRDZyc0s3UHNnaEN4STRhbncwcGxHaU5kYWhHbThGbkh5T2N1M0JQYkpKWjVkTmZaSUsxaHRGSXFMMGNQRGlyRTFjdm1hbzVlcEJZcHNsOFBJenBFV2pOclFrdWxSamlEZnNxekdxVE1vZGhFX1VQVGZhVERwc2xGUC1iVVJuSFA5aWkwQlFpd05pUFBqekE3dFFTbl9vdUc3akh0MU9OWXNCWHkxdi1JSEx3WUgtdjlqYw?oc=5"
     }
    ]
   },
   {
    "r": "sport",
-   "titre": "Gabby Williams dans le top 5 des sportifs français de 2026",
-   "resume": "Eurosport classe la basketteuse à la 5e place, devant Léon Marchand. Elle a été MVP des finales WNBA cette année.",
-   "cle": "La suite du classement est dévoilée jour après jour.",
+   "titre": "Premier League : Manchester United retrouve le succès face à Nottingham Forest",
+   "resume": "Manchester United a pris le dessus sur Nottingham Forest grâce à une réalisation de Marcus Rashford qui a permis de faire le break. Craignant la contestation de leurs supporters, les joueurs mancuniens s'étaient rendus au stade individuellement quatre heures avant la rencontre.",
+   "cle": "L'entraîneur Mauricio Pochettino a profité de ce résultat pour affirmer qu'un départ de Rashford n'était pas d'actualité.",
+   "echos": 3,
+   "foot": true,
    "sources": [
     {
-     "nom": "Eurosport",
-     "lien": "https://www.eurosport.fr/omnisport/athletes-francais-de-lannee-2026-a-la-5e-place-gabby-williams-une-annee-de-reine_sto23365839/story.shtml"
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3huYkNmaVJ2Y0J5dUZpQnRBVlRxRDRPSlZpc2diVkk5ZW94Qk5QbXJIaFhIR2RySTRCVjNSSndXYmpfaFZfd0Z3eFdPWjcwQ0tQYmVEem5vT2p1V2txVE1YOG5KR2lfZmp3di0wYm1pTzcwMzFWMFgtZlRneWVMZng4WEVGZVJnZGJJanJuM1hmXzR2ZGNZX2hlcm0xOV8xbEtpYnkyV25taGJDS05xSlpmRzZOT0pIdjhMZXNrSzRVSDNmYTBRcE85MnFycTFOM3c?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/angleterre-les-supporters-de-manchester-united-appellent-au-boycott-avant-le-match-contre-nottingham-forest"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/manchester-united_DN-201307070186.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Basket NBA : entorse à la cheville pour le Français Victor Wembanyama",
+   "resume": "L'équipe des San Antonio Spurs a annoncé que son pivot français Victor Wembanyama souffrait d'une entorse à la cheville gauche. La blessure est survenue lors de la rencontre de Noël disputée face aux New York Knicks.",
+   "cle": "Cette blessure a privé l'international français du match suivant contre les Atlanta Hawks.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-annoncent-que-victor-wembanyama-souffre-d-une-entorse-de-la-cheville_8345861.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "nom": "RFI",
+     "lien": "https://www.rfi.fr/en/sports/20261227-spurs-wembanyama-out-for-hawks-clash-with-left-ankle-sprain"
     }
    ]
   },
   {
    "r": "jeux",
-   "titre": "Fin janvier chargée : Until Dawn 2 et Metroid Ravenous le même jour",
-   "resume": "Les deux jeux sont annoncés pour le 28 janvier 2027. Until Dawn 2 sort sur PS5, Metroid Ravenous sur Switch 2.",
-   "cle": "Witchbrook et Tropico 7 sont attendus à la même date.",
+   "titre": "Le jeu vidéo « Ever Fables » annoncé sur consoles et sur PC",
+   "resume": "Le studio NorthStar Games a officiellement levé le voile sur Ever Fables, un jeu narratif à l'ambiance de conte sombre. Le projet a été annoncé sur PlayStation 5, Xbox Series, PC ainsi que sur la future Switch 2 de Nintendo.",
+   "cle": "Cette annonce enrichit la liste encore restreinte des titres d'éditeurs tiers prévus pour la prochaine machine de Nintendo.",
+   "echos": 1,
    "sources": [
     {
-     "nom": "Wikipédia",
-     "lien": "https://fr.wikipedia.org/wiki/2027_en_jeu_vid%C3%A9o"
-    },
-    {
-     "nom": "Superpouvoir",
-     "lien": "https://www.superpouvoir.com/sorties-jeux-video-2027/"
+     "nom": "big-n.fr",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUp4R2dzZ0ZOcnFOaWgtNTJiVDE5NlE0YVQ0RTM1ZjVKRUIxTEUwcm9MVGVQUGM5RHhfcGcwUVZuejdKcW9XOXowY3ZwQm1VSDZIaXFHWXlpRHE5MV92akswdF96T3pWamRBWVNjWnJBOWpKaDRUNmN1T1A1bUhuT1hmblhObnc?oc=5"
     }
    ]
   },
   {
    "r": "trends",
-   "titre": "La danse « Tsundere Hmph »",
-   "resume": "On croise les bras, on tourne la tête, l'air vexé. Le geste vient des « tsundere », ces personnages d'anime qui cachent leur affection derrière la mauvaise humeur. Tout serait parti d'une vidéo de lapin qui danse, vue plus de 10 millions de fois.",
-   "cle": "En classe : si un élève croise les bras en se détournant d'un coup sec, il ne boude peut-être pas.",
+   "titre": "Le mème « 6-7 » envahit les décomptes pour le Nouvel An",
+   "resume": "Une plaisanterie virale repose sur le passage de l'année 2026 à 2027 en jouant sur la séquence des chiffres 6 et 7. Cette tendance humoristique très partagée ne fonctionne que jusqu'au premier janvier.",
+   "cle": "En classe, certains élèves répètent l'enchaînement « six, sept » pour ponctuer des phrases ou faire référence à la nouvelle année.",
+   "echos": 1,
    "sources": [
     {
-     "nom": "Fast Company",
-     "lien": "https://fastcompany.com/91655085/what-is-tsundere-hmph-inside-the-bizarre-trend-taking-over-tiktok"
+     "nom": "stupidDOPE",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBib0dfVFZaaXdBSVJmUXJWcERzTExDQWhhQUd6VW5palN5ZE10cXRFck43NmNjVXpaVXhvQk52Ukx3VGNqcktQUGRoWmdVMkJjVGJCamllMTNpeVk3N1d0ZDFRRTJxclRmdlhvWTRpY0o?oc=5"
     }
    ]
   },
   {
    "r": "trends",
-   "titre": "« 2026 est le nouveau 2016 »",
-   "resume": "TikTok en a fait sa tendance mondiale numéro un de l'année. Côté musique, c'est « hate that i made you love me » d'Ariana Grande qui termine en tête.",
-   "cle": "",
+   "titre": "Les listes d'expressions « brain rot » deviennent virales sur TikTok",
+   "resume": "Des compilations vidéo recensent et tournent en dérision le vocabulaire propre à Internet qui sature les fils d'actualité. Les internautes s'amusent à accumuler ces termes d'argot en ligne pour illustrer l'effet de ces formules répétitives.",
+   "cle": "Les ados enchaînent souvent ces mots incongrus entre eux dans la cour ou en classe pour imiter le ton des vidéos du moment.",
+   "echos": 1,
    "sources": [
     {
-     "nom": "J'ai un pote dans la com",
-     "lien": "https://jai-un-pote-dans-la.com/tiktok-devoile-tendances-moments-marque-2026/"
+     "nom": "Dexerto",
+     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQmZGSUZPQ1IxclE4cjI5dzBIRy1yMXlGeWtOdy1peUpPeGl4ajZWeEJZNjhMVTRCbWpjU19jMXBoc1l1OUJoYzFLeURxc2JaZk81XzNidEt4Yi1Bd3gwZ3dGVnZxc2daMGh0bVFPeUQzUjVUdkR1UWJDdFlGcVZfdGZvMThQak5uRjhhSEt4bk1ZRWc?oc=5"
     }
    ]
   },
   {
    "r": "trends",
-   "titre": "« Six seven » fait toujours partie de l'argot de l'année",
-   "resume": "L'expression ne veut rien dire, et c'est tout le principe. Elle vient d'une chanson de Skrilla, puis a explosé avec la vidéo d'un garçon surexcité pendant un match de basket.",
-   "cle": "En classe : attention aux exercices dont la réponse est 67.",
+   "titre": "Une réplique culte de Squid Game transformée en format viral",
+   "resume": "Un passage marquant de la deuxième saison de la série coréenne Squid Game, où le personnage central s'écrie avoir déjà joué à ces épreuves, est massivement réutilisé. Cet extrait sonore sert à illustrer l'impression d'anticiper un piège ou une situation déjà vécue.",
+   "cle": "Un collégien peut lâcher la phrase dramatique au moment où le professeur distribue un contrôle ou annonce un exercice familier.",
+   "echos": 1,
    "sources": [
     {
-     "nom": "Euronews",
-     "lien": "https://fr.euronews.com/2026/09/28/de-chud-a-bop-les-termes-dargot-gen-alpha-les-plus-recherches-en-2026-a-ce-jour"
+     "nom": "Know Your Meme",
+     "lien": "https://knowyourmeme.com/memes/ive-played-these-games-before"
     }
    ]
   },
   {
    "r": "positif",
-   "titre": "On a retrouvé le sol de l'école où enseignait Aristote",
-   "resume": "À Mieza, dans le nord de la Grèce, des archéologues ont mis au jour une mosaïque faite de milliers de galets. Elle a environ 2 500 ans et ornait une salle de l'école royale où le philosophe donnait ses cours.",
-   "cle": "",
+   "titre": "Los Angeles récupère des milliards de gallons d'eau après les tempêtes",
+   "resume": "La ville de Los Angeles a réussi à capter et stocker 3,3 milliards de gallons d'eaux pluviales au cours des fortes pluies de décembre. Ce volume représente l'équivalent de plus de 5 000 piscines olympiques et permet de subvenir aux besoins annuels de nombreux habitants.",
+   "cle": "Ces bassins de rétention prouvent l'utilité des aménagements urbains pour transformer des intempéries violentes en ressources durables.",
+   "classe": "Si 3,3 milliards de gallons d'eau représentent 5 000 piscines olympiques, quel volume moyen en gallons contient une de ces piscines ?",
+   "echos": 1,
    "sources": [
     {
      "nom": "Good News Network",
-     "lien": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
+     "lien": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"
     }
    ]
   },
   {
    "r": "savoir",
-   "titre": "N'importe quel Rubik's Cube se résout en 20 mouvements au plus",
-   "resume": "Il a plus de 43 milliards de milliards de positions. En 2010, des chercheurs ont prouvé, avec l'aide d'ordinateurs de Google, que 20 mouvements suffisent toujours.",
-   "cle": "",
+   "titre": "Des astronomes élucident le ciel nocturne peint dans « La Nuit étoilée »",
+   "resume": "Des astronomes sud-coréens ont reconstitué la position exacte des astres visibles depuis Saint-Rémy-de-Provence à la fin du XIXe siècle. Leurs résultats indiquent que la célèbre toile peinte par Vincent Van Gogh dépeindrait le ciel observé à l'aube d'un matin de juillet 1889.",
+   "cle": "La confrontation des calculs astronomiques avec les archives médicales de l'artiste permet de dater avec précision l'inspiration de l'œuvre.",
+   "echos": 1,
    "sources": [
     {
-     "nom": "Wikipédia",
-     "lien": "https://fr.wikipedia.org/w/index.php?search=Nombre%20de%20Dieu%20Rubik's%20Cube"
+     "nom": "Sciences et Avenir",
+     "lien": "https://www.sciencesetavenir.fr/espace/et-si-van-gogh-avait-peint-une-aube-etoilee_196968?xtor=RSS-9"
     }
    ]
   }
  ],
  "reserve": [
   {
-   "r": "sport",
-   "foot": true,
-   "titre": "La Ligue 1 reprend ce week-end",
-   "resume": "Le championnat est en pause pour les fêtes. Les matchs reprennent les 2 et 3 janvier.",
-   "cle": "",
+   "r": "france",
+   "titre": "Plan d'épargne retraite : entrée en vigueur d'un nouveau cas de déblocage",
+   "resume": "Une nouvelle possibilité de déblocage anticipé des fonds placés sur un plan d'épargne retraite entre officiellement en vigueur. Cette mesure apporte un motif supplémentaire pour récupérer son épargne avant le terme prévu.",
+   "cle": "Les sommes versées sur ces plans sont d'ordinaire immobilisées jusqu'à la fin de la vie active.",
+   "echos": 1,
    "sources": [
     {
-     "nom": "Sportsbetting",
-     "lien": "https://sportsbettingfr.com/programme-sport-noel-2026-fetes/"
+     "nom": "Orange Actualités",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdTBSWk4zQlpOc3VFR0JsRUdwLURKM0VRdTZ2VmdfY2dWUWNWNThKcTVMNERhaWFLMTNNTXVyTXBOTFlpWnlqQXBOQU1acnlxRC0wT2hEbUowMVhvbHgwaUo4Zm5wWWdxOWpXcUR2YW5XX1BfODRkTi1VSDZiaTVQQVVsRUIyYUg2cmdWTVFjZlFGWUhpTXBDZ3VOZlNkSkczTE5zZ2F5MXlZQTRDTnlmYllxZVp1d1V1SVNaTGtuMks0Qm9PRXN5MFJyMVo2bUFscGM1LWpDV1hsZ1FURWJVX3p2SWRzZw?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Cyclisme : le coureur Kevin Geniets agressé lors d'un entraînement sur route",
+   "resume": "Le cycliste luxembourgeois de la formation Groupama-FDJ Kevin Geniets a été pris à partie par un automobiliste au cours d'une séance sur route. Le sportif de 29 ans a témoigné de l'altercation en diffusant une photo après l'incident.",
+   "cle": "Le coureur professionnel a souhaité relayer cette agression pour appeler au respect mutuel envers les usagers à vélo.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-de-la-groupama-fdj-united-kevin-geniets-violemment-agresse-par-un-automobiliste-lors-d-une-sortie-sur-route_8345987.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Le rituel des douze grains de raisin sous la table du réveillon",
+   "resume": "Une tradition consistant à ingérer douze grains de raisin en se glissant sous une table lors du passage à la nouvelle année connaît un succès massif en vidéo. Selon cette coutume partagée sur les réseaux, l'exercice garantirait chance et prospérité.",
+   "cle": "Les élèves évoquent souvent ce rituel comme un défi amusant à relever lors de la soirée du 31 décembre.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "RVCJ Media",
+     "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VTJKOHFfMi1CLW1XXy1pdmV6eFR2VlRwN3UtTkx0aGxmNnJ1dXNzQ0laSDJhR25WeEVzb1pkRHlKSUQ5ZU1Mb24yZjU5dy0yZmdwSF9WMEpCcVlNTVA2b0Z1ajFjRlE?oc=5"
     }
    ]
   }
