@@ -1,0 +1,1025 @@
+{
+ "jour": "2026-12-28",
+ "cree": "2026-12-28T01:45:45.028Z",
+ "redaction": "gemini-3.6-flash",
+ "mot": "Les copies ne se sauveront pas. Toi, tu peux.",
+ "ville": {
+  "nom": "L'Haÿ-les-Roses",
+  "lat": 48.78,
+  "lon": 2.337
+ },
+ "meteo": {
+  "current": {
+   "time": "2026-12-28T02:45",
+   "interval": 900,
+   "temperature_2m": 9.9,
+   "weather_code": 61,
+   "is_day": 0
+  },
+  "hourly": {
+   "time": [
+    "2026-12-28T00:00",
+    "2026-12-28T01:00",
+    "2026-12-28T02:00",
+    "2026-12-28T03:00",
+    "2026-12-28T04:00",
+    "2026-12-28T05:00",
+    "2026-12-28T06:00",
+    "2026-12-28T07:00",
+    "2026-12-28T08:00",
+    "2026-12-28T09:00",
+    "2026-12-28T10:00",
+    "2026-12-28T11:00",
+    "2026-12-28T12:00",
+    "2026-12-28T13:00",
+    "2026-12-28T14:00",
+    "2026-12-28T15:00",
+    "2026-12-28T16:00",
+    "2026-12-28T17:00",
+    "2026-12-28T18:00",
+    "2026-12-28T19:00",
+    "2026-12-28T20:00",
+    "2026-12-28T21:00",
+    "2026-12-28T22:00",
+    "2026-12-28T23:00",
+    "2026-12-29T00:00",
+    "2026-12-29T01:00",
+    "2026-12-29T02:00",
+    "2026-12-29T03:00",
+    "2026-12-29T04:00",
+    "2026-12-29T05:00",
+    "2026-12-29T06:00",
+    "2026-12-29T07:00",
+    "2026-12-29T08:00",
+    "2026-12-29T09:00",
+    "2026-12-29T10:00",
+    "2026-12-29T11:00",
+    "2026-12-29T12:00",
+    "2026-12-29T13:00",
+    "2026-12-29T14:00",
+    "2026-12-29T15:00",
+    "2026-12-29T16:00",
+    "2026-12-29T17:00",
+    "2026-12-29T18:00",
+    "2026-12-29T19:00",
+    "2026-12-29T20:00",
+    "2026-12-29T21:00",
+    "2026-12-29T22:00",
+    "2026-12-29T23:00"
+   ],
+   "precipitation_probability": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    0,
+    3,
+    0,
+    5,
+    15,
+    13,
+    5,
+    8,
+    0,
+    5,
+    5,
+    5,
+    3,
+    0,
+    0,
+    0,
+    3,
+    3,
+    5,
+    3,
+    3,
+    0,
+    5,
+    3,
+    0,
+    3,
+    0,
+    10,
+    5,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "temperature_2m": [
+    9.8,
+    9.8,
+    9.8,
+    10,
+    10.7,
+    10.7,
+    10.7,
+    10.5,
+    10.6,
+    10.6,
+    10.9,
+    11,
+    11.2,
+    11.7,
+    12,
+    11.8,
+    11.6,
+    11,
+    10.5,
+    10.1,
+    9.4,
+    8.9,
+    9,
+    8.6,
+    8,
+    7.2,
+    7.5,
+    7.6,
+    7.9,
+    8,
+    7.6,
+    7.3,
+    7.1,
+    6.8,
+    6.9,
+    7.4,
+    7.9,
+    8.5,
+    9.5,
+    10.1,
+    10.1,
+    9.9,
+    9.6,
+    9.5,
+    9.5,
+    9.5,
+    9.3,
+    9.1
+   ],
+   "weather_code": [
+    3,
+    3,
+    61,
+    61,
+    3,
+    3,
+    3,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    2,
+    2,
+    3,
+    61,
+    2,
+    3,
+    3,
+    2,
+    0,
+    2,
+    3,
+    2,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    61,
+    3,
+    3,
+    61,
+    3,
+    3,
+    3
+   ],
+   "wind_speed_10m": [
+    11.2,
+    10.7,
+    9.3,
+    8.7,
+    9.8,
+    9.8,
+    10.9,
+    9.3,
+    10.4,
+    11.6,
+    11.5,
+    8.3,
+    9.6,
+    11.9,
+    11.8,
+    10.3,
+    10.9,
+    9.5,
+    8,
+    9.1,
+    9,
+    8.1,
+    9.4,
+    8.7,
+    6.6,
+    8.2,
+    7.5,
+    8,
+    9,
+    9,
+    9.3,
+    9.2,
+    11.3,
+    8.9,
+    9.7,
+    10.3,
+    12.5,
+    12.8,
+    12.2,
+    11,
+    9.7,
+    9.5,
+    11.2,
+    11.6,
+    11.4,
+    11.4,
+    13.1,
+    13.5
+   ]
+  },
+  "daily": {
+   "time": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "weather_code": [
+    61,
+    61
+   ],
+   "temperature_2m_max": [
+    12,
+    10.2
+   ],
+   "temperature_2m_min": [
+    8,
+    6.8
+   ],
+   "sunrise": [
+    "2026-12-28T08:43",
+    "2026-12-29T08:43"
+   ],
+   "sunset": [
+    "2026-12-28T17:01",
+    "2026-12-29T17:01"
+   ]
+  }
+ },
+ "ecarte": {
+  "lourd": 29,
+  "sante": 27,
+  "bloque": 12
+ },
+ "flux": [
+  {
+   "r": "france",
+   "nom": "Le Monde",
+   "n": 16
+  },
+  {
+   "r": "france",
+   "nom": "franceinfo",
+   "n": 29
+  },
+  {
+   "r": "france",
+   "nom": "Le Figaro",
+   "n": 18
+  },
+  {
+   "r": "france",
+   "nom": "Google Actualités",
+   "n": 34
+  },
+  {
+   "r": "france",
+   "nom": "20 Minutes",
+   "n": 30
+  },
+  {
+   "r": "education",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "education",
+   "nom": "Google Actualités",
+   "n": 40
+  },
+  {
+   "r": "education",
+   "nom": "Le Café pédagogique",
+   "n": 10
+  },
+  {
+   "r": "monde",
+   "nom": "France 24",
+   "n": 24
+  },
+  {
+   "r": "monde",
+   "nom": "RFI",
+   "n": 23
+  },
+  {
+   "r": "monde",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "Google Actualités",
+   "n": 100
+  },
+  {
+   "r": "usa",
+   "nom": "The New York Times",
+   "n": 20
+  },
+  {
+   "r": "usa",
+   "nom": "NPR",
+   "n": 10
+  },
+  {
+   "r": "usa",
+   "nom": "CBS News",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "So Foot",
+   "n": 50
+  },
+  {
+   "r": "sport",
+   "nom": "RMC Sport",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "franceinfo sport",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "jeux",
+   "nom": "JeuxVideo.com",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "Google Actualités",
+   "n": 60
+  },
+  {
+   "r": "jeux",
+   "nom": "Gamekult",
+   "n": 47
+  },
+  {
+   "r": "cinema",
+   "nom": "AlloCiné",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Figaro",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "20 Minutes",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Télérama",
+   "n": 30
+  },
+  {
+   "r": "trends",
+   "nom": "Know Your Meme",
+   "n": 3
+  },
+  {
+   "r": "trends",
+   "nom": "Presse française",
+   "n": 8
+  },
+  {
+   "r": "trends",
+   "nom": "Google Trends",
+   "n": 10
+  },
+  {
+   "r": "trends",
+   "nom": "Presse US",
+   "n": 19
+  },
+  {
+   "r": "trends",
+   "nom": "L'ADN",
+   "n": 10
+  },
+  {
+   "r": "positif",
+   "nom": "Good News Network",
+   "n": 50
+  },
+  {
+   "r": "positif",
+   "nom": "Positive News",
+   "n": 6
+  },
+  {
+   "r": "positif",
+   "nom": "Positivr",
+   "n": 30
+  },
+  {
+   "r": "savoir",
+   "nom": "Futura",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "Sciences et Avenir",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "CNRS Le Journal",
+   "n": 10
+  }
+ ],
+ "items": [
+  {
+   "r": "france",
+   "titre": "Le Bazar de l'Hôtel de Ville ferme ses portes à Paris après 170 ans d'existence",
+   "resume": "Le grand magasin parisien a baissé définitivement son rideau ce dimanche en raison de difficultés financières prolongées et faute de repreneur. Cette fermeture marque la fin d'une enseigne historique majeure de la capitale.",
+   "cle": "L'offre du dernier repreneur en lice avait été refusée le 18 décembre.",
+   "classe": "Si le magasin a existé pendant 170 ans avant de fermer en 2026, en quelle année a-t-il ouvert ?",
+   "suivi": [
+    "BHV"
+   ],
+   "echos": 2,
+   "image": "https://i.f1g.fr/media/cms/1600x1066_crop/2026/12/27/d2a0d90a144347091fcc88810452b286dbd43847c141f66f3ef7820b19c2692e.jpg",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/flash-actu/c-est-un-desastre-ca-me-brise-le-coeur-a-paris-le-bhv-a-vecu-son-dernier-jour-d-existence-20261227"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "Le Parisien",
+     "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPS2hJN3NoX1Z0LWFuOWJDOFNIcVpCalh4U2NFMENGdHo3TWljTnd6clNId1podXZjZXNibS1fRVV4TXpZNERLU2NGRVBsdWVfMWJEdnFZbEJmUG50ak1QdVhqOWd6emwtSTEydFhaQkJDOUphSnNtXzZveVdvZ25lZ1hiSFM2QjBoanVwbVR3RnBmZnV5cWgtTFcwbHp3Q1BqZko4OVdjVUprMFNZWndtdXB1cXZmSmstc1Q0TFVCVm16OTBEb3BmSGt2bHAtWUN5YjhrSThPZ2NIbUtFUmFVemJVbTlWM0Ewd0s5Qy1ocXE0UlJEcjdZcGZqZk9abllGcGRtQzNkR0pTTEhmbGRBaTRyWU1ESVM1d1I4aWZMUVlVblhkWk9RenlpVF9heHZERUdV?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Raphaël Glucksmann alerte sur les ingérences russes dans la campagne présidentielle",
+   "resume": "Le candidat de Place publique a mis en garde contre la tentation de certains prétendants de se soumettre à la politique de Vladimir Poutine. Selon lui, négliger les attaques russes rend inapte à diriger le pays.",
+   "cle": "",
+   "suivi": [
+    "Glucksmann",
+    "présidentielle"
+   ],
+   "echos": 2,
+   "image": "https://www.franceinfo.fr/pictures/VDUpAXUYT35WTha96um-LOyGW7w/0x0:3707x2085/432x243/filters:format(jpg)/2026/12/27/6b3123267d433090688769.jpg",
+   "sources": [
+    {
+     "nom": "BFM",
+     "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNlZDV0QyakZDNFI1S21zZG1wSG9TUkRiQzJsM3RQU29JY2RDaWVMOEp6UzJXRzJVTS1nODJJLXNORi0wOE1va3N6bWVaUW80VW5fR2FpRG9jcVlkWG80dFkxNkZZZjZFNVU2cF9wWm9FSGQ0ME5kU2ljeUJsbGV1MjBuWkFvdDVJUTFjaFJ1QWZmcDFYb1dJUjVOV19NLUQ5NXFTSWlHREdBSVdZUnlJWDdsUlFnQ0pTQl9tdlYybnFySkFWeXIyOVBacUQ2ZUtLN2FwM0RHTm9nVkhqYzdEekdoVTZvNFU4MXozd05yaFlhV19SbzVxNF9rNGJnVjQtS043NDVSLU9KbmVoenBxTlI2T3h5ampIZHNmZW9oZ1dvZw?oc=5"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Les dates de versement des intérêts annuels des livrets d'épargne dévoilées",
+   "resume": "Selon les établissements bancaires, la distribution des intérêts du Livret A, du LDDS et du LEP s'étalera entre la fin de l'année et le début du mois de janvier. Le calendrier précis varie d'une banque à l'autre.",
+   "cle": "Les versements s'effectueront entre le 31 décembre et le 6 janvier selon les établissements.",
+   "echos": 2,
+   "image": "https://img.20mn.fr/CdbaG8PLSPOb6XBbOvb0Wik/1200x768_les-versements-de-l-epargne-vont-bientot-tomber-illustration",
+   "sources": [
+    {
+     "nom": "ladepeche.fr",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRDB5ZjdaVGVVc1JxRE5YM09QZGMwRUpLX0tUUERFTGFPTkg1cVI4alhvSjJJYjk4MG56V0plV2daMzVLMkJwZk9FRXg1emQzN3IxVXRiR1FPeUZGZHZEWkpoUElqdXBscWFoQ3dGWVFubElsTGlvLTVrdzJXZWNrLTRPajN4RWNPVkhqNmVrdjlsVGJUYlczZV9wM2ZsM3owZ2hBTmVWS0lXRFBfZjdyVlFaMDRhNG9OV2NXWjhLYUIwdkJHa000ZzhxUFliajYxNFY0azVGMG5PaFd1MG9KQ0ZFZGdYSUk?oc=5"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/economie/4272203-20261227-calendrier-banque-interets-annuels-epargne-2026?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "r": "education",
+   "titre": "Le ministère de l'Éducation nationale précise les modalités d'accès aux concours",
+   "resume": "Le ministère a clarifié les conditions d'accès aux différents postes d'enseignement et de recrutement. Cette mise au point vise à apporter plus de lisibilité sur les diplômes et critères requis.",
+   "cle": "",
+   "suivi": [
+    "Éducation",
+    "recrutement"
+   ],
+   "echos": 6,
+   "sources": [
+    {
+     "nom": "Ouest Tribune",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTVJNHFQcGJhQnNHU19SRWhITVVocU9FUmVaRFRWQ2dLLXdsNDQwUXhCN2V0ZnBvajZKSVAxT1VwcXpWNWZiaE1WZGR4U2NqdkprU2psT08waUNlZk5MZDhCTVhmbm5BNTNqXzNBUkQ4R0wxRUk2THFkUlRBZWdzUmpObm5wSVhJbktSNEVXSFJPUGZtTVV4anZVUG1ZU2x3cUprNjFfcHNxd3lxRXhWVVBjelltd3Zkbm5leGNSRWNQYVVmOXhjWQ?oc=5"
+    },
+    {
+     "nom": "El Moudjahid",
+     "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaC1RdzI5dHczRFdSVTNabzNYdEp3YXROWXJDQWVSVHBRRk01bURONjRib2pOcDBVaktHekJ3MmtmMm5pZk5Wb25UYm9ySlk1WUc0azBTWGFXcXVQZ1ZhdDJJQTh1NmNhTlotVlZVWC1QMHdIQmE1X29rNjVzdVFZUU1fWnIyNlFmZzd4WVRyR1ExS2RzaGU1R1NHOGxWVERpNDNXWURIUmJ3SXRmb0IzeXhkX3NhWWZTVnd2WDRwNVBsUEx2M3ZnWDIteWRFQQ?oc=5"
+    },
+    {
+     "nom": "TSA - Tout Sur l'Algérie",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOHJ4Tk1YWEd5VXBCOTIxbzhwd29wRG84ekZ1emQ4QVROQlItME9ueWRHYkVPdFBiY3N1OWZud2ZvU1FUOEZfdlpMVDRXcjVRWFR0MFJDSFd1Mkh0SWtpX3A2ZUU5QlJQVEFHQm05Wnd0Wk1wY1Q2am5jWDZZbFltbkY3SEp4RDJxbWVtTU51b0d6ZnRBTGpuZEtaME5ZNlpQX01VaFkzNG0?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Tensions au Liban après de nouvelles frappes et les funérailles d'un responsable du Hezbollah",
+   "resume": "L'armée israélienne a mené plusieurs bombardements dans l'est du territoire libanais ce dimanche. De violents heurts se sont déroulés à Beyrouth à la suite de l'enterrement d'un haut responsable militaire pro-iranien.",
+   "cle": "Le gouvernement libanais cherche parallèlement à obtenir le désarmement du mouvement.",
+   "suivi": [
+    "Liban",
+    "Hezbollah"
+   ],
+   "echos": 3,
+   "lourd": true,
+   "sources": [
+    {
+     "nom": "RFI",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "En Serbie, Radomir Saicic remporte la présidentielle sur fond de faible participation",
+   "resume": "Le professeur de chimie et candidat novice de la Liste étudiante a largement devancé ses concurrents lors du scrutin présidentiel. L'élection a toutefois été marquée par un faible taux de participation s'élevant à environ 30 %.",
+   "cle": "Radomir Saicic a obtenu 86,6 % des voix selon les résultats préliminaires.",
+   "classe": "Si le taux de participation était de 30 % parmi 6 000 000 d'inscrits, combien de personnes ont voté ?",
+   "suivi": [
+    "Serbie",
+    "présidentielle"
+   ],
+   "echos": 47,
+   "image": "https://img.lemde.fr/2026/12/27/516/0/5441/2720/644/322/60/0/d562efc_ftp-1-dg6yb261nafl-afp-e3gn6t3.jpg",
+   "sources": [
+    {
+     "nom": "French.people.cn",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3Aza1VsVGJUM0FFMjhWTDQtQzFJZnFVZWFtcGNMZGt1ZkE1SzgzLVZxNHF1cmFVdVdkai0ta052bEhOOFpQcDg1bEQ4V25mRnBBdTNjTEtTVG5PSWpLekQyOElESkhBVjhENWxkNlBXY3puMWUxUjZzc3RMNEYySGJ6LVEzcGc?oc=5"
+    },
+    {
+     "nom": "mesinfos",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15QXRtZVBDZEdrYzlVcmJFVDVJb0ctMVBpRmtMQjB5WmZzTUlRcGJrSDNnSVh6d2U3NUl1XzM0ZzNWQnVqNGhCejhraWJ2Q1ZUVXplMW84YzF5MlM3ZTRKb2lQa0tLUS1jVFZ5NERNRnhQY3Z4QU9Z?oc=5"
+    },
+    {
+     "nom": "Sud Ouest",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzJVMHVOTklHZmZMdFBOQkdsZkdraDgzcmlQUllTTzZGVHdsako1RUQxZWR0aUhteHAtSjBHNjR1YWxzT2QyRG5acUVNWkJJNkI2OFBQRjhaWldKd2ZndG84enVJV2xSWHRoRE0xbER3bjY5SjVfZm4wdUp3ZzI0MW01WmhIMldjTzNyeS12NndCZFZuUmVjdnY1bVVkNlYtSEhmT0R5NXNMd1p2SDFhOEZtUXZTdTRkUFhr?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "La Finlande confirme avoir abattu un missile de croisière russe dans son espace aérien",
+   "resume": "Les conclusions de l'enquête menée par la police finlandaise confirment que l'engin intercepté le 23 décembre était un missile de croisière Kh-101. L'appareil avait pénétré sur le territoire avant d'être pris en chasse et détruit.",
+   "cle": "Le missile a été traqué durant trente-cinq minutes par des avions de chasse F/A-18 Hornet.",
+   "suivi": [
+    "Finlande",
+    "missile"
+   ],
+   "echos": 3,
+   "image": "https://img.lemde.fr/2026/12/25/125/0/1200/600/644/322/60/0/8d377d7_ftp-1-wbx2nhqxembx-afp-e3eb8jj.jpg",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/monde/4272219-20261227-engin-volant-abattu-finlande-enquete-confirme-agit-bien-missile-russe?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "De nouvelles manifestations de partisans du gouvernement dégénèrent à Tel-Aviv",
+   "resume": "Des rassemblements de soutiens radicaux à l'ancien Premier ministre Benyamin Netanyahou ont donné lieu à des affrontements violents. Les manifestants ont ciblé la police ainsi que plusieurs journalistes sur place.",
+   "cle": "",
+   "suivi": [
+    "Israël",
+    "manifestations"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/2yrLzfo1VwxxuqZo1qyghVWf404/51x0:1440x781/432x243/filters:format(jpg)/2026/12/27/6b3188fd58df9784994073.jpg",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Des parlementaires américains s'opposent à une intervention militaire potentielle à Cuba",
+   "resume": "Plusieurs élus démocrates et républicains ont averti la présidence contre le risque d'engager le pays dans un nouveau conflit armé. Ces tensions interviennent alors que Washington a redéployé des avions ravitailleurs en Floride.",
+   "cle": "Une vingtaine d'avions ravitailleurs ont été repositionnés dans le sud de la Floride.",
+   "suivi": [
+    "Cuba",
+    "Trump"
+   ],
+   "echos": 4,
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-cong-cuba-qlwc/27dc-cong-cuba-qlwc-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "nom": "The New York Times",
+     "lien": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
+    },
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Donald Trump laisse entrer en vigueur la loi sur l'exportation des puces informatiques",
+   "resume": "Bien qu'il juge le texte dangereux pour les relations diplomatiques avec Pékin, le président américain a renoncé à y apposer son veto. La loi adoptée par le Congrès s'appliquera donc sans sa signature.",
+   "cle": "Le texte avait été voté à une très large majorité bipartisane par le Congrès.",
+   "suivi": [
+    "puces",
+    "exportations"
+   ],
+   "echos": 2,
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-trump-chips-gvwt/27dc-trump-chips-gvwt-mediumSquareAt3X.jpg",
+   "sources": [
+    {
+     "nom": "The New York Times",
+     "lien": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+    },
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+    },
+    {
+     "nom": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Manchester United s'impose contre Nottingham Forest en Premier League",
+   "resume": "Les Red Devils ont décroché une victoire précieuse à domicile pour s'éloigner de la zone de relégation. Marcus Rashford a inscrit l'un des buts de la rencontre pour sceller le résultat.",
+   "cle": "L'équipe mancunienne était arrivée quatre heures avant le coup d'envoi pour éviter d'éventuels blocus de supporters.",
+   "suivi": [
+    "Manchester United"
+   ],
+   "echos": 3,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/27182922/ICONSPORT_383141_0049-scaled.jpg",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3huYkNmaVJ2Y0J5dUZpQnRBVlRxRDRPSlZpc2diVkk5ZW94Qk5QbXJIaFhIR2RySTRCVjNSSndXYmpfaFZfd0Z3eFdPWjcwQ0tQYmVEem5vT2p1V2txVE1YOG5KR2lfZmp3di0wYm1pTzcwMzFWMFgtZlRneWVMZng4WEVGZVJnZGJJanJuM1hmXzR2ZGNZX2hlcm0xOV8xbEtpYnkyV25taGJDS05xSlpmRzZOT0pIdjhMZXNrSzRVSDNmYTBRcE85MnFycTFOM3c?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/angleterre-les-supporters-de-manchester-united-appellent-au-boycott-avant-le-match-contre-nottingham-forest"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/manchester-united_DN-201307070186.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Manchester City l'emporte malgré une nouvelle erreur de son gardien",
+   "resume": "Les joueurs de Manchester City se sont imposés deux buts à un contre Newcastle lors de la dernière journée du Boxing Day. L'entraîneur Enzo Maresca envisage de laisser au repos son gardien Gianluigi Donnarumma après une faute de main.",
+   "cle": "",
+   "suivi": [
+    "Donnarumma",
+    "Manchester City"
+   ],
+   "echos": 4,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/27094530/15629608.jpg",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFFQMXpBa0dfN0RxaHFNRVpMVnotLTV4ZngyOEJ4cGRKd21kYlV4LWpRcGE5T0RFOUVOUEJVY0xYNUt3MTAyS2NuWllpd0t2NHllUVhpaW5XMGNyQWFrR0tKbjhzYkdNak5nUTNlUm9uM0NtMUdqZWUzTC00WVFfMko3V2c5Vk43QnIwS0ljaWNXTk9sZFgwV0lR?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/premier-league-apres-sa-nouvelle-boulette-face-a-newcastle-gianluigi-donnarumma-a-commis-soffre-le-record-du-plus-grand-nombre-derreurs-menant-a-un-but-cette-saison"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city-maresca-reflechit-a-donner-du-repos-a-donnarumma-apres-sa-bourde-contre-newcastle_AV-202612270036.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Victor Wembanyama blessé à la cheville avec San Antonio",
+   "resume": "Le joueur français des Spurs souffre d'une entorse contractée lors du match disputé le jour de Noël face aux Knicks de New York. Son équipe n'a pas précisé la durée exacte de son indisponibilité.",
+   "cle": "",
+   "suivi": [
+    "Wembanyama",
+    "Spurs"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/mMe93WUVvKhlqlRuec6Gznzj4Xw/0x63:1200x738/432x243/filters:format(jpg)/2026/12/27/6b30d920f2237767872211.jpg",
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-annoncent-que-victor-wembanyama-souffre-d-une-entorse-de-la-cheville_8345861.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Le coureur cycliste Kevin Geniets agressé durant un entraînement sur route",
+   "resume": "Le coureur luxembourgeois de l'équipe Groupama-FDJ United a été pris à partie par un conducteur alors qu'il s'entraînait. Le coureur a publié un message pour inciter à un meilleur partage de la route entre automobilistes et cyclistes.",
+   "cle": "",
+   "suivi": [
+    "Geniets"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/qJq4Fo7chVxgdw5EhJQ_dOVuyKg/0x5:1024x581/432x243/filters:format(jpg)/2026/12/27/6b30f68b46a02438460207.jpg",
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-de-la-groupama-fdj-united-kevin-geniets-violemment-agresse-par-un-automobiliste-lors-d-une-sortie-sur-route_8345987.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Le jeu de science-fiction Exodus publie une démo jouable gratuite",
+   "resume": "Le studio de développement propose une première prise en main de plus d'une heure pour tester son univers spatial. Les équipes ont partagé des statistiques sur les choix et comportements adoptés par les premiers joueurs.",
+   "cle": "",
+   "suivi": [
+    "Exodus"
+   ],
+   "echos": 1,
+   "image": "https://image.jeuxvideo.com/medias-lg/179811/1798105934-9173-card.jpg",
+   "sources": [
+    {
+     "nom": "JeuxVideo.com",
+     "lien": "https://www.jeuxvideo.com/news/2121636/le-digne-heritier-de-mass-effect-exodus-propose-une-demo-gratuite-de-plus-d-une-heure-et-voici-comment-les-joueurs-l-ont-exploite.htm"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "NorthStar Games annonce le jeu de rôle Ever Fables sur plusieurs plateformes",
+   "resume": "L'éditeur a officialisé le développement de ce conte sombre à destination des consoles de dernière génération et du PC. Le titre sortira notamment sur PlayStation 5, Xbox Series et Nintendo Switch 2.",
+   "cle": "",
+   "suivi": [
+    "Ever Fables"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "big-n.fr",
+     "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUp4R2dzZ0ZOcnFOaWgtNTJiVDE5NlE0YVQ0RTM1ZjVKRUIxTEUwcm9MVGVQUGM5RHhfcGcwUVZuejdKcW9XOXowY3ZwQm1VSDZIaXFHWXlpRHE5MV92akswdF96T3pWamRBWVNjWnJBOWpKaDRUNmN1T1A1bUhuT1hmblhObnc?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Louis Garrel à l'affiche du nouveau drame romantique de Nanni Moretti",
+   "resume": "L'acteur français tient le rôle principal dans « Les Cœurs affamés », une réalisation signée par l'Italien Nanni Moretti. Le film, tourné en langue italienne, sort sur les écrans de cinéma le mercredi 30 décembre.",
+   "cle": "",
+   "suivi": [
+    "Louis Garrel",
+    "Moretti"
+   ],
+   "echos": 1,
+   "image": "https://i.f1g.fr/media/cms/2152x1211_crop/2026/12/23/9651ae5be08b1140165a12349d58130077e40c90235c384a8660275d9272075e.jpg",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/cinema/cinema-pourquoi-les-italiens-nous-envient-tant-louis-garrel-20261226"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Sortie en salles du film « I Play Rocky » consacré au premier tournage de Sylvester Stallone",
+   "resume": "Réalisé par Peter Farrelly, le long-métrage retrace la genèse difficile et les coulisses de la production du tout premier film de la franchise Rocky. Il s'attarde sur le parcours de Sylvester Stallone pour imposer son projet.",
+   "cle": "",
+   "suivi": [
+    "I Play Rocky"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/RIEsO25aX5_sFiytAu03A3gxoqc/0x0:1600x900/432x243/filters:format(jpg)/2026/12/16/6b22cb00e3cac055524101.jpeg",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-roma-elastica-une-famille-de-singapour-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8338460.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    },
+    {
+     "nom": "Télérama",
+     "lien": "https://www.telerama.fr/cinema/on-a-demele-le-vrai-du-faux-dans-i-play-rocky-le-film-qui-revisite-la-naissance-du-mythe-stallone-7034521.php"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "La tradition des douze raisins sous la table refait surface avant le Nouvel An",
+   "resume": "À l'approche du réveillon du 31 décembre, ce défi viral remet au goût du jour une coutume consistant à manger une douzaine de raisins sous une table au moment de minuit. La pratique est réputée porter chance pour l'année à venir.",
+   "cle": "La consigne consiste à avaler douze grains de raisin sous une table lors des douze coups de minuit.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "RVCJ Media",
+     "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VTJKOHFfMi1CLW1XXy1pdmV6eFR2VlRwN3UtTkx0aGxmNnJ1dXNzQ0laSDJhR25WeEVzb1pkRHlKSUQ5ZU1Mb24yZjU5dy0yZmdwSF9WMEpCcVlNTVA2b0Z1ajFjRlE?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "La chanson « I'm With You » d'Avril Lavigne redevenue virale sur les réseaux",
+   "resume": "Le morceau sorti initialement au début des années 2000 connaît un net regain d'écoutes grâce à son réemploi massif dans de courtes vidéos. De nombreux utilisateurs réutilisent l'extrait musical pour accompagner leurs publications.",
+   "cle": "La tendance repose sur l'utilisation du refrain du titre d'Avril Lavigne pour illustrer des séquences nostalgiques.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "Billboard",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZThSUDIwVklrV3pjcFVQc21zNVdTZnRIblhhaTJnQzAtVTJpTHZxTEFCSlhUMS1Zc2F1QlB3dnREN1RKaWdSSk1qX3habTRBUU9SOXJEN091TUpDbjREdEEtOHZFN294QUFoQzBVYnd3ODFFc1ZKSVZHM2lidVdSSWEzWTE?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Le fromage Tête de moine suscite un engouement inattendu en ligne",
+   "resume": "Spécialité suisse servie sous forme de rosettes raclées, ce fromage rencontre un succès grandissant auprès des créateurs de contenu vidéo. Les images de sa découpe particulière alimentent de très nombreux partages.",
+   "cle": "Le fromage se reconnaît à sa découpe en fines rosettes à l'aide d'une girolle.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "RFJ",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQkRURTZaVlRNTnZSWU5LSTNaYTBFdGFBaVowSU5LbWpJMXVGa2hCQk5vSVUtbmU4WldRVF9uMlZJSXZ6cHdfNWZEMDJJLTNPLW5QMlI0VXk3ZUVwUmxZYWhIQ0Z6dFVtRmhfWld3cEFMX2xvUmozS3hEc0ZvRkNPQlROdElDWDVqbEFqdDJSVVZleHE2LWpweDV4MHJWYlN2QzlRcEpQbEJ4Ym9KQ2c?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "positif",
+   "titre": "La ville de Los Angeles récupère des milliards de litres d'eau de pluie",
+   "resume": "Grâce à ses récentes infrastructures de captage, la municipalité californienne a pu stocker plus de 12 milliards de litres d'eau tombés lors des tempêtes de décembre. Cette réserve équivaut au volume de 5 000 piscines olympiques et permettra d'alimenter la population locale.",
+   "cle": "Les précipitations collectées entre le 30 novembre et le 2 décembre vont réapprovisionner les réserves de la ville.",
+   "echos": 1,
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Los-Angeles-River-in-Glendale-PUBLIC-DOMAIN.jpeg",
+   "sources": [
+    {
+     "nom": "Good News Network",
+     "lien": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"
+    }
+   ]
+  },
+  {
+   "r": "savoir",
+   "titre": "Des chercheurs ont mesuré le temps nécessaire pour évacuer une tête de Lego avalée",
+   "resume": "Dans une étude publiée par le Journal of Paediatrics and Child Health, six professionnels de santé ont volontairement ingéré une tête de figurine en plastique pour observer son passage dans le système digestif. L'expérience visait à rassurer les parents sur la durée de transit de ces petits objets.",
+   "cle": "L'expérimentation a fait l'objet d'une publication scientifique rigoureuse dans une revue spécialisée en pédiatrie.",
+   "echos": 1,
+   "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/e/1/7/e17cad450d_50265076_tete-delego.jpg",
+   "sources": [
+    {
+     "nom": "Futura",
+     "lien": "https://www.futura-sciences.com/sante/actualites/sante-temps-met-tete-lego-avalee-ressortir-six-soignants-ont-fait-test-eux-memes-prf21-140168/#xtor%3DRSS-8"
+    },
+    {
+     "nom": "Futura, le média qui explore le monde",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcVJKQ2N4VldpRFVWcnRfckNZTmRMOEtBMnpSelRuUzI1VXI1T19PZlpmb09TNjZiTHN4R2V5OUdKd1B0WXNzWmVhTnlVTVRUUmF4Z2hJSE1VNFlXeUk3T2JCZFpSOWEzQjNTblQxaTFvekV6MUdOTmpHWjhaMFI4azRiUzBPc1h5MFNnWmtqZVpCLUtwQmdIYnNsaTJSUHFIR1gzVEFSUzhyajlFSWJwd0pkb2gtdXpYRWJxeGp2SDQ4VVp5Q3JncWhzRjdQMUF5aDNJWEE5N0UzUHc?oc=5"
+    }
+   ]
+  }
+ ],
+ "reserve": [
+  {
+   "r": "jeux",
+   "titre": "Le studio de développement français Spiders ferme définitivement ses portes",
+   "resume": "Endettée et affectée par la réorganisation de sa société mère Nacon, l'entreprise française de création de jeux vidéo a cessé ses activités. Elle laisse derrière elle plusieurs titres remarqués par la presse spécialisée.",
+   "cle": "",
+   "suivi": [
+    "Spiders",
+    "Nacon"
+   ],
+   "echos": 1,
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873596/e280608b__930_300__0-214-1920-834.jpg",
+   "sources": [
+    {
+     "nom": "Gamekult",
+     "lien": "https://www.gamekult.com/actualite/spiders-la-bulle-francaise-qui-a-eclate-3050873596.html"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Le réalisateur Jay Duplass revient au cinéma avec un long-métrage solo",
+   "resume": "Le cinéaste américain présente son septième film intitulé « The Baltimorons. Noël à Baltimore », qui marque sa première réalisation en solo distribuée dans les salles françaises.",
+   "cle": "",
+   "suivi": [
+    "Jay Duplass"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2026/12/16/313/0/3148/1574/644/322/60/0/86b7da3_upload-1-f8zlhwxffarq-afp-20261024-d4c4497-v1-highres-iplayrockycastwalksredcarpetatamericanfilminsti.jpg",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/26/jay-duplass-cineaste-de-la-debrouille-signe-son-grand-retour-avec-the-baltimorons-noel-a-baltimore_6825493_3246.html"
+    }
+   ]
+  }
+ ]
+}
