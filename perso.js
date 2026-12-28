@@ -235,12 +235,30 @@ function blocBugs(z) {
 }
 async function messagerie() { await firebasePret(); if (!firebase.messaging) await script('lib/firebase-messaging-compat.js'); if (!firebase.messaging.isSupported()) throw new Error('Ce navigateur ne gère pas les notifications.'); return firebase.messaging(); }
 const appareil = () => (/Android/.test(navigator.userAgent) ? 'Android' : /iPhone|iPad/.test(navigator.userAgent) ? 'iPhone' : /Windows/.test(navigator.userAgent) ? 'PC Windows' : /Mac/.test(navigator.userAgent) ? 'Mac' : 'Appareil') + (matchMedia('(display-mode:standalone)').matches ? ' (À jour)' : ' (À jour, navigateur)');
+const attend = ms => new Promise(r => setTimeout(r, ms));
+async function jeton() { // le service de notifications du navigateur coupe parfois la première demande : on repart de zéro et on réessaie
+  const m = await messagerie(); let err;
+  for (let k = 0; k < 3; k++) {
+    const reg = await Promise.race([navigator.serviceWorker.ready, attend(15000).then(() => { throw new Error('L\'appli n\'est pas encore prête hors ligne : ferme-la, rouvre-la, puis réessaie.'); })]);
+    try { return await m.getToken({ vapidKey: VAPID, serviceWorkerRegistration: reg }); }
+    catch (e) { err = e; if (e.name !== 'AbortError' && e.name !== 'InvalidStateError') throw e; try { await (await reg.pushManager.getSubscription())?.unsubscribe(); } catch {} await attend(1200 * (k + 1)); }
+  }
+  throw err;
+}
+async function souciPush(e) {
+  const brave = !!(await navigator.brave?.isBrave?.().catch(() => false)), coupe = e.name === 'AbortError', mobile = /Android/.test(navigator.userAgent);
+  feuille('Notifications impossibles pour l\'instant', z => {
+    z.append(el('p', '', !coupe ? 'Le navigateur ou Firebase a refusé l\'abonnement.' : brave ? 'Brave bloque par défaut le service de notifications de Google.' : 'Le service de notifications du navigateur n\'a pas répondu, même après trois essais.'));
+    const u = el('ul'); for (const t of !coupe ? ['Réessaie dans quelques minutes.', 'Si ça continue, envoie le détail ci-dessous à Claude.'] : brave ? ['Ouvre les réglages de Brave, puis Confidentialité et sécurité.', 'Active « Utiliser les services Google pour les messages push ».', 'Relance Brave, puis réessaie.'] : mobile ? ['Ouvre l\'appli installée depuis Chrome.', 'Coupe un instant ton VPN, ton bloqueur de pubs ou ton DNS privé.', 'Passe du Wi-Fi à la 4G ou 5G, puis réessaie.'] : ['Essaie plutôt sur ton téléphone, dans l\'appli installée.', 'Sur ordinateur, utilise Chrome ou Edge, hors navigation privée.', 'Coupe un instant ton VPN ou ton bloqueur, puis réessaie.']) u.append(el('li', '', t)); z.append(u);
+    z.append(el('p', 'aide', `Détail : ${e.name || 'Erreur'}, ${e.message || e.code}`), bouton('plein large', 'Réessayer', () => { fermeFeuille(); activePush(); }));
+  });
+}
 async function activePush() {
   if (mode === 'demo') return toast('À activer dans l\'appli installée.'); if (!reglagesNuage.bugUrl) return toast('Ton script Google n\'est pas relié à ce compte.');
   if (/iPhone|iPad/.test(navigator.userAgent) && !navigator.standalone) return toast('Sur iPhone, installe d\'abord l\'appli sur l\'écran d\'accueil.'); if (typeof Notification === 'undefined' || !('serviceWorker' in navigator)) return toast('Ce navigateur ne gère pas les notifications.');
   const p = await Notification.requestPermission(); if (p !== 'granted') return toast(p === 'denied' ? 'Notifications bloquées : autorise-les dans les réglages du téléphone.' : 'Activation annulée.');
-  try { toast('Activation…'); const m = await messagerie(), reg = await navigator.serviceWorker.ready, token = await m.getToken({ vapidKey: VAPID, serviceWorkerRegistration: reg }); if (!token) throw new Error('aucun jeton reçu'); await appel({ action: 'push', token, device: appareil(), app: location.origin + location.pathname.replace(/index\.html$/, '') }); ecrire('push', { token, le: auj() }); rafraichit(); toast('Notifications activées.', 'Tester', testePush); }
-  catch (e) { toast('Activation impossible : ' + (e.code || e.message)); }
+  try { toast('Activation…'); const token = await jeton(); if (!token) throw new Error('aucun jeton reçu'); await appel({ action: 'push', token, device: appareil(), app: location.origin + location.pathname.replace(/index\.html$/, '') }); ecrire('push', { token, le: auj() }); rafraichit(); toast('Notifications activées.', 'Tester', testePush); }
+  catch (e) { console.warn(e); await souciPush(e); }
 }
 async function testePush() { try { const e = (await appel({ action: 'testpush' })).envois || [], ko = e.filter(x => x.code !== 200); toast(!e.length ? 'Aucun appareil abonné.' : ko.length ? `Refusé par Google (${ko[0].code}) : ${String(ko[0].detail).slice(0, 120)}` : `Test envoyé à ${e.length} appareil${s_(e.length)}.`); } catch (e) { toast('Le script Google n\'a pas répondu : ' + e.message); } }
 const gerePush = () => feuille('Notifications de bugs', z => z.append(el('p', 'aide', 'Si tu reçois chaque bug en double, l\'ancienne page Objectifs est encore abonnée : coupe sa cloche.'), bouton('choixl', 'Envoyer un test', () => { fermeFeuille(); testePush(); }), bouton('choixl', 'Couper sur cet appareil', async () => { const p = lire('push', null); try { await (await messagerie()).deleteToken(); } catch {} try { if (p) await appel({ action: 'unpush', token: p.token }); } catch {} ecrire('push', null); fermeFeuille(); rafraichit(); toast('Notifications coupées sur cet appareil.'); })));
