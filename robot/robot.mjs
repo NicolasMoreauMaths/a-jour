@@ -33,7 +33,12 @@ const lus = (await Promise.all(SOURCES.map(async s => {
 sante.sort((a, b) => RUB.indexOf(a.r) - RUB.indexOf(b.r));
 for (const s of sante) console.log(`${s.n ? 'OK ' : 'KO '} ${s.r.padEnd(8)} ${s.nom} ${s.n || s.erreur || 'vide'}`);
 
+// Depuis combien d'éditions chaque source est-elle muette ?
+const hier = (await readdir(DATA)).filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f) && f < jour + '.json').sort().at(-1), fluxHier = (hier && (await json(hier))?.flux) || [];
+for (const s of sante) if (!s.n) s.panne = (fluxHier.find(x => x.r === s.r && x.nom === s.nom && !x.n) ? fluxHier.find(x => x.r === s.r && x.nom === s.nom && !x.n).panne || 1 : 0) + 1;
+
 // 2. Trier
+const veille = []; // tous les titres du matin : l'appli y cherche la suite des histoires que tu suis
 const anciennes = [];
 for (const f of (await readdir(DATA)).filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f) && f < jour + '.json').sort().slice(-4)) anciennes.push(...((await json(f))?.items || []));
 const vus = new Set(anciennes.flatMap(i => i.sources.map(s => s.lien)));
@@ -47,6 +52,7 @@ for (const r of RUB) {
   l = l.filter(a => { if (estSanteNegative(a)) { ecarte.sante++; return false; } return true; });
   l = l.filter(a => { if (bloque(a)) { ecarte.bloque++; return false; } return true; });
   for (const a of l) a.lourd = estLourd(a);
+  if (r !== 'savoir') veille.push(...l.filter(a => a.t).slice(0, 80).map(a => ({ r, titre: a.titre.slice(0, 160), resume: court(a.texte, 200), nom: a.nom, lien: a.lien, t: a.t, echos: a.echos, ...(a.lourd && { lourd: true }) })));
   if (r !== 'france' && r !== 'monde') l = l.filter(a => { if (a.lourd) { ecarte.lourd++; return false; } return true; });
   // Les sujets repris par plusieurs médias passent devant, puis on alterne les sources.
   const parNom = {};
@@ -88,10 +94,11 @@ RÈGLES D'ÉCRITURE
 - Une console, un appareil ou une loi déjà sortis ne sont pas « futurs » : n'ajoute pas d'adjectif de temps absent de l'article.
 - Convertis les unités américaines (gallons, miles, pieds, livres, °F) en unités françaises, arrondies.
 - classe : pour 2 infos au maximum dans toute l'édition, si l'article contient des nombres utilisables, propose en une phrase une idée de question de maths niveau collège qui n'utilise que ces nombres. Sinon "".
+- suivi : 1 à 3 mots-clés qui permettent de reconnaître la SUITE de cette histoire dans les titres des prochains jours. Un article sera retenu s'il les contient TOUS : prends les noms propres ou les mots les plus propres à cette histoire, tels qu'ils s'écrivent dans un titre français, au plus court (« Mayotte », « BHV », « Serbie » + « présidentielle »). Jamais un mot trop large seul (« Trump », « gouvernement », « Premier League » : ajoute le mot qui précise). Si l'info n'aura pas de suite, mets [].
 - Politique : ton neutre, aucun avis.
 - ids : le ou les ids (3 maximum) des articles qui parlent exactement de ce sujet.
 
-Réponds uniquement avec ce JSON : {"items":[{"rubrique":"france","titre":"","resume":"","cle":"","classe":"","ids":["france-0"],"lourd":false,"foot":false}]}`;
+Réponds uniquement avec ce JSON : {"items":[{"rubrique":"france","titre":"","resume":"","cle":"","classe":"","suivi":["BHV"],"ids":["france-0"],"lourd":false,"foot":false}]}`;
 
 async function demander(modele, texte) {
   const rep = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modele}:generateContent`, {
@@ -106,7 +113,7 @@ async function demander(modele, texte) {
   return o.items;
 }
 
-const court = (s, n) => { s = String(s || '').trim(); if (s.length <= n) return s; const c = s.slice(0, n); return c.slice(0, Math.max(c.lastIndexOf(' '), n - 30)).replace(/[\s,;:]+$/, '') + '…'; };
+function court(s, n) { s = String(s || '').trim(); if (s.length <= n) return s; const c = s.slice(0, n); return c.slice(0, Math.max(c.lastIndexOf(' '), n - 30)).replace(/[\s,;:]+$/, '') + '…'; }
 const sources = arts => { const o = []; for (const s of arts.flatMap(a => [{ nom: a.nom, lien: a.lien }, ...a.autres])) if (o.length < 3 && !o.some(x => x.nom === s.nom)) o.push({ nom: s.nom, lien: s.lien }); return o; };
 const brut = a => ({ r: a.r, titre: court(a.titre, 140), resume: court(a.texte, 280), cle: '', lourd: a.lourd, foot: a.foot, echos: a.echos, sources: sources([a]) });
 
@@ -118,7 +125,7 @@ if (CLE) {
       choix = (await demander(m, texte)).map(i => {
         const arts = [...new Set(Array.isArray(i.ids) ? i.ids : [])].slice(0, 3).map(x => parId.get(x)).filter(Boolean);
         if (!arts.length || !RUB.includes(i.rubrique) || !i.titre || !i.resume) return null;
-        return { r: i.rubrique, titre: court(i.titre, 140), resume: court(i.resume, 520), cle: court(i.cle, 260), classe: court(i.classe, 260), echos: Math.max(...arts.map(a => a.echos)), lourd: !!i.lourd, foot: !!i.foot, sources: sources(arts) };
+        return { r: i.rubrique, titre: court(i.titre, 140), resume: court(i.resume, 520), cle: court(i.cle, 260), classe: court(i.classe, 260), suivi: (Array.isArray(i.suivi) ? i.suivi : []).map(x => String(x).trim()).filter(x => x.length > 1 && x.length < 40).slice(0, 3), echos: Math.max(...arts.map(a => a.echos)), lourd: !!i.lourd, foot: !!i.foot, sources: sources(arts) };
       }).filter(Boolean);
       redaction = m; console.log('Rédaction : ' + m); break;
     } catch (e) { console.log(`${m} indisponible : ${e.message}`); }
@@ -160,7 +167,7 @@ if (n % 2 === 0 || !items.some(i => i.r === 'savoir')) {
 }
 // Une info lourde ne ferme jamais une rubrique : on la place en premier, puis on respire.
 items.sort((a, b) => RUB.indexOf(a.r) - RUB.indexOf(b.r) || (b.lourd ? 1 : 0) - (a.lourd ? 1 : 0) || (b.foot ? 1 : 0) - (a.foot ? 1 : 0));
-for (const i of [...items, ...reserve]) { if (!i.classe) delete i.classe; if (!i.lourd) delete i.lourd; if (!i.foot) delete i.foot; }
+for (const i of [...items, ...reserve]) { if (!i.classe) delete i.classe; if (!i.suivi?.length) delete i.suivi; if (!i.lourd) delete i.lourd; if (!i.foot) delete i.foot; }
 
 ecarte.lourd += Object.values(cand).flat().filter(a => a.lourd).length - lourds;
 
@@ -191,6 +198,8 @@ await writeFile(DATA + 'club.json', JSON.stringify({ maj: prochaines.length ? jo
 
 // 7. Écrire, garder 14 jours
 await writeFile(`${DATA}${jour}.json`, JSON.stringify({ jour, cree: new Date().toISOString(), redaction, mot, ville: VILLE, meteo, ecarte, flux: sante, items, reserve }, null, 1));
+await writeFile(`${DATA}veille-${jour}.json`, JSON.stringify({ jour, articles: veille }));
+for (const f of (await readdir(DATA)).filter(f => /^veille-/.test(f)).sort().reverse().slice(7)) await unlink(DATA + f);
 let jours = (await readdir(DATA)).filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f)).sort().reverse();
 for (const f of jours.slice(14)) await unlink(DATA + f);
 jours = jours.slice(0, 14).map(f => f.slice(0, 10));
