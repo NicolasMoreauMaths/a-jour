@@ -1,5 +1,5 @@
 // Change ce numéro quand tu modifies l'appli (pas besoin pour les éditions).
-const V = 'ajour-v6';
+const V = 'ajour-v7';
 const BASE = ['./', 'index.html', 'style.css', 'app.js', 'perso.js', 'lib/firebase-app-compat.js', 'lib/firebase-auth-compat.js', 'lib/firebase-firestore-compat.js', 'lib/firebase-messaging-compat.js', 'icon-192.png', 'manifest.webmanifest', 'fonts/titre.woff2', 'fonts/texte.woff2', 'fonts/titre-ext.woff2', 'fonts/texte-ext.woff2', 'icons/icone-192.png', 'icons/logo.svg', ...['soleil', 'nuit', 'eclaircies', 'nuages', 'brouillard', 'averses', 'pluie', 'neige', 'orage'].map(n => `icons/meteo/${n}.svg`)];
 addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(BASE.map(u => new Request(u, { cache: 'reload' })))).then(() => skipWaiting())));
 addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('ajour-') && n !== V && n !== 'ajour-data').map(n => caches.delete(n)))).then(() => clients.claim())));

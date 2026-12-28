@@ -166,9 +166,41 @@ async function affiche(i, voir) {
   if (mode === 'demo') return voir && toast('Indisponible dans l\'aperçu.'); let u = ''; const q = i.x.name; try {
     if (i.t === 'anime') { const j = await obtient('https://graphql.anilist.co', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query: 'query($q:String){Media(search:$q,type:ANIME){coverImage{large}}}', variables: { q } }) }); u = j.data?.Media?.coverImage?.large; }
     else if (i.t === 'livre') { const j = await obtient('https://openlibrary.org/search.json?limit=5&fields=cover_i&q=' + encodeURIComponent(q + ' ' + (i.x.platform || ''))); const c = j.docs?.find(d => d.cover_i); if (c) u = `https://covers.openlibrary.org/b/id/${c.cover_i}-L.jpg`; }
-    else { if (reglagesNuage.tmdb && i.t !== 'jeu') { const j = await obtient(`https://api.themoviedb.org/3/search/${i.t === 'film' ? 'movie' : 'tv'}?api_key=${encodeURIComponent(reglagesNuage.tmdb)}&language=fr-FR&query=${encodeURIComponent(q)}`); const r = j.results?.find(r => r.poster_path); if (r) u = 'https://image.tmdb.org/t/p/w342' + r.poster_path; }
+    else { if (cleTmdb() && i.t !== 'jeu') { const j = await obtient(`https://api.themoviedb.org/3/search/${i.t === 'film' ? 'movie' : 'tv'}?api_key=${encodeURIComponent(cleTmdb())}&language=fr-FR&query=${encodeURIComponent(q)}`); const r = j.results?.find(r => r.poster_path); if (r) u = 'https://image.tmdb.org/t/p/w342' + r.poster_path; }
       for (const [lg, s] of [['en', { jeu: 'video game', film: 'film', serie: 'TV series' }], ['fr', { jeu: 'jeu vidéo', film: 'film', serie: 'série télévisée' }]]) { if (u) break; const j = await obtient(`https://${lg}.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&generator=search&gsrlimit=3&gsrsearch=${encodeURIComponent(q + ' ' + s[i.t])}&prop=pageimages&piprop=thumbnail&pithumbsize=500&pilicense=any`); const p = (j.query?.pages || []).sort((a, b) => a.index - b.index).find(p => p.thumbnail && cle(p.title).includes(cle(q).split(' ')[0])); if (p) u = p.thumbnail.source; } }
   } catch {} if (u) { i.x.cover = u; i.x.coverAuto = true; change(); rafraichit(); if (voir) fiche(i); } else if (voir) { toast('Pas d\'image trouvée.'); change(); rafraichit(); fiche(i); }
+}
+/* Cinéma : à l'affiche et bientôt, par TMDB (clé gratuite) */
+const cleTmdb = () => reglagesNuage.tmdb || lire('tmdb', '');
+let salle = lire('salle', null);
+function cine(z) {
+  const zone = el('section', 'cine'); zone.append(el('h2', 'gros', 'Au cinéma')); z.append(zone); const k = cleTmdb();
+  const allo = () => { const a = el('a', 'puce', 'Sorties de la semaine sur AlloCiné'); a.href = 'https://www.allocine.fr/film/sorties-semaine/'; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
+  if (!k) {
+    const p = el('p', 'aide', 'Pour voir ici les films à l\'affiche avec leurs posters, colle une clé TMDB. Elle est gratuite : '), a = el('a', '', 'la créer sur TMDB'); a.href = 'https://www.themoviedb.org/settings/api'; a.target = '_blank'; a.rel = 'noopener'; p.append(a, '.');
+    const f = el('form', 'ajout'), i = el('input'); i.placeholder = 'Clé d\'API TMDB'; i.autocomplete = 'off'; i.setAttribute('aria-label', i.placeholder); f.append(i, el('button', 'plein', 'Valider'));
+    f.onsubmit = async e => { e.preventDefault(); const v = i.value.trim(); if (!/^[0-9a-f]{32}$/i.test(v)) return toast('La clé attendue fait 32 caractères : « Clé d\'API », pas le jeton.'); try { const r = await fetch('https://api.themoviedb.org/3/configuration?api_key=' + v); if (r.status === 401) return toast('TMDB refuse cette clé.'); } catch { return toast('Pas de connexion.'); } if (mode === 'nuage') { reglagesNuage = { ...reglagesNuage, tmdb: v }; change(); } else ecrire('tmdb', v); rafraichit(); };
+    const g = el('div', 'puces'); g.append(allo()); zone.append(p, f, g); return;
+  }
+  const montre = () => {
+    zone.querySelectorAll('.rangee,h3,.note,.videl').forEach(x => x.remove());
+    for (const [t, l] of [['À l\'affiche', salle.ici], ['Bientôt', salle.bientot]]) { if (!l.length) continue; const d = el('div', 'rangee'); for (const x of l) { const b = el('button', 'titre'); b.type = 'button'; b.append(vignette({ t: 'film', x: { name: x.titre, cover: x.affiche } }), el('b', '', x.titre), el('small', '', t === 'Bientôt' ? fmtD(x.date) : x.note ? `${virgule(x.note.toFixed(1))} sur 10` : fmtD(x.date))); b.onclick = () => ficheFilm(x); d.append(b); } zone.append(el('h3', '', t), d); }
+    const n = el('p', 'note', 'Films et affiches : TMDB. '); zone.append(n);
+  };
+  if (salle) montre(); else zone.append(el('p', 'videl', 'Chargement…'));
+  if (salle && Date.now() - salle.t < 432e5) return;
+  const prend = async (q, p = 1) => (await obtient(`https://api.themoviedb.org/3/movie/${q}?api_key=${encodeURIComponent(k)}&language=fr-FR&region=FR&page=${p}`)).results || [];
+  Promise.all([prend('now_playing'), prend('upcoming'), prend('upcoming', 2)]).then(([a, b, c]) => {
+    const net = l => [...new Map(l.filter(x => x.title && x.poster_path).map(x => [x.id, { id: x.id, titre: x.title, date: x.release_date, note: x.vote_count > 20 ? x.vote_average : 0, texte: x.overview || '', affiche: 'https://image.tmdb.org/t/p/w342' + x.poster_path }])).values()], j = auj();
+    salle = { t: Date.now(), ici: net(a).filter(x => !x.date || x.date <= j).slice(0, 16), bientot: net([...b, ...c]).filter(x => x.date > j).sort((x, y) => x.date.localeCompare(y.date)).slice(0, 16) }; ecrire('salle', salle); if (zone.isConnected) montre();
+  }).catch(() => { if (!salle && zone.isConnected) { zone.querySelector('.videl')?.remove(); const g = el('div', 'puces'); g.append(allo()); zone.append(el('p', 'videl', 'TMDB ne répond pas pour l\'instant.'), g); } });
+}
+function ficheFilm(x) {
+  feuille(x.titre, z => {
+    z.append(el('p', 'aide', `${x.date > auj() ? 'Sortie le' : 'Sorti le'} ${fmtD(x.date)}${x.note ? `, ${virgule(x.note.toFixed(1))} sur 10` : ''}`), el('p', 'texteM', x.texte || 'Pas encore de résumé.')); const la = trouve('film', x.titre), g = el('div', 'puces');
+    g.append(la ? el('span', 'puce fait', 'Dans ta liste') : bouton('puce fort', 'Ajouter à mes films', () => { ajoute(x.titre, 'film', 'faire', { year: +x.date.slice(0, 4) || undefined, cover: x.affiche, coverAuto: true }); fermeFeuille(); rafraichit(); toast(`${x.titre} est dans « À faire ».`); }));
+    for (const [n, u] of [['Bande-annonce', 'https://www.youtube.com/results?search_query=' + encodeURIComponent(x.titre + ' bande annonce')], ['Séances', 'https://www.allocine.fr/rechercher/?q=' + encodeURIComponent(x.titre)]]) { const a = el('a', 'puce', n); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; g.append(a); } z.append(g);
+  });
 }
 /* Idées : sorties de jeux, film et animé de la semaine */
 let club = null, support = lire('support', '');
@@ -181,7 +213,7 @@ async function idees(z) {
     c.append(el('h2', '', x.titre), el('p', 'par', `${x.par}, ${x.an}`), el('p', '', x.mot)); const a = el('div', 'puces'), y = el('a', 'puce', 'Bande-annonce'); y.href = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(`${x.titre} ${x.an} bande annonce`); y.target = '_blank'; y.rel = 'noopener';
     a.append(la ? el('span', 'puce fait', 'Dans ta liste') : bouton('puce fort', 'Ajouter', () => { ajoute(x.titre, t, 'faire', { year: x.an }); toast(`${x.titre} est dans « À faire ».`); rafraichit(); }), y, bouton('puce', 'Déjà vu', () => { G.clubVus.push(x.titre); sauveG(); rafraichit(); toast('Noté, en voici un autre.', 'Annuler', () => { G.clubVus = G.clubVus.filter(v => v !== x.titre); sauveG(); rafraichit(); }); })); c.append(a);
   }
-  zone.append(el('h2', 'gros', 'Prochaines sorties')); const p = el('div', 'puces'), j = club.jeux.filter(s => s.date >= auj()); for (const [k, n] of [['', 'Tout'], ['PS5', 'PS5'], ['Switch 2', 'Switch 2'], ['PC', 'PC']]) { const b = bouton('puce', n, () => { support = k; ecrire('support', k); rafraichit(); }); b.setAttribute('aria-pressed', support === k); p.append(b); } zone.append(p);
+  cine(zone); zone.append(el('h2', 'gros', 'Prochains jeux')); const p = el('div', 'puces'), j = club.jeux.filter(s => s.date >= auj()); for (const [k, n] of [['', 'Tout'], ['PS5', 'PS5'], ['Switch 2', 'Switch 2'], ['PC', 'PC']]) { const b = bouton('puce', n, () => { support = k; ecrire('support', k); rafraichit(); }); b.setAttribute('aria-pressed', support === k); p.append(b); } zone.append(p);
   const f = j.filter(s => !support || s.supports.includes(support)); if (!f.length) zone.append(el('p', 'videl', 'Aucune sortie datée pour l\'instant.')); let d0 = '';
   for (const s of f.slice(0, 25)) { const r = el('div', 'sortie'), dt = el('span', 'quand', s.date === d0 ? '' : enDate(s.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })), c = el('span'), la = trouve('jeu', s.titre); d0 = s.date; c.append(el('b', '', s.titre), el('small', '', s.supports)); r.append(dt, c, la ? el('span', 'puce fait', 'Dans ta liste') : bouton('puce', 'Ajouter', () => { ajoute(s.titre, 'jeu', 'faire', { sortie: s.date }); toast(`${s.titre} est dans « À faire ».`); rafraichit(); })); zone.append(r); }
   zone.append(el('p', 'note', 'Calendrier : Wikipédia.'));

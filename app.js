@@ -9,6 +9,7 @@ const RUB = {
   usa: { nom: 'Vu des États-Unis', ic: '<path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/>' },
   sport: { nom: 'Sport', ic: '<circle cx="12" cy="12" r="8.500"/><path d="M12 8l3.800 2.800-1.450 4.400h-4.700L8.200 10.800zM12 8V3.500M15.800 10.800l4.400-1.400M14.350 15.200l2.700 3.700M9.650 15.200l-2.700 3.700M8.200 10.800L3.800 9.400"/>' },
   jeux: { nom: 'Jeux vidéo', ic: '<path d="M7 8h10a4.500 4.500 0 0 1 4.400 5.400l-.7 3.300a2.300 2.300 0 0 1-4 1L15 15.500H9l-1.700 2.200a2.300 2.300 0 0 1-4-1l-.7-3.300A4.500 4.500 0 0 1 7 8zM8 10.500v3M6.500 12h3M15.500 11.200h.01M17.300 12.800h.01"/>' },
+  cinema: { nom: 'Cinéma', ic: '<path d="M4 10.500h16V19a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM4 10.500L3.300 7l15.900-3.300.7 3.300zM8 6l2.200 3.200M13 5l2.200 3.200"/>' },
   trends: { nom: 'Trends', ic: '<path d="M3.500 16.500l5.500-6 4 4 7-8M15 6.500h5v5"/>' },
   positif: { nom: 'La bonne nouvelle', ic: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600L7 7M17 17l1.400 1.400M5.600 18.400L7 17M17 7l1.400-1.400"/>' },
   savoir: { nom: 'Pour se coucher moins bête', ic: '<path d="M19.500 14.500A8 8 0 0 1 9.500 4.500a8 8 0 1 0 10 10z"/>' },
@@ -60,7 +61,7 @@ const gardee = i => G.gardes.find(g => cleDe(g) === cleDe(i));
 const THEMES = [['Pourcentages', /\d\s?%/], ['Vitesse', /km\/h|vitesse/i], ['Statistiques', /moyenne|sondage|médiane/i], ['Grands nombres', /million|milliard/i], ['Distances et durées', /\d\s?(km|kilomètres|mètres|minutes|heures)\b/i], ['Argent', /\d\s?(€|euros|dollars)/i], ['Probabilités', /probabilit|une chance sur/i]];
 function garde(i, classe) {
   let g = gardee(i);
-  if (!g) { g = { r: i.r, titre: i.titre, resume: i.resume, cle: i.cle || '', classe: i.classe || '', sources: i.sources, jour: i.jour || ed?.jour || auj(), le: Date.now(), tags: [] }; G.gardes.unshift(g); }
+  if (!g) { g = { r: i.r, titre: i.titre, resume: i.resume, cle: i.cle || '', classe: i.classe || '', sources: i.sources, ...(i.image && { image: i.image, credit: i.credit }), jour: i.jour || ed?.jour || auj(), le: Date.now(), tags: [] }; G.gardes.unshift(g); }
   if (classe && !g.tags.includes('Classe')) g.tags.push('Classe', ...THEMES.filter(([t, re]) => re.test(`${g.titre} ${g.resume} ${g.cle}`) && !g.tags.includes(t)).map(([t]) => t));
   sauveG(); return g;
 }
@@ -99,7 +100,7 @@ async function cherche() { // la suite de chaque histoire, dans les éditions ar
     const c = [...e.items.filter(i => i.r !== 'savoir'), ...v.articles.filter(a => a.t > +enDate(f.jour) - 288e5).sort((a, b) => b.echos - a.echos || b.t - a.t).map(a => ({ ...a, sources: [{ nom: a.nom, lien: a.lien }] }))];
     let n = 0; for (const a of c) {
       if (n >= 3) break; if (!estSuite(f, a) || (a.lourd && !f.lourd) || bloquee({ ...a, resume: a.resume || '' }) || [f, ...f.maj].some(x => proches(x.titre, a.titre) || x.sources.some(s => a.sources.some(t => t.lien === s.lien)))) continue;
-      f.maj.push({ r: a.r, titre: a.titre, resume: a.resume || '', ...(a.cle && { cle: a.cle }), sources: a.sources, jour: j }); n++;
+      f.maj.push({ r: a.r, titre: a.titre, resume: a.resume || '', ...(a.cle && { cle: a.cle }), ...(a.image && { image: a.image, credit: a.credit }), sources: a.sources, jour: j }); n++;
     }
     f.maj = f.maj.slice(-20); f.vu = j; change = true;
   }
@@ -204,7 +205,8 @@ function accueil() {
     const ferme = r === 'savoir' && !soirOuvert(), nl = items.filter(i => !estLu(i)), b = el('button', 'ligne' + (nl.length ? '' : ' lue')), pa = el('span', 'pastille'), c = el('span');
     pa.dataset.ciel = r; pa.innerHTML = svg(RUB[r].ic);
     c.append(el('b', '', RUB[r].nom), el('span', 'une', ferme ? `S'ouvre ce soir à ${HEURE_SOIR} h` : (nl[0] || items[0]).titre));
-    b.append(pa, c, el('span', 'reste', ferme ? '' : nl.length ? (items.length > 1 ? String(nl.length) : '') : 'Lu'));
+    const re = el('span', 'reste', ferme ? '' : nl.length ? (items.length > 1 ? String(nl.length) : '') : 'Lu'), vi = !ferme && nl.length ? photo(nl[0], 'vignette') : null; if (vi) { vi.loading = 'lazy'; vi.addEventListener('error', () => b.classList.remove('avecimage')); b.classList.add('avecimage'); re.append(vi); }
+    b.append(pa, c, re);
     b.onclick = () => ferme ? ouvrir(liste(), liste().length, true) : ouvrir(liste(), liste().indexOf(nl[0] || items[0]), true); s.append(b);
   }
   if (ed.exemple) s.append(el('p', 'note', 'Édition de démonstration, composée à la main avec les actus du 27 décembre.'));
@@ -212,13 +214,31 @@ function accueil() {
 
 /* ── Météo et petit mot ── */
 const CIEL = c => c === 0 ? ['soleil', 'Ciel dégagé'] : c <= 2 ? ['eclaircies', 'De belles éclaircies'] : c === 3 ? ['nuages', 'Ciel couvert'] : c <= 48 ? ['brouillard', 'Brouillard'] : c <= 57 ? ['averses', 'Bruine'] : c <= 67 ? ['pluie', 'Pluie'] : c <= 77 ? ['neige', 'Neige'] : c <= 82 ? ['averses', 'Averses'] : c <= 86 ? ['neige', 'Averses de neige'] : ['orage', 'Orages'];
+let temps = null;
+function ficheMeteo() { // la journée heure par heure
+  const m = temps, H = m?.hourly; if (!H?.temperature_2m) return toast('Les prévisions arrivent avec la connexion.');
+  feuille(ed.ville.nom, z => {
+    const h0 = new Date().getHours(), hm = s => { const [a, b] = s.slice(11, 16).split(':'); return `${+a} h ${b}`; }, lever = m.daily.sunrise?.[0], coucher = m.daily.sunset?.[0], fin = Math.min(H.temperature_2m.length, h0 < 18 ? 24 : h0 + 12), hs = []; for (let i = h0; i < fin; i++) hs.push(i);
+    const T = hs.map(i => H.temperature_2m[i]), lo = Math.min(...T), hi = Math.max(...T), W = 62, y = t => 16 + (hi - t) / Math.max(2, hi - lo) * 44, doux = hs[T.indexOf(hi)], P = hs.filter(i => H.precipitation_probability[i] >= 50), quand = i => i > 23 ? `${i - 24} h demain` : `${i} h`;
+    let pluie = 'Pas de pluie prévue.'; if (P.length) { let f = P[0]; while (P.includes(f + 1)) f++; pluie = P[0] === h0 ? `Pluie probable jusque vers ${quand(f + 1)}.` : f === P[0] ? `Pluie probable vers ${quand(f)}.` : `Pluie probable de ${quand(P[0])} à ${quand(f + 1)}.`; }
+    const v = Math.max(...hs.map(i => H.wind_speed_10m?.[i] || 0));
+    z.append(el('p', 'texteM', `${pluie} ${doux === h0 ? 'Il fait le plus doux maintenant' : `Le plus doux vers ${quand(doux)}`}, ${Math.round(hi)}°.${v >= 40 ? ` Du vent, jusqu'à ${Math.round(v)} km/h.` : ''}`));
+    const d = el('div', 'heures'), g = el('div', 'grilleM'); d.tabIndex = 0; d.setAttribute('role', 'group'); d.setAttribute('aria-label', 'Prévisions heure par heure'); g.style.width = hs.length * W + 'px';
+    g.innerHTML = `<svg width="${hs.length * W}" height="78" aria-hidden="true"><polyline points="${T.map((t, k) => `${k * W + W / 2},${y(t).toFixed(1)}`).join(' ')}"/>${T.map((t, k) => `<circle cx="${k * W + W / 2}" cy="${y(t).toFixed(1)}" r="${k ? 3.500 : 7}"/>`).join('')}</svg>`;
+    const r = el('div', 'rangM'); hs.forEach((i, k) => { const j = i > 23 ? 1 : 0, nuit = m.daily.sunrise && (H.time?.[i] || '') !== '' && (H.time[i] < m.daily.sunrise[j].slice(0, 13) || H.time[i] > m.daily.sunset[j]), c = el('div'), im = el('img'); let ic = CIEL(H.weather_code[i])[0]; if (ic === 'soleil' && nuit) ic = 'nuit'; im.src = `icons/meteo/${ic}.svg`; im.alt = CIEL(H.weather_code[i])[1]; im.width = im.height = 34; const p = H.precipitation_probability[i]; c.append(el('b', '', `${Math.round(T[k])}°`), im, el('span', p >= 50 ? 'eau' : '', p >= 10 ? `${p} %` : ''), el('small', '', k ? (i === 24 ? 'Minuit' : `${i % 24} h`) : 'Là')); r.append(c); }); g.append(r); d.append(g); z.append(d);
+    if (lever) z.append(el('p', 'aide', `Soleil de ${hm(lever)} à ${hm(coucher)}. Le pourcentage est le risque de pluie.`));
+    if (m.daily.weather_code[1] != null) { const q = el('div', 'demain'), im = el('img'); im.src = `icons/meteo/${CIEL(m.daily.weather_code[1])[0]}.svg`; im.alt = ''; im.width = im.height = 44; const t = el('p'); t.append(el('b', '', `Demain, ${Math.round(m.daily.temperature_2m_min[1])}° à ${Math.round(m.daily.temperature_2m_max[1])}°`), el('span', '', CIEL(m.daily.weather_code[1])[1])); q.append(im, t); z.append(q); }
+  });
+}
+$('meteo').onclick = ficheMeteo;
 function afficheMeteo(m, direct) {
+  temps = m;
   try {
     const h = new Date().getHours(), tard = h >= 20 || h < 5; let [ic, txt] = CIEL(tard ? m.current.weather_code : m.daily.weather_code[0]); if (ic === 'soleil' && tard) ic = 'nuit';
     const k = m.hourly.precipitation_probability.findIndex((v, i) => i >= h && i < 23 && v >= 50);
     $('meteoIcone').src = `icons/meteo/${ic}.svg`;
     $('meteoTemp').textContent = typo(`${Math.round(m.daily.temperature_2m_min[0])}° à ${Math.round(m.daily.temperature_2m_max[0])}° à ${ed.ville.nom}`);
-    $('meteoTexte').textContent = `${txt}, ${k < 0 ? 'pas de pluie prévue' : k <= h ? 'pluie en ce moment, prends un parapluie' : `pluie probable vers ${k} h`}.${direct ? ` ${Math.round(m.current.temperature_2m)}° en ce moment.` : ''}`;
+    $('meteo').classList.toggle('ouvrable', !!m.hourly.temperature_2m); $('meteoTexte').textContent = `${txt}, ${k < 0 ? 'pas de pluie prévue' : k <= h ? 'pluie en ce moment, prends un parapluie' : `pluie probable vers ${k} h`}.${direct ? ` ${Math.round(m.current.temperature_2m)}° en ce moment.` : ''}`;
     $('meteo').hidden = false;
   } catch { $('meteo').hidden = true; }
 }
@@ -226,9 +246,9 @@ async function journee() {
   $('mot').textContent = typo(ed.mot || ''); $('mot').hidden = !ed.mot; $('meteo').hidden = true; $('jour').hidden = !ed.mot && !ed.meteo;
   if (!ed.ville || ed.jour !== jours[0]) return;
   if (ed.jour === auj() && ed.meteo) afficheMeteo(ed.meteo, false);
-  const g = lire('meteo', null); if (g && g.jour === auj() && Date.now() - g.t < 12e5) return afficheMeteo(g.m, true);
+  const g = lire('meteo', null); if (g && g.m.hourly?.temperature_2m && g.jour === auj() && Date.now() - g.t < 12e5) return afficheMeteo(g.m, true);
   try {
-    const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${+ed.ville.lat}&longitude=${+ed.ville.lon}&current=temperature_2m,weather_code,is_day&hourly=precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Europe%2FParis&forecast_days=1`, { signal: AbortSignal.timeout(7000) });
+    const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${+ed.ville.lat}&longitude=${+ed.ville.lon}&current=temperature_2m,weather_code,is_day&hourly=precipitation_probability,temperature_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=Europe%2FParis&forecast_days=2`, { signal: AbortSignal.timeout(7000) });
     if (!r.ok) return; const m = await r.json(); ecrire('meteo', { jour: auj(), t: Date.now(), m }); $('jour').hidden = false; afficheMeteo(m, true);
   } catch {}
 }
@@ -252,8 +272,10 @@ function montre(i, sens) {
   L.classList.remove('va', 'vient'); if (sens) { void L.offsetWidth; L.classList.add(sens); }
   c.scrollTop = 0; c.focus({ preventScroll: true });
 }
+const photo = (it, c) => { if (!/^https:\/\//.test(it.image || '')) return null; const i = el('img', c); i.alt = ''; i.decoding = 'async'; i.referrerPolicy = 'no-referrer'; i.onerror = () => i.remove(); i.src = it.image; return i; };
 function carte(c, it) {
   const r = el('p', 'rub'); r.innerHTML = svg(RUB[it.r].ic); r.append(RUB[it.r].nom + (suite.edition ? '' : `, ${enDate(it.jour).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}`));
+  const ph = photo(it, 'photo'); if (ph) { const f = el('figure', 'illu'); ph.addEventListener('error', () => f.remove()); f.append(ph, el('figcaption', '', `Image : ${it.credit || it.sources[0].nom}`)); c.append(f); }
   c.append(r, el('h2', '', it.titre)); if (it.resume) c.append(el('p', 'texte', it.resume)); if (it.cle) c.append(el('p', 'cle', it.cle));
   rappel(c, it);
   const li = el('div', 'liens');

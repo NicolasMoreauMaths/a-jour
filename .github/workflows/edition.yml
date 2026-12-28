@@ -47,15 +47,26 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data
           git diff --cached --quiet || { git commit -m "Édition du $(TZ=Europe/Paris date +%F)"; git pull --rebase; git push; }
-      - name: Préparer la voix
+      - name: Retrouver le podcast déjà enregistré
+        # Une simple mise à jour de l'appli ne le refait pas.
+        id: podcast
+        uses: actions/cache@v6
+        with:
+          path: audio
+          key: podcast-${{ hashFiles('data/2*.json', 'robot/voix.py', 'robot/reglages.mjs') }}
+      - name: Préparer la voix de secours
+        if: steps.podcast.outputs.cache-hit != 'true'
         id: voix
         uses: actions/cache@v6
         with:
           path: ~/voix
           key: voix-siwis-1
       - name: Enregistrer le podcast
+        if: steps.podcast.outputs.cache-hit != 'true'
         # Sans podcast, l'appli lit avec la voix du téléphone.
         continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           mkdir -p ~/voix
           [ -d ~/voix/vits-piper-fr_FR-siwis-medium ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fr_FR-siwis-medium.tar.bz2 | tar xj -C ~/voix
