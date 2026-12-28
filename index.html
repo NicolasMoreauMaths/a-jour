@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>À jour</title>
+<meta name="claude:search" content="Appli personnelle en français : édition d’actus quotidienne qui a une fin (podcast, météo, bonne nouvelle), infos gardées avec tags et export, listes de jeux, films, séries, animés et livres par état, sorties à venir, projets, échecs et chrono Rubik’s Cube. Journal du jour, à lire plus tard, liste de loisirs, tableau de bord perso.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="L'essentiel du jour, puis c'est fini.">
+<meta name="theme-color" content="#ffd2bd">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="À jour">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="preload" href="fonts/titre.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-ciel="france">
+<div id="fond">
+<main id="v-aujourdhui" class="accueil">
+  <header class="ciel">
+    <div class="barreh">
+      <p class="marque"><img src="icons/logo.svg" alt="" width="40" height="40">À jour</p>
+      <button class="rond" id="ouvreReglages" aria-label="Réglages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.6"/><circle cx="8" cy="16" r="2.6"/></svg></button>
+    </div>
+    <div class="arc" id="arc"></div>
+    <div class="dit">
+      <h1 id="date">Chargement…</h1>
+      <p id="etat"></p>
+      <div class="actions" id="actions" hidden><button class="lancer" id="lancer"></button><button class="ecouter" id="ecouter" aria-label="Écouter le brief"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-1.500a8 8 0 0 1 16 0V14M4 14h3v6H5.500A1.500 1.500 0 0 1 4 18.500zM20 14h-3v6h1.500a1.500 1.500 0 0 0 1.500-1.500z"/></svg>Écouter</button></div>
+    </div>
+  </header>
+  <div class="bas">
+    <section class="jour" id="jour" aria-label="Ta journée" hidden>
+      <div class="meteo" id="meteo" hidden><img id="meteoIcone" alt="" width="52" height="52"><p><b id="meteoTemp"></b><span id="meteoTexte"></span></p></div>
+      <p class="mot" id="mot"></p>
+    </section>
+    <section class="sommaire" id="sommaire" aria-label="Rubriques du jour"></section>
+  </div>
+</main>
+
+<main id="v-gardees" class="page" hidden>
+  <header class="entete"><div><h1>Gardées</h1><p id="gardeesEtat"></p></div><button class="rond" id="exporter" aria-label="Exporter et importer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.500 8.500L12 4l4.500 4.500M5 14v5.500h14V14"/></svg></button></header>
+  <div class="corps" id="gardeesCorps"></div>
+</main>
+
+<main id="v-loisirs" class="page" hidden>
+  <header class="entete"><div><h1>Loisirs</h1><p id="loisirsEtat"></p></div><button class="rond" id="ajouter" aria-label="Ajouter un titre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></header>
+  <div class="corps" id="loisirsCorps"></div>
+</main>
+
+<main id="v-moi" class="page" hidden>
+  <header class="entete"><button class="rond" id="moiRetour" aria-label="Retour" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5.500L8 12l6.500 6.500"/></svg></button><div class="pousse"><h1 id="moiTitre">Moi</h1></div></header>
+  <div class="corps" id="moiCorps"></div>
+</main>
+
+<nav id="onglets" aria-label="Navigation">
+  <button data-v="aujourdhui"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18M6.500 18a5.500 5.500 0 0 1 11 0M12 5v3M4.500 9.500l2 2M19.500 9.500l-2 2"/></svg>Aujourd’hui</button>
+  <button data-v="gardees"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 4h11v16.500L12 16.500l-5.500 4z"/></svg>Gardées</button>
+  <button data-v="loisirs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4.500 4.500 0 0 1 4.400 5.400l-.7 3.300a2.300 2.300 0 0 1-4 1L15 15.500H9l-1.700 2.200a2.300 2.300 0 0 1-4-1l-.7-3.300A4.500 4.500 0 0 1 7 8zM8 10.500v3M6.500 12h3M15.500 11.200h.01M17.300 12.800h.01"/></svg>Loisirs</button>
+  <button data-v="moi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.500 20a7.500 7.500 0 0 1 15 0"/></svg>Moi</button>
+</nav>
+</div>
+
+<section id="lecteur" class="lecteur" hidden aria-label="Lecture">
+  <div class="barreh">
+    <button class="rond" id="fermer" aria-label="Revenir au sommaire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div class="arcmini" id="arcmini" aria-hidden="true"></div>
+    <p class="compte" id="compte"></p>
+  </div>
+  <article id="carte" class="carte" tabindex="-1"></article>
+  <nav class="pas" aria-label="Infos">
+    <button class="rond" id="avant" aria-label="Info précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.500 6.500"/></svg></button>
+    <button class="suite" id="apres"></button>
+  </nav>
+</section>
+
+<section id="son" class="son" hidden aria-label="Lecture audio">
+  <div class="sonjauge"><i id="sonJauge"></i></div>
+  <button id="sonJeu" class="jeu" aria-label="Pause"></button><p id="sonTitre"></p>
+  <button id="sonPrec" aria-label="Info précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5.500v13l-9-6.500zM6 5.500v13"/></svg></button><button id="sonSuiv" aria-label="Info suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5.500v13l9-6.500zM18 5.500v13"/></svg></button>
+  <button id="sonVit" aria-label="Vitesse"></button><button id="sonFin" aria-label="Arrêter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</section>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<dialog id="feuille" aria-labelledby="feuilleTitre">
+  <div class="tete"><h2 id="feuilleTitre"></h2><button class="rond" id="fermeFeuille" aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="feuilleCorps"></div>
+</dialog>
+
+<dialog id="reglages" aria-labelledby="titreReglages">
+  <div class="tete"><h2 id="titreReglages">Réglages</h2><button class="rond" id="fermeReglages" aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="installe"></div>
+  <fieldset><legend>Apparence</legend><div class="choix" id="choixMode">
+    <label><input type="radio" name="mode" value="auto"><span>Auto</span></label><label><input type="radio" name="mode" value="clair"><span>Clair</span></label><label><input type="radio" name="mode" value="nuit"><span>Nuit</span></label></div></fieldset>
+  <fieldset><legend>Taille du texte</legend><div class="choix" id="choixTaille">
+    <label><input type="radio" name="taille" value="normale"><span>Normale</span></label><label><input type="radio" name="taille" value="grande"><span>Grande</span></label></div></fieldset>
+  <div id="compteZone"></div>
+  <h3>Liste noire</h3><div id="noire"></div>
+  <h3>Éditions récentes</h3><div id="archives" class="archives"></div>
+  <details><summary>État des sources</summary><div id="flux"></div></details>
+</dialog>
+<noscript>Cette appli a besoin de JavaScript.</noscript>
+<script src="app.js"></script>
+<script src="perso.js"></script>
+</body>
+</html>

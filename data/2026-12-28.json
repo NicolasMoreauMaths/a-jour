@@ -1,0 +1,338 @@
+{
+ "jour": "2026-12-28",
+ "exemple": true,
+ "redaction": "claude",
+ "mot": "Se reposer fait partie du travail bien fait.",
+ "ville": {
+  "nom": "L'Haÿ-les-Roses",
+  "lat": 48.78,
+  "lon": 2.337
+ },
+ "meteo": {
+  "current": {
+   "temperature_2m": 9.8,
+   "weather_code": 3,
+   "is_day": 0
+  },
+  "hourly": {
+   "precipitation_probability": [
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  "daily": {
+   "weather_code": [
+    3
+   ],
+   "temperature_2m_max": [
+    11.9
+   ],
+   "temperature_2m_min": [
+    8
+   ]
+  }
+ },
+ "ecarte": {
+  "lourd": 5,
+  "sante": 1
+ },
+ "flux": [],
+ "items": [
+  {
+   "r": "france",
+   "titre": "Le BHV Marais a fermé définitivement ses portes",
+   "resume": "Le grand magasin parisien a baissé le rideau dimanche soir, deux semaines plus tôt que prévu. Il n'a pas trouvé de repreneur.",
+   "cle": "L'enseigne existait depuis 170 ans.",
+   "sources": [
+    {
+     "nom": "Sortir à Paris",
+     "lien": "https://www.sortiraparis.com/actualites/a-paris/guides/220535-les-actualites-et-infos-de-ce-a-paris-et-en-ile-de-france"
+    },
+    {
+     "nom": "Yahoo Actualités",
+     "lien": "https://fr.news.yahoo.com/l-info-jour-27-d%C3%A9cembre-060016623.html"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Mistral AI confirme avoir été visé par une cyberattaque",
+   "resume": "L'entreprise française d'intelligence artificielle reconnaît des intrusions dans certains de ses espaces de travail.",
+   "cle": "Le même jour, France 2 signalait aussi que le site des amendes était à l'arrêt après une cyberattaque.",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+    },
+    {
+     "nom": "JT de France 2",
+     "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/jt-de-20h-du-dimanche-27-decembre-2026_8322693.html"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Présidentielle 2027 : deux candidats font parler d'eux",
+   "resume": "Dans La Tribune dimanche, 120 personnalités signent un texte de soutien à Dominique de Villepin. De son côté, Teddy Riner, candidat sans étiquette, tient son premier meeting en Guadeloupe.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Yahoo Actualités",
+     "lien": "https://fr.news.yahoo.com/l-info-jour-27-d%C3%A9cembre-060016623.html"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Partis de Marseille à pied, ils terminent leur marche contre le racisme",
+   "resume": "Les marcheurs étaient attendus dimanche soir à Trappes, après un peu plus d'un mois de route et 800 km parcourus.",
+   "cle": "",
+   "classe": "800 km en un peu plus d'un mois : combien de kilomètres par jour, environ ?",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/"
+    }
+   ]
+  },
+  {
+   "r": "education",
+   "titre": "Vacances d'hiver : la zone C part en premier",
+   "resume": "Créteil, Montpellier, Paris, Toulouse et Versailles seront en congés du 6 au 22 février 2027. La zone A suit, puis la zone B.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "L'Étudiant",
+     "lien": "https://www.letudiant.fr/lifestyle/vacances-scolaires-2026-2027-et-jours-feries-le-calendrier-devoile-avec-toutes-les-dates.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Serbie : le candidat des étudiants élu président",
+   "resume": "Radomir Saičić, professeur de chimie de 65 ans, l'emporte dès le premier tour avec 83,7 % des voix, selon l'observatoire électoral CRTA. La participation a été faible.",
+   "cle": "Le mouvement étudiant avait déjà gagné les législatives face au parti d'Aleksandar Vučić. Il tient maintenant aussi la présidence.",
+   "sources": [
+    {
+     "nom": "Le Courrier des Balkans",
+     "lien": "https://www.courrierdesbalkans.fr/presidentielle-en-serbie-faible-participation-radomir-saicic-elu-avec-837-des-voix-104624/"
+    },
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Israël : manifestations contre le nouveau gouvernement Eisenkot",
+   "resume": "Des milliers de personnes ont manifesté à Tel-Aviv à l'appel de Benyamin Nétanyahou. Des rassemblements ont dégénéré, et le Premier ministre Gadi Eisenkot met en garde contre l'incitation à la violence.",
+   "cle": "Nétanyahou est désormais dans l'opposition. Selon NPR, ses alliés et lui présentent les citoyens palestiniens d'Israël comme une menace.",
+   "sources": [
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/le-fil-info-apres-midi/le-fil-info-apres-midi-du-dimanche-27-decembre-2026_8343113.html"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Le président américain choisira le patron du droit d'auteur",
+   "resume": "La nomination à la tête du Copyright Office revient désormais à la présidence. Des connaisseurs de l'institution craignent qu'elle devienne partisane.",
+   "cle": "Le sujet est sensible : des affaires opposent en ce moment droit d'auteur et intelligence artificielle.",
+   "sources": [
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Une tempête menace les retours de Noël sur la côte Est",
+   "resume": "Un « nor'easter », une tempête côtière typique du nord-est des États-Unis, pourrait perturber les trajets de millions de voyageurs.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "foot": true,
+   "titre": "Arsenal accroché à Crystal Palace, 1-1",
+   "resume": "Le leader de la Premier League perd deux points à Selhurst Park. Manchester City, vainqueur 2-1 à Newcastle la veille grâce à Haaland et Doku, revient à quatre points.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Eurosport",
+     "lien": "https://www.eurosport.fr/football/premier-league/calendrier-resultats.shtml"
+    },
+    {
+     "nom": "Vietnam.vn",
+     "lien": "https://www.vietnam.vn/fr/lich-thi-dau-bong-da-hom-nay-27-12-mu-arsenal-va-al-nassr-xuat-tran"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "foot": true,
+   "titre": "Triplé de João Pedro, Chelsea gagne à Coventry",
+   "resume": "Chelsea s'impose 3-1. L'attaquant brésilien marque trois fois avant de sortir touché. Manchester United bat Nottingham Forest 2-0.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Dongqiudi",
+     "lien": "https://m.dongqiudi.com/fr/boxing-day-2026"
+    },
+    {
+     "nom": "Eurosport",
+     "lien": "https://www.eurosport.fr/football/premier-league/calendrier-resultats.shtml"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Top 14 : Pau reste devant, Bordeaux déroule",
+   "resume": "La Section Paloise bat Clermont 30-26. Bordeaux-Bègles gagne largement à Castres, 45-17, et le Stade Français s'impose 39-37 chez le Racing 92.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "LNR",
+     "lien": "https://top14.lnr.fr/calendrier-et-resultats"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Gabby Williams dans le top 5 des sportifs français de 2026",
+   "resume": "Eurosport classe la basketteuse à la 5e place, devant Léon Marchand. Elle a été MVP des finales WNBA cette année.",
+   "cle": "La suite du classement est dévoilée jour après jour.",
+   "sources": [
+    {
+     "nom": "Eurosport",
+     "lien": "https://www.eurosport.fr/omnisport/athletes-francais-de-lannee-2026-a-la-5e-place-gabby-williams-une-annee-de-reine_sto23365839/story.shtml"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Fin janvier chargée : Until Dawn 2 et Metroid Ravenous le même jour",
+   "resume": "Les deux jeux sont annoncés pour le 28 janvier 2027. Until Dawn 2 sort sur PS5, Metroid Ravenous sur Switch 2.",
+   "cle": "Witchbrook et Tropico 7 sont attendus à la même date.",
+   "sources": [
+    {
+     "nom": "Wikipédia",
+     "lien": "https://fr.wikipedia.org/wiki/2027_en_jeu_vid%C3%A9o"
+    },
+    {
+     "nom": "Superpouvoir",
+     "lien": "https://www.superpouvoir.com/sorties-jeux-video-2027/"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "La danse « Tsundere Hmph »",
+   "resume": "On croise les bras, on tourne la tête, l'air vexé. Le geste vient des « tsundere », ces personnages d'anime qui cachent leur affection derrière la mauvaise humeur. Tout serait parti d'une vidéo de lapin qui danse, vue plus de 10 millions de fois.",
+   "cle": "En classe : si un élève croise les bras en se détournant d'un coup sec, il ne boude peut-être pas.",
+   "sources": [
+    {
+     "nom": "Fast Company",
+     "lien": "https://fastcompany.com/91655085/what-is-tsundere-hmph-inside-the-bizarre-trend-taking-over-tiktok"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "« 2026 est le nouveau 2016 »",
+   "resume": "TikTok en a fait sa tendance mondiale numéro un de l'année. Côté musique, c'est « hate that i made you love me » d'Ariana Grande qui termine en tête.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "J'ai un pote dans la com",
+     "lien": "https://jai-un-pote-dans-la.com/tiktok-devoile-tendances-moments-marque-2026/"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "« Six seven » fait toujours partie de l'argot de l'année",
+   "resume": "L'expression ne veut rien dire, et c'est tout le principe. Elle vient d'une chanson de Skrilla, puis a explosé avec la vidéo d'un garçon surexcité pendant un match de basket.",
+   "cle": "En classe : attention aux exercices dont la réponse est 67.",
+   "sources": [
+    {
+     "nom": "Euronews",
+     "lien": "https://fr.euronews.com/2026/09/28/de-chud-a-bop-les-termes-dargot-gen-alpha-les-plus-recherches-en-2026-a-ce-jour"
+    }
+   ]
+  },
+  {
+   "r": "positif",
+   "titre": "On a retrouvé le sol de l'école où enseignait Aristote",
+   "resume": "À Mieza, dans le nord de la Grèce, des archéologues ont mis au jour une mosaïque faite de milliers de galets. Elle a environ 2 500 ans et ornait une salle de l'école royale où le philosophe donnait ses cours.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Good News Network",
+     "lien": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
+    }
+   ]
+  },
+  {
+   "r": "savoir",
+   "titre": "N'importe quel Rubik's Cube se résout en 20 mouvements au plus",
+   "resume": "Il a plus de 43 milliards de milliards de positions. En 2010, des chercheurs ont prouvé, avec l'aide d'ordinateurs de Google, que 20 mouvements suffisent toujours.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Wikipédia",
+     "lien": "https://fr.wikipedia.org/w/index.php?search=Nombre%20de%20Dieu%20Rubik's%20Cube"
+    }
+   ]
+  }
+ ],
+ "reserve": [
+  {
+   "r": "sport",
+   "foot": true,
+   "titre": "La Ligue 1 reprend ce week-end",
+   "resume": "Le championnat est en pause pour les fêtes. Les matchs reprennent les 2 et 3 janvier.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Sportsbetting",
+     "lien": "https://sportsbettingfr.com/programme-sport-noel-2026-fetes/"
+    }
+   ]
+  }
+ ]
+}
