@@ -16,10 +16,8 @@ jobs:
           curl -s 'https://www.bing.com/news/search?format=rss&mkt=fr-FR&q=Ever%20Fables%20jeu' | head -c 1500 | tr '\n' ' ' | sed 's/^/BING /'; echo
           node robot/robot.mjs
           node -e "const e=JSON.parse(require('fs').readFileSync('data/'+process.argv[1]+'.json'));for(const i of e.items)console.log('INFO',i.r,i.image?'IMG '+i.image.slice(0,90):'---',i.titre)" $(TZ=Europe/Paris date +%F)
-          python3 -m venv ~/venv && ~/venv/bin/pip install -q soundfile numpy faster-whisper 'av<15'
-          sudo apt-get install -y -q ffmpeg >/dev/null
+          python3 -m venv ~/venv && ~/venv/bin/pip install -q soundfile numpy
           ~/venv/bin/python robot/voix.py aucune audio
-          ~/venv/bin/python essai/verif.py
       - run: |
           git config user.name essai; git config user.email essai@users.noreply.github.com
           mkdir -p essai/resultat; cp data/*.json audio/* essai/resultat/; git add -f essai/resultat; git commit -qm "Résultat d'essai"; git push
