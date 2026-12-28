@@ -21,7 +21,8 @@ if (deja && !deja.exemple && !FORCE) { console.log(`L'édition du ${jour} existe
 const sante = [];
 const lus = (await Promise.all(SOURCES.map(async s => {
   try {
-    const rep = await fetch(s.url, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; AJour/1.0; lecteur RSS personnel)', accept: 'application/rss+xml, application/xml, text/xml, */*' } });
+    const lit = () => fetch(s.url, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; AJour/1.0; lecteur RSS personnel)', accept: 'application/rss+xml, application/xml, text/xml, */*' } });
+    let rep = await lit(); if (rep.status === 429 || rep.status >= 500) { await new Promise(r => setTimeout(r, 4000 + Math.random() * 6000)); rep = await lit(); }
     if (!rep.ok) throw new Error('HTTP ' + rep.status);
     const type = rep.headers.get('content-type') || '', brut = await rep.arrayBuffer();
     const enc = type.match(/charset=([\w-]+)/i)?.[1] || new TextDecoder('latin1').decode(brut.slice(0, 200)).match(/encoding=["']([\w-]+)/i)?.[1] || 'utf-8';
