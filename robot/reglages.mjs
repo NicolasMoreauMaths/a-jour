@@ -76,7 +76,7 @@ export const SOURCES = [
 
   { r: 'positif', nom: 'Positivr', url: 'https://positivr.fr/feed/' },
   { r: 'positif', nom: 'Good News Network', url: 'https://www.goodnewsnetwork.org/feed/' },
-  { r: 'positif', nom: 'Positive News', url: 'https://www.positive.news/feed/' },
+  { r: 'positif', nom: 'Positive News', url: gnews('site:positive.news when:7d', 'en') },
 
   { r: 'savoir', nom: 'Futura', url: 'https://www.futura-sciences.com/rss/actualites.xml' },
   { r: 'savoir', nom: 'Sciences et Avenir', url: 'https://www.sciencesetavenir.fr/rss.xml' },

@@ -52,7 +52,7 @@ const fermeFeuille = () => $('feuille').close();
 $('fermeFeuille').onclick = fermeFeuille; $('feuille').onclick = e => { if (e.target === $('feuille')) fermeFeuille(); };
 
 /* ── Ce que tu gardes : sur l'appareil, et synchronisé si tu es connecté (perso.js) ── */
-const G = Object.assign({ gardes: [], clubVus: [], bloque: { mots: [], sources: [] } }, lire('garde', {}));
+const G = Object.assign({ gardes: [], clubVus: [], bloque: { mots: [], sources: [] }, suivis: [] }, lire('garde', {}));
 const ecouteurs = [];
 const sauveG = () => { if (!ecrire('garde', G)) toast('Mémoire pleine : exporte puis retire des infos gardées.'); ecouteurs.forEach(f => f()); };
 const cleDe = i => i.sources[0].lien + '|' + i.titre;
@@ -71,6 +71,79 @@ const motRe = m => new RegExp('(^|[^a-z0-9])' + nu(m).replace(/[.*+?^${}()|[\]\\
 const bloquee = i => G.bloque.sources.some(s => i.sources.some(x => nu(x.nom) === nu(s))) || G.bloque.mots.some(m => motRe(m).test(nu(`${i.titre} ${i.resume}`)));
 function calcule() { // retire les infos bloquées et fait entrer les remplaçantes
   ed.vis = ORDRE.flatMap(r => { const o = ed.items.filter(i => i.r === r), ok = o.filter(i => !bloquee(i)); for (const x of ed.reserve || []) if (x.r === r && ok.length < o.length && !bloquee(x)) ok.push(x); return ok; });
+}
+
+/* ── Histoires suivies : tout se passe dans l'appli, le robot ne sait pas ce que tu suis ── */
+IC.suivre = '<path d="M5 5v9a4 4 0 0 0 4 4h9M14 13.500l4.500 4.500-4.500 4.500"/><circle cx="5" cy="4" r="1.500"/>';
+const motsDe = t => new Set(nu(t).split(/[^a-z0-9]+/).filter(m => m.length > 3));
+const proches = (a, b) => { const A = motsDe(a), B = motsDe(b); let n = 0; for (const m of A) if (B.has(m)) n++; return n >= 2 && n / Math.min(A.size, B.size) >= .6; };
+const nomsPropres = it => [...new Set([it.titre, it.resume].flatMap(t => { t = String(t || ''); return [...t.matchAll(/(?<![\p{L}-])[\p{Lu}][\p{L}-]{2,}(?: [\p{Lu}][\p{L}-]{2,})*/gu)].filter(x => x[0].includes(' ') || /^\p{Lu}{2,}$/u.test(x[0]) || !/(^|[.!?:«]\s*)$/.test(t.slice(0, x.index))).map(x => x[0]); }))];
+const LARGE = /^(france|francais|etats-unis|donald trump|trump|europe|paris|premier league|ligue|tiktok|noel|nouvel an|union europeenne|onu|ps5|switch|nba)\b/;
+const suivable = it => it.r !== 'savoir';
+const suiviDe = it => G.suivis.find(f => cleDe(f) === cleDe(it) || f.maj.some(m => cleDe(m) === cleDe(it)));
+const estSuite = (f, a) => f.mots.length && f.mots.every(m => motRe(m).test(nu(`${a.titre} ${a.resume || ''}`)));
+function suis(it) {
+  const p = nomsPropres(it).filter(x => nu(it.titre).includes(nu(x))).sort((a, b) => LARGE.test(nu(a)) - LARGE.test(nu(b))), long = [...motsDe(it.titre)].sort((a, b) => b.length - a.length).filter(m => !p.some(x => nu(x).includes(m)));
+  const f = { id: 's' + Date.now().toString(36), r: it.r, titre: it.titre, resume: it.resume || '', sources: it.sources, jour: it.jour || ed.jour, le: Date.now(), mots: (it.suivi?.length ? it.suivi : p[0] && !LARGE.test(nu(p[0])) ? p.slice(0, 1) : [...p, ...long].slice(0, 2)).slice(), vu: it.jour || ed.jour, maj: [], ...(it.lourd && { lourd: true }) };
+  G.suivis.unshift(f); sauveG(); scrute(); return f;
+}
+const lacheSuivi = f => { const k = G.suivis.indexOf(f); if (k < 0) return; G.suivis.splice(k, 1); sauveG(); toast('Tu ne suis plus cette histoire.', 'Annuler', () => { G.suivis.splice(k, 0, f); sauveG(); if (suite) montre(pos, ''); else rafraichit(); }); };
+const veilles = {};
+const veilleDu = async j => { if (!veilles[j]) veilles[j] = Promise.all([va_(`data/veille-${j}.json`).catch(e => { if (e.message === '404') return { articles: [] }; throw e; }), va_(`data/${j}.json`)]).catch(e => { delete veilles[j]; throw e; }); return veilles[j]; };
+let scan = null;
+const scrute = () => scan = (scan || Promise.resolve()).then(cherche).catch(() => {});
+async function cherche() { // la suite de chaque histoire, dans les éditions arrivées depuis la dernière fois
+  let change = false;
+  for (const f of [...G.suivis]) for (const j of jours.filter(j => j > f.vu).reverse()) {
+    const [v, e] = await veilleDu(j); if (!G.suivis.includes(f)) break;
+    const c = [...e.items.filter(i => i.r !== 'savoir'), ...v.articles.filter(a => a.t > +enDate(f.jour) - 288e5).sort((a, b) => b.echos - a.echos || b.t - a.t).map(a => ({ ...a, sources: [{ nom: a.nom, lien: a.lien }] }))];
+    let n = 0; for (const a of c) {
+      if (n >= 3) break; if (!estSuite(f, a) || (a.lourd && !f.lourd) || bloquee({ ...a, resume: a.resume || '' }) || [f, ...f.maj].some(x => proches(x.titre, a.titre) || x.sources.some(s => a.sources.some(t => t.lien === s.lien)))) continue;
+      f.maj.push({ r: a.r, titre: a.titre, resume: a.resume || '', ...(a.cle && { cle: a.cle }), sources: a.sources, jour: j }); n++;
+    }
+    f.maj = f.maj.slice(-20); f.vu = j; change = true;
+  }
+  if (change) { sauveG(); if (!suite && !$('feuille').open) rafraichit(); }
+}
+const majDuJour = () => G.suivis.flatMap(f => f.maj.filter(m => m.jour === ed.jour || (!m.lu && ed.jour === jours[0])).map(m => ({ f, m })));
+const court = d => enDate(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
+function rappel(c, it) { // « ce qui s'était passé », sous une info qui prolonge une histoire suivie
+  const f = suiviDe(it); if (!f || cleDe(f) === cleDe(it)) return; const k = f.maj.findIndex(m => cleDe(m) === cleDe(it)), av = f.maj.slice(0, k).filter(m => m.jour < f.maj[k].jour).at(-1);
+  if (!f.maj[k].lu) { f.maj[k].lu = 1; sauveG(); }
+  const b = el('div', 'rappel'); b.append(el('b', '', 'Ce qui s\'était passé'), el('p', '', `${maj1(court(f.jour))} : ${f.titre}${/[.!?…]$/.test(f.titre) ? '' : '.'} ${f.resume}`)); if (av) b.append(el('p', '', `${maj1(court(av.jour))} : ${av.titre}`)); c.append(b);
+}
+function ficheSuivi(f) {
+  feuille('Histoire suivie', z => {
+    const l = el('div', 'fil'); for (const x of [...f.maj].reverse().concat(f)) { const p = el('p'), a = el('a', '', x.sources[0].nom); if (/^https?:\/\//.test(x.sources[0].lien)) { a.href = x.sources[0].lien; a.target = '_blank'; a.rel = 'noopener noreferrer'; } p.append(el('small', '', maj1(court(x.jour)) + (x === f ? ', le début' : '')), el('b', '', x.titre), a); l.append(p); }
+    if (!f.maj.length) z.append(el('p', 'aide', 'Pas encore de suite. Elle apparaîtra en haut de ton édition.')); z.append(l, el('h3', '', 'Mots-clés'));
+    const m = el('div', 'puces'), info = el('p', 'aide'); z.append(m, info);
+    const relance = () => { f.vu = f.jour; sauveG(); peint(); scrute(); };
+    const peint = () => { m.textContent = ''; for (const x of f.mots) m.append(bouton('puce', f.mots.length > 1 ? x + ' ×' : x, () => { if (f.mots.length < 2) return toast('Garde au moins un mot-clé.'); f.mots = f.mots.filter(y => y !== x); relance(); }));
+      const t = f.mots.length > 1 ? 'Une info est une suite si elle contient tous ces mots.' : 'Une info est une suite si elle contient ce mot.'; info.textContent = typo(t);
+      veilleDu(jours[0]).then(([v]) => { if (!v.articles.length) return; const n = v.articles.filter(a => estSuite(f, a)).length; info.textContent = typo(`${t} Ce matin : ${n} article${s_(n)}.${n > 8 ? ' C\'est large, ajoute un mot plus précis.' : ''}`); }).catch(() => {}); }; peint();
+    const g = el('form', 'ajout'), i = el('input'); i.placeholder = 'Ajouter un mot-clé'; i.setAttribute('aria-label', i.placeholder); i.maxLength = 40; g.append(i, el('button', 'plein', 'Ajouter')); g.onsubmit = e => { e.preventDefault(); const v = i.value.trim(); if (v.length < 2) return; if (!f.mots.includes(v)) f.mots.push(v); i.value = ''; relance(); }; z.append(g);
+    z.append(bouton('leger large', 'Ne plus suivre', () => { fermeFeuille(); lacheSuivi(f); if (suite) montre(pos, ''); else rafraichit(); }));
+  });
+}
+
+/* ── Le robot va-t-il bien ? ── */
+const DEPOT = /^([\w-]+)\.github\.io$/.test(location.hostname) ? `${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : '';
+let robot = null;
+async function etatRobot() { // demandé à GitHub seulement si l'édition du jour manque
+  if (!DEPOT || robot && Date.now() - robot.t < 3e5) return; robot = { t: Date.now() };
+  try { const r = await fetch(`https://api.github.com/repos/${DEPOT}/actions/runs?per_page=5&branch=main`, { signal: AbortSignal.timeout(7000) }); if (!r.ok) return; robot.l = (await r.json()).workflow_runs.filter(x => /edition\.yml/.test(x.path) && iso(new Date(x.created_at)) === auj()); if (!suite && vue === 'aujourdhui') rafraichit(); } catch {}
+}
+function alerteRobot() {
+  const h = new Date().getHours(); if (ed.jour !== jours[0] || ed.exemple) return null;
+  if (ed.jour < auj()) {
+    if (h < 7) return null; etatRobot(); const l = robot?.l;
+    return ['L\'édition de ce matin n\'est pas sortie', !l ? 'Voici la dernière en attendant.' : !l.length ? 'GitHub n\'a pas encore lancé le robot, il a parfois du retard. Voici la dernière en attendant.' : l.some(x => x.status !== 'completed') ? 'Le robot y travaille en ce moment. Reviens dans cinq minutes.' : 'Le robot a tourné, mais il n\'a pas pu la préparer. Voici la dernière en attendant.', true];
+  }
+  const F = ed.flux || [], ko = F.filter(s => !s.n), vides = [...new Set(F.map(s => s.r))].filter(r => F.filter(s => s.r === r).every(s => !s.n)), m = [];
+  if (ed.redaction === 'brute') m.push('L\'IA n\'a pas répondu, les textes sont ceux des médias.');
+  if (vides.length) m.push(`Aucune source ne répond pour : ${vides.map(r => RUB[r]?.nom || r).join(', ')}.`); else if (ko.length >= Math.max(5, F.length * .2)) m.push(`${ko.length} sources sur ${F.length} ne répondent pas.`);
+  const lent = ko.filter(s => s.panne === 3); if (!vides.length && lent.length) m.push(`${lent.map(s => s.nom).join(', ')} ne répond${lent.length > 1 ? 'ent' : ''} plus depuis trois éditions.`);
+  return m.length ? ['Édition un peu dégradée', m.join(' '), false] : null;
 }
 
 /* ── État de lecture ── */
@@ -117,11 +190,14 @@ function accueil() {
   const l = liste(), n = l.filter(estLu).length, reste = l.filter(i => !estLu(i)), fini = !reste.length;
   ciel(fini ? 'fin' : reste[0].r); dessineArc($('arc'), n / ed.vis.length, true);
   const [j1, ...j2] = jourFr(ed.jour).split(' '); $('date').replaceChildren(el('span', '', maj1(j1) + ' '), el('span', '', j2.join(' ')));
-  const min = Math.max(1, Math.round(reste.length * .38)), vieux = ed.jour < auj() && ed.jour === jours[0] && new Date().getHours() >= 8;
+  const min = Math.max(1, Math.round(reste.length * .38)), al = alerteRobot();
   $('etat').textContent = fini ? (soirOuvert() ? 'Tu es à jour.' : `Tu es à jour. Une dernière info t’attend à ${HEURE_SOIR} h.`) : `${reste.length} info${s_(reste.length)}${n ? ' à lire' : ''}, environ ${min} min`;
   $('actions').hidden = false; $('lancer').textContent = fini ? 'Relire' : n ? 'Reprendre' : 'Commencer';
   $('lancer').onclick = () => ouvrir(l, fini ? 0 : l.indexOf(reste[0]), true);
-  const s = $('sommaire'); s.textContent = ''; if (vieux) s.append(el('p', 'note', 'Voici la dernière édition. Celle du jour n\'est pas encore arrivée.'));
+  const s = $('sommaire'); s.textContent = ''; if (al) { const b = el('div', 'panne'); b.setAttribute('role', 'status'); b.append(el('b', '', al[0]), el('p', '', al[1])); const g = el('div', 'puces'); g.append(al[2] ? bouton('puce', 'Réessayer', () => { robot = null; charge(); }) : bouton('puce', 'Voir les sources', () => { $('ouvreReglages').click(); const d = $('flux').parentNode; d.open = true; d.scrollIntoView(); })); if (al[2] && DEPOT) { const a = el('a', 'puce', 'Voir le robot'); a.href = `https://github.com/${DEPOT}/actions`; a.target = '_blank'; a.rel = 'noopener'; g.append(a); } b.append(g); s.append(b); }
+  const mj = majDuJour(); if (mj.length) {
+    const nv = mj.filter(x => !x.m.lu), b = el('button', 'ligne suivie' + (nv.length ? '' : ' lue')), pa = el('span', 'pastille'), c = el('span'); b.type = 'button'; pa.innerHTML = svg(IC.suivre); c.append(el('b', '', 'Du nouveau dans ce que tu suis'), el('span', 'une', (nv[0] || mj[0]).m.titre)); b.append(pa, c, el('span', 'reste', nv.length ? (mj.length > 1 ? String(nv.length) : '') : 'Lu')); b.onclick = () => ouvrir(mj.map(x => x.m), mj.indexOf(nv[0] || mj[0])); s.append(b);
+  }
   if (new Date().getDay() === 0) s.append(bouton('semaine', 'Le bilan de ta semaine', () => { va('gardees'); }, IC.garder));
   for (const r of ORDRE) {
     const items = ed.vis.filter(i => i.r === r); if (!items.length) continue;
@@ -131,7 +207,6 @@ function accueil() {
     b.append(pa, c, el('span', 'reste', ferme ? '' : nl.length ? (items.length > 1 ? String(nl.length) : '') : 'Lu'));
     b.onclick = () => ferme ? ouvrir(liste(), liste().length, true) : ouvrir(liste(), liste().indexOf(nl[0] || items[0]), true); s.append(b);
   }
-  if (ed.redaction === 'brute') s.append(el('p', 'note', 'Édition sans résumés : la clé Gemini manque ou n\'a pas répondu ce matin.'));
   if (ed.exemple) s.append(el('p', 'note', 'Édition de démonstration, composée à la main avec les actus du 27 décembre.'));
 }
 
@@ -180,6 +255,7 @@ function montre(i, sens) {
 function carte(c, it) {
   const r = el('p', 'rub'); r.innerHTML = svg(RUB[it.r].ic); r.append(RUB[it.r].nom + (suite.edition ? '' : `, ${enDate(it.jour).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}`));
   c.append(r, el('h2', '', it.titre)); if (it.resume) c.append(el('p', 'texte', it.resume)); if (it.cle) c.append(el('p', 'cle', it.cle));
+  rappel(c, it);
   const li = el('div', 'liens');
   for (const s of it.sources) { if (!/^https?:\/\//.test(s.lien)) continue; const a = el('a', '', s.nom); a.href = s.lien; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); }
   c.append(li);
@@ -189,6 +265,7 @@ function carte(c, it) {
     const b1 = bouton('geste', g ? 'Gardée' : 'Garder', () => { if (g) retire(it); else { garde(it); toast('Gardée pour plus tard.'); } peint(); }, IC.garder); b1.setAttribute('aria-pressed', !!g);
     const b2 = bouton('geste', 'Pour la classe', () => { if (cl) { g.tags = g.tags.filter(x => x !== 'Classe'); sauveG(); } else { garde(it, true); toast('Gardée pour la classe.'); } peint(); }, IC.classe); b2.setAttribute('aria-pressed', !!cl);
     z.append(b1, b2); if (suite.edition) z.append(bouton('geste', 'Masquer', () => masquer(it), IC.masquer));
+    if (suivable(it)) { const f = suiviDe(it), b = bouton('geste', f ? 'Suivie' : 'Suivre', () => { if (f) return ficheSuivi(f); const n = suis(it); toast('Tu suis cette histoire.', 'Mots-clés', () => ficheSuivi(n)); peint(); }, IC.suivre); b.setAttribute('aria-pressed', !!f); z.append(b); }
     if (cl && it.classe) t.append(el('p', 'idee', it.classe));
     if (cl) z.append(bouton('geste', 'En faire un exercice', () => exercice(it), '<path d="M4.500 19.500l1-4.500L16 4.500l3.500 3.500L9 18.500zM13.500 7l3.500 3.500"/>'));
     if (g) { for (const x of g.tags) if (x !== 'Classe') t.append(bouton('tag', x + ' ×', () => { g.tags = g.tags.filter(y => y !== x); sauveG(); peint(); })); t.append(bouton('tag vide', 'Ajouter un tag', () => choixTag(g, peint), IC.plus)); }
@@ -222,7 +299,7 @@ function bloque(type, v) {
 function masquer(it) {
   feuille('Ne plus voir', z => {
     z.append(el('p', 'aide', 'Un sujet qui contient ce mot :'));
-    const c = el('div', 'puces'), m = [...new Set([it.titre.match(/^([\p{Lu}][\p{L}'’-]{2,}) :/u)?.[1], ...[it.titre, it.resume].flatMap(t => [...t.matchAll(/(^|[.!?:«] ?)?((?:[\p{Lu}][\p{L}-]{2,})(?: [\p{Lu}][\p{L}-]{2,})*)/gu)].filter(x => x[1] === undefined || x[2].includes(' ')).map(x => x[2]))].filter(Boolean))].slice(0, 6);
+    const c = el('div', 'puces'), m = [...new Set([it.titre.match(/^([\p{Lu}][\p{L}'’-]{2,}) :/u)?.[1], ...nomsPropres(it)].filter(Boolean))].slice(0, 6);
     for (const x of m) c.append(bouton('puce', x, () => { fermeFeuille(); bloque('mots', x); })); z.append(c, champBloque());
     z.append(el('p', 'aide', 'Tout ce qui vient de :')); const s = el('div', 'puces'); for (const x of it.sources) s.append(bouton('puce', x.nom, () => { fermeFeuille(); bloque('sources', x.nom); })); z.append(s);
   });
@@ -273,6 +350,7 @@ async function gardees() {
     const tout = [...miennes, ...top]; sem.append(el('p', '', !tout.length ? 'Le bilan se remplit au fil des éditions.' : `${miennes.length ? `${miennes.length} gardée${s_(miennes.length)} et ` : ''}${top.length} info${s_(top.length)} à retenir.`));
     if (tout.length) { const a = el('div', 'deux'); a.append(bouton('plein', 'Lire', () => ouvrir(tout, 0)), bouton('leger', 'Écouter', () => joueVoix(tout), IC.ecoute)); sem.append(a); }
   }).catch(() => {});
+  if (G.suivis.length) { const h = el('section', 'suivis'); h.append(el('h2', '', 'Tu suis')); for (const f of G.suivis) { const d = f.maj.at(-1), nv = f.maj.filter(m => !m.lu).length, b = el('button', 'ligne'), pa = el('span', 'pastille'), c = el('span'); b.type = 'button'; pa.dataset.ciel = f.r; pa.innerHTML = svg(IC.suivre); c.append(el('b', '', f.titre), el('span', 'une', d ? `${maj1(court(d.jour))} : ${d.titre}` : `Rien de neuf depuis le ${court(f.jour)}`)); b.append(pa, c, el('span', 'reste', nv ? String(nv) : '')); b.onclick = () => ficheSuivi(f); h.append(b); } outils.before(h); }
   if (!n) { l.append(el('p', 'videl', 'Pendant ta lecture, touche « Garder » pour lire plus tard, ou « Pour la classe » pour retrouver une info exploitable en maths.')); return; }
   const q = el('input', 'cherche'); q.type = 'search'; q.placeholder = 'Chercher dans tes infos'; q.value = F.q; q.setAttribute('aria-label', q.placeholder); q.oninput = () => { F.q = q.value; corps(); }; outils.append(q);
   const p = el('div', 'puces defile'); outils.append(p);
@@ -357,7 +435,7 @@ $('ouvreReglages').onclick = () => {
   blocInstall(); blocNoir(); window.PERSO?.compte($('compteZone')); const a = $('archives'), t = lire('lus', {}); a.textContent = '';
   for (const j of jours) { const b = bouton('', maj1(jourFr(j)), async () => { $('reglages').close(); await charge(j); }); b.append(el('span', '', ed && j === ed.jour ? 'Affichée' : t[j] ? 'Ouverte' : '')); a.append(b); }
   const f = $('flux'); f.textContent = ''; if (!ed?.flux?.length) f.append(el('p', '', 'Visible à partir de la première édition du robot.'));
-  for (const s of ed?.flux || []) { const p = el('p'); p.append(el('span', '', `${s.nom} (${RUB[s.r]?.nom || s.r})`), el('span', '', s.n ? `${s.n} articles` : 'En panne')); f.append(p); }
+  for (const s of ed?.flux || []) { const p = el('p'); p.append(el('span', '', `${s.nom} (${RUB[s.r]?.nom || s.r})`), el('span', '', s.n ? `${s.n} articles` : s.panne > 1 ? `En panne, ${s.panne} éditions` : 'En panne')); f.append(p); }
   $('reglages').showModal();
 };
 $('fermeReglages').onclick = () => $('reglages').close(); $('reglages').onclick = e => { if (e.target === $('reglages')) $('reglages').close(); };
@@ -371,7 +449,7 @@ async function charge(j) {
   try {
     if (!j) { jours = (await va_('data/index.json')).jours; j = jours[0]; } const e = await va_(`data/${j}.json`);
     e.items = e.items.filter(i => RUB[i.r] && i.sources?.length); ed = e; calcule(); lus = new Set(lire('lus', {})[j] || []); $('arc').textContent = '';
-    journee(); if (vue === 'aujourdhui') scrollTo(0, 0); rafraichit(); fetch('audio/brief.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(b => { brief = b; }).catch(() => {});
+    journee(); scrute(); if (vue === 'aujourdhui') scrollTo(0, 0); rafraichit(); fetch('audio/brief.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(b => { brief = b; }).catch(() => {});
   } catch (x) {
     if (ed) return; console.warn(x); $('date').textContent = 'Pas de connexion';
     const d = el('div', 'erreur'); d.append(el('p', '', 'L\'édition n\'a pas pu être chargée. Vérifie ta connexion, puis réessaie.'), bouton('', 'Réessayer', () => { $('date').textContent = 'Chargement…'; charge(); })); $('sommaire').replaceChildren(d);
@@ -380,9 +458,17 @@ async function charge(j) {
 let vu = Date.now();
 document.addEventListener('visibilitychange', () => { if (document.hidden) { vu = Date.now(); return; } applique(); if (suite || A.mode) return; if (Date.now() - vu > 18e5 || ed?.jour !== auj()) charge(); else if (ed) { rafraichit(); journee(); } });
 
-window.AJ = { $, el, bouton, rond, svg, IC, RUB, typo, nu, s_, lire, ecrire, auj, iso, enDate, maj1, toast, feuille, fermeFeuille, empile, depile, G, sauveG, ecouteurs, rafraichit, va, json: va_, telecharge, cleDe, vue: () => vue };
+window.AJ = { $, el, bouton, rond, svg, IC, RUB, typo, nu, s_, lire, ecrire, auj, iso, enDate, maj1, toast, feuille, fermeFeuille, empile, depile, G, sauveG, ecouteurs, rafraichit, va, json: va_, telecharge, cleDe, scrute, vue: () => vue };
 document.addEventListener('DOMContentLoaded', () => { applique(); va(location.hash.slice(1) || 'aujourdhui', false); charge(); rafraichit(); });
 if ('serviceWorker' in navigator) navigator.serviceWorker.addEventListener('message', e => { if (e.data?.type === 'ouvre-bugs') { while (pile.length) pile.pop()(); window.PERSO?.bugs(); } else if (e.data?.type === 'bug') window.PERSO?.nouveauBug(); });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+/* Nouvelle version : l'appli se recharge seule, jamais pendant une lecture, une saisie ou un envoi */
+if ('serviceWorker' in navigator) {
+  const deja = !!navigator.serviceWorker.controller; let neuve = false, reg = null, verif = Date.now();
+  const recharge = () => { if (!neuve || suite || pile.length || A.mode || document.querySelector('dialog[open]') || /INPUT|TEXTAREA/.test(document.activeElement?.tagName) || window.PERSO?.enCours?.()) return; neuve = false; try { sessionStorage.setItem('ajour-neuve', 1); } catch {} location.reload(); };
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (deja) { neuve = true; recharge(); } }); setInterval(recharge, 3000);
+  navigator.serviceWorker.register('sw.js').then(r => { reg = r; }).catch(() => {});
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && reg && Date.now() - verif > 6e5) { verif = Date.now(); reg.update().catch(() => {}); } });
+  try { if (sessionStorage.getItem('ajour-neuve')) { sessionStorage.removeItem('ajour-neuve'); addEventListener('load', () => toast('L\'appli vient de se mettre à jour.')); } } catch {}
+}
 try { navigator.storage?.persist?.(); } catch {}
 }

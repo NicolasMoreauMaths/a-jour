@@ -33,15 +33,15 @@ function pousse() {
 }
 /* Infos gardées : rangées dans le même document, sous « ajour » */
 let muet = false;
-ecouteurs.push(() => { if (muet || !S) return; S.ajour = { gardes: G.gardes, clubVus: G.clubVus, bloque: G.bloque }; change(); });
+ecouteurs.push(() => { if (muet || !S) return; S.ajour = { gardes: G.gardes, clubVus: G.clubVus, bloque: G.bloque, suivis: G.suivis }; change(); });
 function fusionne() {
   const a = S.ajour, premiere = !lire('fusion-' + (user?.uid || ''), false); muet = true;
   if (a) {
-    if (premiere) { const k = new Set((a.gardes || []).map(AJ.cleDe)); G.gardes = [...(a.gardes || []), ...G.gardes.filter(g => !k.has(AJ.cleDe(g)))].sort((x, y) => y.le - x.le); G.clubVus = [...new Set([...(a.clubVus || []), ...G.clubVus])]; for (const t of ['mots', 'sources']) G.bloque[t] = [...new Set([...(a.bloque?.[t] || []), ...G.bloque[t]])]; }
-    else { G.gardes = a.gardes || []; G.clubVus = a.clubVus || []; G.bloque = { mots: a.bloque?.mots || [], sources: a.bloque?.sources || [] }; }
+    if (premiere) { const k = new Set((a.gardes || []).map(AJ.cleDe)); G.gardes = [...(a.gardes || []), ...G.gardes.filter(g => !k.has(AJ.cleDe(g)))].sort((x, y) => y.le - x.le); G.clubVus = [...new Set([...(a.clubVus || []), ...G.clubVus])]; for (const t of ['mots', 'sources']) G.bloque[t] = [...new Set([...(a.bloque?.[t] || []), ...G.bloque[t]])]; const v = new Set((a.suivis || []).map(f => f.id)); G.suivis = [...(a.suivis || []), ...G.suivis.filter(f => !v.has(f.id))]; }
+    else { G.gardes = a.gardes || []; G.clubVus = a.clubVus || []; G.bloque = { mots: a.bloque?.mots || [], sources: a.bloque?.sources || [] }; G.suivis = a.suivis || G.suivis; }
   }
-  sauveG(); muet = false; ecrire('fusion-' + (user?.uid || ''), true);
-  if (premiere) { S.ajour = { gardes: G.gardes, clubVus: G.clubVus, bloque: G.bloque }; change(); }
+  sauveG(); muet = false; AJ.scrute(); ecrire('fusion-' + (user?.uid || ''), true);
+  if (premiere) { S.ajour = { gardes: G.gardes, clubVus: G.clubVus, bloque: G.bloque, suivis: G.suivis }; change(); }
 }
 
 /* ── Connexion ── */
@@ -293,7 +293,7 @@ async function synchros() {
   } catch {}
 }
 
-window.PERSO = { dessine: v => v === 'loisirs' ? loisirs() : moi(), compte, bugs: ouvreBugs, nouveauBug: () => chargeBugs(false) };
+window.PERSO = { dessine: v => v === 'loisirs' ? loisirs() : moi(), compte, bugs: ouvreBugs, nouveauBug: () => chargeBugs(false), enCours: () => enAttente };
 if (location.hash === '#bugs') versBugs = true;
 (async () => {
   try { const r = await fetch('data/exemple.json'); if (r.ok) { mode = 'demo'; const x = await r.json(); poseBugs(x.bugs || null); S = forme(x); rafraichit(); return; } } catch {} // présent uniquement dans l'aperçu
