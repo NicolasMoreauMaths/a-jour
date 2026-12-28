@@ -1,75 +1,13 @@
-name: Édition du matin
-
-on:
-  schedule:
-    - cron: '23 3 * * *'   # 4 h 23 l'hiver, 5 h 23 l'été
-    - cron: '41 5 * * *'   # deuxième essai, ignoré si l'édition existe déjà
-  push:
-    branches: [main]
-  workflow_dispatch:
-    inputs:
-      forcer:
-        description: "Refaire l'édition du jour"
-        type: boolean
-        default: true
-
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
-concurrency:
-  group: edition
-  cancel-in-progress: false
-
+name: Essai du robot
+on: { push: { branches: [essai-robot] } }
+permissions: { contents: read }
 jobs:
-  edition:
+  essai:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
-        with:
-          node-version: 24
-      - name: Préparer l'édition
-        # En cas de panne des sources, on publie quand même l'appli avec la dernière édition.
-        continue-on-error: true
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          FORCER: ${{ inputs.forcer || 'false' }}
-        run: node robot/robot.mjs
-      - name: Enregistrer l'édition
-        run: |
-          git config user.name "robot du matin"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data
-          git diff --cached --quiet || { git commit -m "Édition du $(TZ=Europe/Paris date +%F)"; git pull --rebase; git push; }
-      - name: Préparer la voix
-        id: voix
-        uses: actions/cache@v6
-        with:
-          path: ~/voix
-          key: voix-siwis-1
-      - name: Enregistrer le podcast
-        # Sans podcast, l'appli lit avec la voix du téléphone.
-        continue-on-error: true
-        run: |
-          mkdir -p ~/voix
-          [ -d ~/voix/vits-piper-fr_FR-siwis-medium ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fr_FR-siwis-medium.tar.bz2 | tar xj -C ~/voix
-          python3 -m venv ~/venv
-          ~/venv/bin/pip install -q sherpa-onnx==1.13.8 soundfile numpy
-          ~/venv/bin/python robot/voix.py ~/voix/vits-piper-fr_FR-siwis-medium audio
-      - name: Assembler le site
-        run: |
-          mkdir _site
-          cp -r index.html app.js perso.js style.css sw.js manifest.webmanifest icon-192.png fonts icons lib data _site/
-          [ -d audio ] && cp -r audio _site/ || true
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v5
+        with: { node-version: 24 }
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: node essai/sonde.mjs
