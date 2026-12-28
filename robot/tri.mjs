@@ -51,6 +51,9 @@ export function estBloque(a, sujets, mots, sources) {
 
 // Calendrier des sorties : lit la page « 20XX en jeu vidéo » de Wikipédia
 const MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+// Reconnaît les consoles où qu'elles soient dans la ligne : texte, lien ou modèle Wikipédia ({{…|PS5|XBS}})
+const CONSOLES = [['PC', /\b(windows|win|pc|microsoft windows)\b/i], ['PS5', /\b(playstation 5|ps5)\b/i], ['PS4', /\b(playstation 4|ps4)\b/i], ['Xbox Series', /\b(xbox series( x\/s)?|xbs|xsx|xs|xsxs|xbox series x)\b/i], ['Xbox One', /\b(xbox one|xbo|xone|one)\b/i], ['Switch 2', /\b(switch 2|ns2|sw2)\b/i], ['Switch', /\b(switch(?! 2)|ns|nsw)\b/i], ['Mac', /\b(mac|macos|osx|os x)\b/i], ['Mobile', /\b(ios|android|mobile)\b/i]];
+const consoles = s => CONSOLES.filter(([, re]) => re.test(s)).map(([n]) => n).join(', ');
 export function lireSorties(wiki, annee) {
   const out = []; let date = null;
   for (let l of wiki.split('\n')) {
@@ -59,9 +62,10 @@ export function lireSorties(wiki, annee) {
     const d = s.match(new RegExp(`^[*:;'\\s]*(\\d{1,2})(?:er)?\\s+(${MOIS.join('|')})\\b`));
     if (d) date = `${annee}-${String(MOIS.indexOf(d[2]) + 1).padStart(2, '0')}-${d[1].padStart(2, '0')}`;
     else if (/^\*[^*]/.test(l) && !/''/.test(l)) date = null;
+    const suite = l.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, '').replace(/^.*?''+.+?''+/, '');
     l = l.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/\{\{[^{}]*\}\}/g, '');
     const m = l.match(/''+(.+?)''+\s*(?:\(([^)]*)\))?/);
-    if (date && m && m[1].length < 90) out.push({ date, titre: propre(m[1]), supports: propre(m[2] || '').replace(/PlayStation /g, 'PS').replace(/Nintendo /g, '').replace(/Windows/g, 'PC') });
+    if (date && m && m[1].length < 90) out.push({ date, titre: propre(m[1]), supports: consoles(suite), brut: suite.trim().slice(0, 120) });
   }
   return out;
 }
