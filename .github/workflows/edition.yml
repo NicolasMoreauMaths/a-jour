@@ -11,10 +11,10 @@ jobs:
         with: { node-version: 24 }
       - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", FORCER: "true" }
         run: |
-          node essai/sonde2.mjs || true
+          curl -s 'https://www.bing.com/news/search?format=rss&mkt=fr-FR&q=Ever%20Fables%20jeu' | head -c 1500 | tr '\n' ' ' | sed 's/^/BING /'; echo
           node robot/robot.mjs
           node -e "const e=JSON.parse(require('fs').readFileSync('data/'+process.argv[1]+'.json'));for(const i of e.items)console.log('INFO',i.r,i.image?'IMG '+i.image.slice(0,90):'---',i.titre)" $(TZ=Europe/Paris date +%F)
-          python3 -m venv ~/venv && ~/venv/bin/pip install -q soundfile numpy faster-whisper
+          python3 -m venv ~/venv && ~/venv/bin/pip install -q soundfile numpy faster-whisper 'av<15'
           sudo apt-get install -y -q ffmpeg >/dev/null
           ~/venv/bin/python robot/voix.py aucune audio
           ~/venv/bin/python essai/verif.py

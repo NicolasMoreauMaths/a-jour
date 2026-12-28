@@ -31,6 +31,15 @@ for i in ed['items']:
     groupes[-1].append((t, {'cle': i['sources'][0]['lien'] + '|' + i['titre'], 'titre': i['titre'], 'r': i['r']}))
 groupes.append([("Tu es à jour. Bonne journée !", {'cle': 'fin', 'titre': 'Tu es à jour', 'r': 'fin'})])
 
+def regroupe(gs, taille=1500):
+    """Le gratuit autorise 10 demandes par jour : on dit plusieurs rubriques d'un seul souffle."""
+    out = [[]]
+    for g in gs:
+        if out[-1] and sum(len(t) for t, _ in out[-1]) + sum(len(t) for t, _ in g) > taille * 1.35: out.append([])
+        out[-1] = out[-1] + g
+        if sum(len(t) for t, _ in out[-1]) >= taille: out.append([])
+    return [g for g in out if g]
+
 def gemini(modele, texte):
     """Rend (echantillons, frequence)."""
     if '3.8' in modele:
@@ -39,7 +48,7 @@ def gemini(modele, texte):
     else:
         url, corps = f'models/{modele}:generateContent', {'contents': [{'parts': [{'text': texte}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': NOM}}}}}
     q = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/' + url, json.dumps(corps).encode(), {'content-type': 'application/json', 'x-goog-api-key': CLE})
-    r = json.load(urllib.request.urlopen(q, timeout=180))
+    r = json.load(urllib.request.urlopen(q, timeout=300))
     if '3.8' in modele: d = next(c['data'] for s in r.get('steps', []) for c in s.get('content', []) if c.get('data'))
     else: d = r['candidates'][0]['content']['parts'][0]['inlineData']['data']
     b = base64.b64decode(d)
@@ -68,7 +77,7 @@ def coupures(son, sr, tailles):
 
 def par_gemini():
     bouts, chap, total, sr, k, dernier = [], [], 0, 24000, 0, 0
-    for g in groupes:
+    for g in regroupe(groupes):
         texte, essais = '\n\n'.join(t for t, _ in g), 0
         while True:
             time.sleep(max(0, 7 - (time.time() - dernier))); dernier = time.time()
@@ -79,11 +88,11 @@ def par_gemini():
             except Exception as e:
                 essais += 1; code = getattr(e, 'code', 0); info = e.read().decode('utf-8', 'replace')[:300].replace('\n', ' ') if isinstance(e, urllib.error.HTTPError) else str(e)
                 print(f'{MODELES[k]} : {code} {info.replace(CLE, "***")}')
-                if essais >= (2 if code == 429 else 3): k += 1; essais = 0
+                if essais >= (1 if 'per day' in info else 3): k += 1; essais = 0
                 if k >= len(MODELES): return None
-                time.sleep(25 if code == 429 else 4)
+                time.sleep(25 if code == 429 and essais else 4)
         fort = float(np.abs(son).max()); son = son / max(.01, fort) * .89
-        for t, (_, c) in zip(coupures(son, sr, [len(t) for t, _ in g]), g):
+        for t, (_, c) in zip(coupures(son, sr, [len(t) + 14 for t, _ in g]), g):
             if c: chap.append({'t': round(total / sr + t, 2), **c})
         bouts += [son, np.zeros(int(sr * .55), np.float32)]; total += len(son) + int(sr * .55)
     print(f'Voix : {NOM}, {MODELES[k]}'); return np.concatenate(bouts), sr, chap, MODELES[k]

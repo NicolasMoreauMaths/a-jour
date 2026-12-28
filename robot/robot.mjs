@@ -4,7 +4,7 @@ import { SOURCES, DOSES, MAXI, FRAICHEUR, MODELES, MAX_LOURD, MIN_FOOT, VILLE, V
 import { SAVOIRS } from './savoirs.mjs';
 import * as MOTS from './mots.mjs';
 import { FILMS, ANIMES } from './club.mjs';
-import { estBloque, lireSorties, lireFlux, estLourd, estSanteNegative, dedoublonne, semblable, lienImage } from './tri.mjs';
+import { estBloque, lireSorties, lireFlux, estLourd, estSanteNegative, dedoublonne, semblable, lienImage, propre } from './tri.mjs';
 
 const DATA = process.env.DATA_DIR || new URL('../data/', import.meta.url).pathname;
 const CLE = (process.env.GEMINI_API_KEY || '').trim();
@@ -177,6 +177,10 @@ await Promise.all([...items, ...reserve].map(async i => {
   if (i.lourd) { delete i.image; return; }
   i.image ||= lus.find(a => a.image && (i.sources.some(s => s.lien === a.lien) || semblable(a.titre, i.titre) && !estLourd(a)))?.image || '';
   for (const s of i.sources) { if (i.image) break; if (/news\.google\./.test(s.lien)) continue; try { const p = await fetch(s.lien, { signal: AbortSignal.timeout(9000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; AJour/1.0; lecteur RSS personnel)' } }); if (p.ok) { const m = (await p.text()).slice(0, 3e5).match(/<meta[^>]+(?:property|name)=["']og:image["'][^>]*>/i)?.[0]; i.image = lienImage(m?.match(/content=["']([^"']+)/i)?.[1]); } } catch {} }
+  if (!i.image) try { // dernier recours : une recherche d'actualités, seulement si le titre trouvé parle bien du même sujet
+    const x = await (await fetch('https://www.bing.com/news/search?format=rss&mkt=fr-FR&q=' + encodeURIComponent(i.titre), { signal: AbortSignal.timeout(9000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; AJour/1.0; lecteur RSS personnel)' } })).text();
+    for (const b of x.match(/<item>[\s\S]*?<\/item>/g) || []) { const t = propre(b.match(/<title>([\s\S]*?)<\/title>/)?.[1]), u = lienImage(b.match(/<News:Image>([^<]+)/i)?.[1]); if (u && semblable(t, i.titre) && !estLourd({ titre: t })) { i.image = u + '&w=800&h=450&c=14'; break; } }
+  } catch {}
   if (!i.image) delete i.image;
 }));
 console.log(`Images : ${items.filter(i => i.image).length} sur ${items.length}`);
