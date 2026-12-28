@@ -16,8 +16,13 @@ export const VACANCES = [
   ['2026-12-19', '2027-01-03'], ['2027-02-06', '2027-02-21'], ['2027-04-03', '2027-04-18'], ['2027-07-03', '2027-09-01'],
 ];
 
-// Nombre d'infos par rubrique dans une édition.
-export const DOSES = { france: 4, education: 1, monde: 4, usa: 2, sport: 4, jeux: 1, trends: 3, positif: 1, savoir: 1 };
+// Nombre d'infos par rubrique, un jour ordinaire.
+export const DOSES = { france: 4, education: 1, monde: 4, usa: 2, sport: 4, jeux: 2, cinema: 2, trends: 3, positif: 1, savoir: 1 };
+// Les jours chargés : jusqu'où une rubrique peut monter, avec des infos vraiment importantes seulement.
+export const MAXI = { france: 7, education: 2, monde: 7, usa: 3, jeux: 4, cinema: 3 };
+
+// La voix du podcast (Gemini). Autres voix possibles : Charon, Kore, Aoede, Algieba, Vindemiatrix, Sadaltager…
+export const VOIX = 'Sulafat';
 
 // Dans le sport : minimum d'infos foot.
 export const MIN_FOOT = 2;
@@ -33,7 +38,7 @@ export const MOTS_BLOQUES = ['horoscope', 'loto', 'téléréalité'];
 export const SOURCES_BLOQUEES = ['Purepeople', 'Gala', 'Closer', 'Voici', 'Public', 'Melty', 'Demotivateur'];
 
 // Ancienneté maximum des articles, en heures.
-export const FRAICHEUR = { france: 30, education: 24 * 4, monde: 30, usa: 30, sport: 30, jeux: 48, trends: 24 * 7, positif: 24 * 7, savoir: 24 * 7 };
+export const FRAICHEUR = { france: 30, education: 24 * 4, monde: 30, usa: 30, sport: 30, jeux: 48, cinema: 72, trends: 24 * 7, positif: 24 * 7, savoir: 24 * 7 };
 
 // Si une source tombe en panne, le robot l'ignore et continue avec les autres.
 export const SOURCES = [
@@ -67,6 +72,13 @@ export const SOURCES = [
   { r: 'jeux', nom: 'Gamekult', url: 'https://www.gamekult.com/feed.xml' },
   { r: 'jeux', nom: 'JeuxVideo.com', url: 'https://www.jeuxvideo.com/rss/rss.xml' },
   { r: 'jeux', nom: 'Google Actualités', url: gnews('jeu vidéo (sortie OR "date de sortie" OR annonce) (PS5 OR "Switch 2" OR PC) when:2d') },
+
+  { r: 'cinema', nom: 'AlloCiné', url: 'https://www.allocine.fr/rss/news-cine.xml' },
+  { r: 'cinema', nom: 'Télérama', url: 'https://www.telerama.fr/rss/cinema.xml' },
+  { r: 'cinema', nom: 'Le Monde', url: 'https://www.lemonde.fr/cinema/rss_full.xml' },
+  { r: 'cinema', nom: 'Le Figaro', url: 'https://www.lefigaro.fr/rss/figaro_cinema.xml' },
+  { r: 'cinema', nom: 'franceinfo', url: 'https://www.franceinfo.fr/culture/cinema.rss' },
+  { r: 'cinema', nom: '20 Minutes', url: 'https://www.20minutes.fr/feeds/rss-cinema.xml' },
 
   { r: 'trends', nom: "L'ADN", url: 'https://www.ladn.eu/feed/' },
   { r: 'trends', nom: 'Know Your Meme', url: 'https://knowyourmeme.com/newsfeed.rss' },

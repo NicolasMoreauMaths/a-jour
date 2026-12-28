@@ -5,6 +5,14 @@ const decode = s => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => point(parseInt(h, 1
 export const propre = s => decode(decode((s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1'))).replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const balise = (x, n) => x.match(new RegExp(`<${n}(?:\\s[^>]*)?>([\\s\\S]*?)</${n}>`, 'i'))?.[1];
 
+// L'image fournie par le flux : assez grande pour l'écran, sans être énorme
+export const lienImage = u => { u = decode(decode(String(u || ''))).trim().replace(/^http:/, 'https:'); return /^https:\/\/[^\s"'<>]+$/.test(u) && u.length < 700 && !/(pixel|tracking|feedburner|\.gif|\.mp4|\.mp3|\/logo)/i.test(u) ? u : ''; };
+function image(b) {
+  const l = [...b.matchAll(/<(?:media:content|media:thumbnail|enclosure)\b[^>]*>/gi)].map(m => m[0]).filter(t => !/type="(?!image)|medium="(?!image)/i.test(t)).map(t => ({ u: lienImage(t.match(/\burl="([^"]+)"/i)?.[1]), w: +t.match(/\bwidth="(\d+)"/i)?.[1] || 800 }));
+  const h = decode(b.replace(/<!\[CDATA\[|\]\]>/g, '')).match(/<img[^>]+src=["']([^"']+)/i); if (h) l.push({ u: lienImage(h[1]), w: 799 });
+  const note = w => w < 320 ? 2 : w > 2000 ? 1 : 0; return l.filter(x => x.u).sort((x, y) => note(x.w) - note(y.w))[0]?.u || '';
+}
+
 export function lireFlux(xml, src) {
   const blocs = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || xml.match(/<entry[\s>][\s\S]*?<\/entry>/gi) || [];
   return blocs.map(b => {
@@ -22,7 +30,7 @@ export function lireFlux(xml, src) {
       texte = '';
     }
     const t = Date.parse(propre(balise(b, 'pubDate') || balise(b, 'published') || balise(b, 'updated') || balise(b, 'dc:date')));
-    return { r: src.r, foot: !!src.foot, nom, titre, lien, texte: texte.slice(0, 500), t: Number.isNaN(t) ? null : t };
+    return { r: src.r, foot: !!src.foot, nom, titre, lien, texte: texte.slice(0, 500), image: trend ? '' : image(b), t: Number.isNaN(t) ? null : t };
   }).filter(a => a.titre && /^https?:\/\//.test(a.lien));
 }
 
@@ -82,7 +90,7 @@ export function dedoublonne(liste) {
   for (const a of liste) {
     const d = out.find(b => b.lien === a.lien || semblable(a.titre, b.titre));
     if (!d) out.push({ ...a, echos: 1, autres: [] });
-    else if (d.nom !== a.nom) { d.echos++; if (d.autres.length < 2) d.autres.push({ nom: a.nom, lien: a.lien }); if (!d.texte) d.texte = a.texte; }
+    else if (d.nom !== a.nom) { d.echos++; if (d.autres.length < 2) d.autres.push({ nom: a.nom, lien: a.lien }); if (!d.texte) d.texte = a.texte; if (!d.image) d.image = a.image; }
   }
   return out;
 }

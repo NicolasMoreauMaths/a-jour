@@ -1,13 +1,23 @@
 name: Essai du robot
 on: { push: { branches: [essai-robot] } }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   essai:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
-      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
-        run: node essai/sonde.mjs
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", FORCER: "true" }
+        run: |
+          node essai/sonde2.mjs || true
+          node robot/robot.mjs
+          node -e "const e=JSON.parse(require('fs').readFileSync('data/'+process.argv[1]+'.json'));for(const i of e.items)console.log('INFO',i.r,i.image?'IMG '+i.image.slice(0,90):'---',i.titre)" $(TZ=Europe/Paris date +%F)
+          python3 -m venv ~/venv && ~/venv/bin/pip install -q soundfile numpy faster-whisper
+          sudo apt-get install -y -q ffmpeg >/dev/null
+          ~/venv/bin/python robot/voix.py aucune audio
+          ~/venv/bin/python essai/verif.py
+      - run: |
+          git config user.name essai; git config user.email essai@users.noreply.github.com
+          mkdir -p essai/resultat; cp data/*.json audio/* essai/resultat/; git add -f essai/resultat; git commit -qm "Résultat d'essai"; git push
