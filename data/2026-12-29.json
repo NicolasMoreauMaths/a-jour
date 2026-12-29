@@ -1,0 +1,763 @@
+{
+ "jour": "2026-12-29",
+ "cree": "2026-12-29T04:54:08.170Z",
+ "redaction": "gemini-3.5-flash-lite",
+ "mot": "Aujourd'hui, la seule consigne est de ralentir.",
+ "ville": {
+  "nom": "L'Haÿ-les-Roses",
+  "lat": 48.78,
+  "lon": 2.337
+ },
+ "meteo": {
+  "current": {
+   "time": "2026-12-29T05:45",
+   "interval": 900,
+   "temperature_2m": 8.5,
+   "weather_code": 3,
+   "is_day": 0
+  },
+  "hourly": {
+   "time": [
+    "2026-12-29T00:00",
+    "2026-12-29T01:00",
+    "2026-12-29T02:00",
+    "2026-12-29T03:00",
+    "2026-12-29T04:00",
+    "2026-12-29T05:00",
+    "2026-12-29T06:00",
+    "2026-12-29T07:00",
+    "2026-12-29T08:00",
+    "2026-12-29T09:00",
+    "2026-12-29T10:00",
+    "2026-12-29T11:00",
+    "2026-12-29T12:00",
+    "2026-12-29T13:00",
+    "2026-12-29T14:00",
+    "2026-12-29T15:00",
+    "2026-12-29T16:00",
+    "2026-12-29T17:00",
+    "2026-12-29T18:00",
+    "2026-12-29T19:00",
+    "2026-12-29T20:00",
+    "2026-12-29T21:00",
+    "2026-12-29T22:00",
+    "2026-12-29T23:00",
+    "2026-12-30T00:00",
+    "2026-12-30T01:00",
+    "2026-12-30T02:00",
+    "2026-12-30T03:00",
+    "2026-12-30T04:00",
+    "2026-12-30T05:00",
+    "2026-12-30T06:00",
+    "2026-12-30T07:00",
+    "2026-12-30T08:00",
+    "2026-12-30T09:00",
+    "2026-12-30T10:00",
+    "2026-12-30T11:00",
+    "2026-12-30T12:00",
+    "2026-12-30T13:00",
+    "2026-12-30T14:00",
+    "2026-12-30T15:00",
+    "2026-12-30T16:00",
+    "2026-12-30T17:00",
+    "2026-12-30T18:00",
+    "2026-12-30T19:00",
+    "2026-12-30T20:00",
+    "2026-12-30T21:00",
+    "2026-12-30T22:00",
+    "2026-12-30T23:00"
+   ],
+   "precipitation_probability": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    3,
+    5,
+    0,
+    3,
+    5,
+    3,
+    3,
+    0,
+    8,
+    10,
+    13,
+    8,
+    10,
+    8,
+    10,
+    23,
+    33,
+    38,
+    45,
+    60,
+    68,
+    85,
+    85,
+    88,
+    93,
+    98,
+    95,
+    90,
+    83,
+    70,
+    63,
+    38,
+    20,
+    3
+   ],
+   "temperature_2m": [
+    9.1,
+    9.1,
+    9.1,
+    9.1,
+    8.7,
+    8.5,
+    8.4,
+    8.1,
+    8.1,
+    7.9,
+    8,
+    8.5,
+    9,
+    9.5,
+    10,
+    10.3,
+    10,
+    9.8,
+    9.6,
+    9.4,
+    9.4,
+    9.5,
+    9.6,
+    9.7,
+    10,
+    10,
+    10,
+    10,
+    9.9,
+    9.9,
+    9.7,
+    9.7,
+    9.4,
+    8.9,
+    8.7,
+    8.7,
+    8.7,
+    8.6,
+    8.7,
+    8.8,
+    8.9,
+    8.9,
+    9,
+    9,
+    8.9,
+    8.9,
+    8.4,
+    7.8
+   ],
+   "weather_code": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    61,
+    3,
+    2,
+    3,
+    3,
+    61,
+    61,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    61,
+    3,
+    3,
+    61,
+    61,
+    53,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    3,
+    2,
+    2
+   ],
+   "wind_speed_10m": [
+    7.4,
+    9.4,
+    7.6,
+    8.8,
+    7.2,
+    9.4,
+    9.3,
+    9.5,
+    9.3,
+    10.4,
+    10.7,
+    11.6,
+    11.8,
+    12.9,
+    11.6,
+    10.8,
+    11,
+    11.7,
+    12.1,
+    11.5,
+    13.2,
+    12.3,
+    11.9,
+    14.9,
+    14.9,
+    15.1,
+    14.8,
+    14.7,
+    15.4,
+    16.1,
+    15.5,
+    17.3,
+    17.3,
+    17.4,
+    17.7,
+    17.7,
+    17.9,
+    17.7,
+    16.9,
+    15.9,
+    16.9,
+    15,
+    12.5,
+    14,
+    14.1,
+    11.8,
+    10.9,
+    12.7
+   ]
+  },
+  "daily": {
+   "time": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "weather_code": [
+    61,
+    61
+   ],
+   "temperature_2m_max": [
+    10.3,
+    10
+   ],
+   "temperature_2m_min": [
+    7.9,
+    7.5
+   ],
+   "sunrise": [
+    "2026-12-29T08:43",
+    "2026-12-30T08:43"
+   ],
+   "sunset": [
+    "2026-12-29T17:01",
+    "2026-12-30T17:02"
+   ]
+  }
+ },
+ "ecarte": {
+  "lourd": 31,
+  "sante": 28,
+  "bloque": 17
+ },
+ "flux": [
+  {
+   "r": "france",
+   "nom": "Le Monde",
+   "n": 16
+  },
+  {
+   "r": "france",
+   "nom": "Le Figaro",
+   "n": 20
+  },
+  {
+   "r": "france",
+   "nom": "franceinfo",
+   "n": 32
+  },
+  {
+   "r": "france",
+   "nom": "Google Actualités",
+   "n": 34
+  },
+  {
+   "r": "france",
+   "nom": "20 Minutes",
+   "n": 30
+  },
+  {
+   "r": "education",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "education",
+   "nom": "Google Actualités",
+   "n": 41
+  },
+  {
+   "r": "education",
+   "nom": "Le Café pédagogique",
+   "n": 10
+  },
+  {
+   "r": "monde",
+   "nom": "France 24",
+   "n": 24
+  },
+  {
+   "r": "monde",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "RFI",
+   "n": 24
+  },
+  {
+   "r": "monde",
+   "nom": "franceinfo",
+   "n": 19
+  },
+  {
+   "r": "monde",
+   "nom": "Google Actualités",
+   "n": 100
+  },
+  {
+   "r": "usa",
+   "nom": "NPR",
+   "n": 10
+  },
+  {
+   "r": "usa",
+   "nom": "CBS News",
+   "n": 30
+  },
+  {
+   "r": "usa",
+   "nom": "The New York Times",
+   "n": 23
+  },
+  {
+   "r": "sport",
+   "nom": "RMC Sport",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "So Foot",
+   "n": 50
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "franceinfo sport",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "JeuxVideo.com",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "Google Actualités",
+   "n": 58
+  },
+  {
+   "r": "jeux",
+   "nom": "Gamekult",
+   "n": 48
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "AlloCiné",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "20 Minutes",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Télérama",
+   "n": 30
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Figaro",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "trends",
+   "nom": "Google Trends",
+   "n": 10
+  },
+  {
+   "r": "trends",
+   "nom": "Know Your Meme",
+   "n": 3
+  },
+  {
+   "r": "trends",
+   "nom": "Presse française",
+   "n": 5
+  },
+  {
+   "r": "trends",
+   "nom": "Presse US",
+   "n": 17
+  },
+  {
+   "r": "trends",
+   "nom": "L'ADN",
+   "n": 10
+  },
+  {
+   "r": "positif",
+   "nom": "Positive News",
+   "n": 5
+  },
+  {
+   "r": "positif",
+   "nom": "Good News Network",
+   "n": 50
+  },
+  {
+   "r": "positif",
+   "nom": "Positivr",
+   "n": 30
+  },
+  {
+   "r": "savoir",
+   "nom": "Futura",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "Sciences et Avenir",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "CNRS Le Journal",
+   "n": 10
+  }
+ ],
+ "items": [
+  {
+   "r": "france",
+   "titre": "Découverte d’un corps dans un canal en Meurthe-et-Moselle",
+   "resume": "Le corps découvert dans le canal est très probablement celui de l'adolescente de 15 ans portée disparue depuis la veille de Noël. Elle avait quitté son domicile en pleine nuit pour des raisons inconnues, déclenchant d'importants moyens de recherche.",
+   "cle": "La jeune fille était portée disparue depuis la veille de Noël.",
+   "suivi": [
+    "Joy Valentin"
+   ],
+   "echos": 5,
+   "lourd": true,
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-20261228"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "education",
+   "titre": "Suppression des directions territoriales de l'Onisep",
+   "resume": "Un décret publié au Journal officiel acte la suppression des directions territoriales de l'établissement dans chaque structure. Cette réorganisation prend effet au premier janvier 2027.",
+   "cle": "Le décret a été publié le 23 décembre 2026.",
+   "suivi": [
+    "Onisep"
+   ],
+   "echos": 1,
+   "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/02/telechargement.png",
+   "credit": "Le Café pédagogique",
+   "sources": [
+    {
+     "nom": "Le Café pédagogique",
+     "lien": "https://www.cafepedagogique.net/2026/12/28/onisep-les-directions-territoriales-supprimees-au-1er-janvier-2027/"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Vladimir Poutine admet une défaillance après l'explosion d'un missile en Finlande",
+   "resume": "Le président russe a appelé son homologue finlandais pour évoquer un problème technique suite à l'intrusion d'un missile chargé d'explosifs. Helsinki a souligné la gravité de cet incident inédit depuis la Seconde Guerre mondiale.",
+   "cle": "L'incident impliquait un missile de croisière russe chargé d'explosifs.",
+   "suivi": [
+    "Finlande",
+    "Poutine"
+   ],
+   "echos": 3,
+   "image": "https://www.franceinfo.fr/pictures/PYLPs9MEEwiDFzc07UTKREnOa80/0x0:4888x2749/432x243/filters:format(jpg)/2026/12/28/6b3288f103933068455593.jpg",
+   "credit": "Le HuffPost",
+   "sources": [
+    {
+     "nom": "Le HuffPost",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUDlrTkZVdldrNkY0RGhWcDZtbC1OYmZxYkRaZjZNZE5tMjRydFZTbTBORFNuaVRFVHBzS05IN0dSdUFWZy13ZnhDNXhJc2EyNHVNTF9mR2xBWUZaZFU4ekpDWnVnWXNvRXh5ajRBcWptclR6VjNoZERYZG9SX2FXdkxXR0JmcllGOHpXYmxrQ0dUVUxfSmp4RVl3RFNhaXVlaFNwZ21pYWUtM2R4X2RfbTFXZ3lRU2ozRjY4UDNReURiOFdETllVNVlHWkFDcjJWLVluSGIxc3JyWE9ZZHBTam5IUllyTlJ5V0dCOQ?oc=5"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Suspension des vols vers Cuba par plusieurs compagnies aériennes",
+   "resume": "L'autorité américaine de l'aviation civile a interdit aux compagnies nationales de survoler l'espace aérien cubain à la suite de l'opération militaire. American Airlines et Delta ont annulé leurs liaisons.",
+   "cle": "L'interdiction de vol durait jusqu'à mardi matin.",
+   "suivi": [
+    "Cuba",
+    "États-Unis"
+   ],
+   "echos": 1,
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/28/09ae1e44-6fc7-4459-af11-421b50d2e248/thumbnail/1200x630/2ed1815a93c4c889d862eaa53a99449e/gettyimages-2302734212.jpg",
+   "credit": "CBS News",
+   "sources": [
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Kylian Mbappé devance Lamine Yamal aux Globe Soccer Awards",
+   "resume": "L'attaquant français a reçu le trophée de meilleur joueur lors de la cérémonie. Il a devancé le jeune international espagnol, élu MVP de la saison par les fans.",
+   "cle": "",
+   "suivi": [
+    "Kylian Mbappé",
+    "Lamine Yamal"
+   ],
+   "echos": 3,
+   "foot": true,
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HEOlu_VQW7-bH6GQDldRnPm41Qc=/8x4:744x418/800x0/images/Le-manque-d-enthousiasme-de-Lamine-Yamal-a-la-reception-de-son-prix-de-MVP-des-Globe-Soccer-Awards-2408068.jpg",
+   "credit": "RMC Sport",
+   "sources": [
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/globe-soccer-awards-2026-les-images-de-la-mine-depitee-de-lamine-yamal-double-par-kylian-mbappe-pour-le-trophee-de-meilleur-joueur_AV-202612280454.html"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/real-madrid-kylian-mbappe-remporte-le-titre-de-meilleur-joueur-aux-globe-soccer-awards"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Wesley Fofana poussé vers la sortie après une interview",
+   "resume": "Le défenseur français de Chelsea fait face aux critiques de son entraîneur et d'une partie des supporters. Ses récentes déclarations pourraient précipiter son départ lors du mercato hivernal.",
+   "cle": "Le joueur a accordé un entretien au streameur Zack Nani.",
+   "suivi": [
+    "Wesley Fofana",
+    "Chelsea"
+   ],
+   "echos": 2,
+   "foot": true,
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/QR2RwqPsNYbO6TF_ZVAhhTgNhqM=/14x51:2046x1194/800x0/images/Wesley-Fofana-avec-Chelsea-le-27-decembre-2026-2408137.jpg",
+   "credit": "RMC Sport",
+   "sources": [
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/transferts/chelsea-interview-avec-zack-nani-huees-des-fans-et-agacement-de-xabi-alonso-le-bras-de-fer-qui-pousse-wesley-fofana-vers-la-sortie_AV-202612280510.html"
+    },
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVdfbWk5LXpOOFlVWGxIVDVJRi1aUVA5WWxhOFNTRTFtLTFvb0QyZVlmYlVwSG5XaFdxUDE0MW1hYTZrb3E5b2I4VlRoaUc0OVJCN1hlRERBNEVqZTBHWE5iNkRIN1hnc2c5SDBVczB4bVFiQW9KWVNiZURhTHFaZFVRMEl0em1rb19GNGlVT2V1UkRkcEJhbXpNX3hVNWxJdXZCcnowOVpiajlRdW5PQXpBN292OElJVVBDTE5vTlNDcUdmUDQ2aUNtcXVtajRiUzNEeXRlNA?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Annonce de la compilation de jeux de tir rétro Raiden I II DX",
+   "resume": "La série emblématique de jeux de tir militaires de science-fiction des années 90 fera son retour. Une compilation regroupant trois épisodes originaux a été officialisée.",
+   "cle": "La compilation inclut Raiden de 1990, Raiden II de 1993 et Raiden DX de 1994.",
+   "suivi": [
+    "Raiden"
+   ],
+   "echos": 1,
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873675/raiden-i-ii-dx-collection-a-ete-annonce-sans-date-de-sortie-ni-plateforme-mais-vous-n-avez-pas-besoin-d-attendre-87b270d2__930_300__0-186-1280-599.jpg",
+   "credit": "Gamekult",
+   "sources": [
+    {
+     "nom": "Gamekult",
+     "lien": "https://www.gamekult.com/actualite/raiden-i-ii-dx-collection-a-ete-annonce-sans-date-de-sortie-ni-plateforme-mais-vous-n-avez-pas-besoin-d-attendre-3050873675.html"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "La comédie musicale Hamilton interdite de représentation en Chine",
+   "resume": "Le producteur de la version américaine a indiqué qu'aucune raison précise n'avait été communiquée par les autorités locales. Le spectacle ne pourra donc pas être joué dans le pays.",
+   "cle": "",
+   "suivi": [
+    "Hamilton",
+    "Chine"
+   ],
+   "echos": 2,
+   "image": "https://www.franceinfo.fr/pictures/4sx-M9ILFWxcRQXiBAAs1o1buUQ/0x0:4296x2416/432x243/filters:format(jpg)/2026/12/28/6b32377a6b778492042965.jpg",
+   "credit": "franceinfo",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/la-comedie-musicale-hamilton-ne-pourra-pas-etre-jouee-en-chine_8346920.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/4272404-20261228-apres-dune-3-comedie-musicale-hamilton-heurte-difficultes-chine?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Le box-office américain dominé par Avengers Doomsday",
+   "resume": "Malgré une baisse importante de ses recettes, le long-métrage conserve la première place du box-office américain. Il se positionne ainsi comme le deuxième plus gros succès de l'année 2026.",
+   "cle": "Les recettes ont baissé de près de 68%.",
+   "suivi": [
+    "Avengers Doomsday"
+   ],
+   "echos": 2,
+   "image": "https://fr.web.img3.acsta.net/img/27/76/277694e041c652d9d81043fdf767058c.jpg",
+   "credit": "AlloCiné",
+   "sources": [
+    {
+     "nom": "AlloCiné",
+     "lien": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238998.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/le-film-de-super-heros-avengers-doomsday-ecrase-la-concurrence-au-box-office-nord-americain_8346827.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Les recherches sur le mot snap en forte hausse",
+   "resume": "L'actualité sportive récente a provoqué une augmentation notable des recherches associées à ce terme sur les plateformes. Un événement de fin de match en prolongation est particulièrement commenté.",
+   "cle": "",
+   "suivi": [
+    "snap"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "ESPN",
+     "lien": "https://www.espn.com/nfl/story/_/id/50896302/tyler-loop-fg-ot-ends-ravens-9-game-winless-streak"
+    }
+   ]
+  },
+  {
+   "r": "positif",
+   "titre": "Le Bhoutan certifié pays exempt de malaria par l'OMS",
+   "resume": "L'État himalayen devient la quarante-huitième nation à éradiquer la maladie. Cette certification vient couronner six décennies d'efforts continus de santé publique.",
+   "cle": "Le pays a la plus haute altitude moyenne sur Terre.",
+   "suivi": [
+    "Bhoutan",
+    "OMS"
+   ],
+   "echos": 1,
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
+   "credit": "Good News Network",
+   "sources": [
+    {
+     "nom": "Good News Network",
+     "lien": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/"
+    }
+   ]
+  },
+  {
+   "r": "savoir",
+   "titre": "L'université d'Oxford est plus vieille que l'Empire aztèque",
+   "resume": "On y enseigne dès la fin du XIe siècle. Tenochtitlan, la future capitale aztèque, est fondée en 1325 selon la tradition.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Wikipédia",
+     "lien": "https://fr.wikipedia.org/w/index.php?search=Universit%C3%A9%20d'Oxford"
+    }
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Oxford-University-Circlet.svg/960px-Oxford-University-Circlet.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+   "credit": "Wikipédia"
+  }
+ ],
+ "reserve": []
+}
