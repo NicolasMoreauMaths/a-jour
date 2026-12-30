@@ -1,0 +1,1174 @@
+{
+ "jour": "2026-12-30",
+ "cree": "2026-12-30T03:25:11.336Z",
+ "redaction": "gemini-3.6-flash",
+ "mot": "Un bon repas, une bonne partie, une bonne nuit : programme validé.",
+ "ville": {
+  "nom": "L'Haÿ-les-Roses",
+  "lat": 48.78,
+  "lon": 2.337
+ },
+ "meteo": {
+  "current": {
+   "time": "2026-12-30T04:15",
+   "interval": 900,
+   "temperature_2m": 9.7,
+   "weather_code": 61,
+   "is_day": 0
+  },
+  "hourly": {
+   "time": [
+    "2026-12-30T00:00",
+    "2026-12-30T01:00",
+    "2026-12-30T02:00",
+    "2026-12-30T03:00",
+    "2026-12-30T04:00",
+    "2026-12-30T05:00",
+    "2026-12-30T06:00",
+    "2026-12-30T07:00",
+    "2026-12-30T08:00",
+    "2026-12-30T09:00",
+    "2026-12-30T10:00",
+    "2026-12-30T11:00",
+    "2026-12-30T12:00",
+    "2026-12-30T13:00",
+    "2026-12-30T14:00",
+    "2026-12-30T15:00",
+    "2026-12-30T16:00",
+    "2026-12-30T17:00",
+    "2026-12-30T18:00",
+    "2026-12-30T19:00",
+    "2026-12-30T20:00",
+    "2026-12-30T21:00",
+    "2026-12-30T22:00",
+    "2026-12-30T23:00",
+    "2026-12-31T00:00",
+    "2026-12-31T01:00",
+    "2026-12-31T02:00",
+    "2026-12-31T03:00",
+    "2026-12-31T04:00",
+    "2026-12-31T05:00",
+    "2026-12-31T06:00",
+    "2026-12-31T07:00",
+    "2026-12-31T08:00",
+    "2026-12-31T09:00",
+    "2026-12-31T10:00",
+    "2026-12-31T11:00",
+    "2026-12-31T12:00",
+    "2026-12-31T13:00",
+    "2026-12-31T14:00",
+    "2026-12-31T15:00",
+    "2026-12-31T16:00",
+    "2026-12-31T17:00",
+    "2026-12-31T18:00",
+    "2026-12-31T19:00",
+    "2026-12-31T20:00",
+    "2026-12-31T21:00",
+    "2026-12-31T22:00",
+    "2026-12-31T23:00"
+   ],
+   "precipitation_probability": [
+    3,
+    8,
+    5,
+    8,
+    3,
+    0,
+    8,
+    5,
+    15,
+    58,
+    73,
+    80,
+    93,
+    98,
+    95,
+    98,
+    98,
+    100,
+    100,
+    100,
+    95,
+    80,
+    53,
+    13,
+    3,
+    3,
+    8,
+    18,
+    55,
+    45,
+    8,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    18,
+    10,
+    10,
+    13,
+    10,
+    5,
+    0,
+    3,
+    0,
+    3,
+    0
+   ],
+   "temperature_2m": [
+    9.7,
+    9.8,
+    9.7,
+    9.8,
+    9.7,
+    9.6,
+    9.6,
+    9.6,
+    9.6,
+    9.6,
+    9.6,
+    9.6,
+    9.6,
+    9.7,
+    9.6,
+    9.7,
+    9.5,
+    9.3,
+    9.3,
+    9.4,
+    9.5,
+    9.1,
+    9,
+    8.7,
+    8.1,
+    7.6,
+    7.3,
+    7.1,
+    7.3,
+    7.1,
+    6.7,
+    6,
+    5.4,
+    5,
+    5.2,
+    6,
+    6.5,
+    7,
+    7.5,
+    8,
+    7.9,
+    7.5,
+    6.6,
+    6,
+    5.6,
+    5.5,
+    5.5,
+    5.4
+   ],
+   "weather_code": [
+    3,
+    3,
+    61,
+    61,
+    3,
+    61,
+    51,
+    3,
+    3,
+    3,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    2,
+    1,
+    2,
+    2,
+    3,
+    80,
+    61,
+    61,
+    80,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "wind_speed_10m": [
+    16.1,
+    14.8,
+    16.2,
+    15.9,
+    14.9,
+    14.3,
+    15.9,
+    15.3,
+    15.3,
+    16.7,
+    17.7,
+    18.2,
+    18.9,
+    19.5,
+    18.2,
+    18.4,
+    16.9,
+    15.7,
+    18.5,
+    15,
+    13.9,
+    12,
+    14.7,
+    13.6,
+    14.8,
+    13,
+    14.3,
+    14.6,
+    14.6,
+    14,
+    15.7,
+    12.4,
+    14.6,
+    13,
+    12,
+    17.7,
+    17.7,
+    16.3,
+    16.6,
+    16.1,
+    14.5,
+    12.6,
+    12.9,
+    13.7,
+    13,
+    13.4,
+    13.5,
+    16.9
+   ]
+  },
+  "daily": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "weather_code": [
+    61,
+    80
+   ],
+   "temperature_2m_max": [
+    9.8,
+    8.1
+   ],
+   "temperature_2m_min": [
+    8.1,
+    5
+   ],
+   "sunrise": [
+    "2026-12-30T08:43",
+    "2026-12-31T08:43"
+   ],
+   "sunset": [
+    "2026-12-30T17:02",
+    "2026-12-31T17:03"
+   ]
+  }
+ },
+ "ecarte": {
+  "lourd": 32,
+  "sante": 27,
+  "bloque": 19
+ },
+ "flux": [
+  {
+   "r": "france",
+   "nom": "Le Monde",
+   "n": 16
+  },
+  {
+   "r": "france",
+   "nom": "Google Actualités",
+   "n": 34
+  },
+  {
+   "r": "france",
+   "nom": "Le Figaro",
+   "n": 20
+  },
+  {
+   "r": "france",
+   "nom": "franceinfo",
+   "n": 31
+  },
+  {
+   "r": "france",
+   "nom": "20 Minutes",
+   "n": 30
+  },
+  {
+   "r": "education",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "education",
+   "nom": "Google Actualités",
+   "n": 42
+  },
+  {
+   "r": "education",
+   "nom": "Le Café pédagogique",
+   "n": 10
+  },
+  {
+   "r": "monde",
+   "nom": "RFI",
+   "n": 23
+  },
+  {
+   "r": "monde",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "France 24",
+   "n": 24
+  },
+  {
+   "r": "monde",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "Google Actualités",
+   "n": 100
+  },
+  {
+   "r": "usa",
+   "nom": "NPR",
+   "n": 10
+  },
+  {
+   "r": "usa",
+   "nom": "CBS News",
+   "n": 30
+  },
+  {
+   "r": "usa",
+   "nom": "The New York Times",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "RMC Sport",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "So Foot",
+   "n": 50
+  },
+  {
+   "r": "sport",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "franceinfo sport",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "Google Actualités",
+   "n": 58
+  },
+  {
+   "r": "jeux",
+   "nom": "JeuxVideo.com",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "Gamekult",
+   "n": 49
+  },
+  {
+   "r": "cinema",
+   "nom": "AlloCiné",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Figaro",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Télérama",
+   "n": 30
+  },
+  {
+   "r": "cinema",
+   "nom": "20 Minutes",
+   "n": 20
+  },
+  {
+   "r": "trends",
+   "nom": "Know Your Meme",
+   "n": 5
+  },
+  {
+   "r": "trends",
+   "nom": "Google Trends",
+   "n": 10
+  },
+  {
+   "r": "trends",
+   "nom": "Presse française",
+   "n": 5
+  },
+  {
+   "r": "trends",
+   "nom": "Presse US",
+   "n": 21
+  },
+  {
+   "r": "trends",
+   "nom": "L'ADN",
+   "n": 10
+  },
+  {
+   "r": "positif",
+   "nom": "Positive News",
+   "n": 3
+  },
+  {
+   "r": "positif",
+   "nom": "Good News Network",
+   "n": 50
+  },
+  {
+   "r": "positif",
+   "nom": "Positivr",
+   "n": 30
+  },
+  {
+   "r": "savoir",
+   "nom": "Futura",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "Sciences et Avenir",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "CNRS Le Journal",
+   "n": 10
+  }
+ ],
+ "items": [
+  {
+   "r": "france",
+   "titre": "Une cyberattaque cible les secrets de fabrication de l'IA de Google",
+   "resume": "L'entreprise Google a révélé avoir été victime d'un piratage informatique survenu pendant les fêtes de Noël. Un pirate est parvenu à dérober une partie du code source de deux modèles d'intelligence artificielle Gemini.",
+   "cle": "Le code dérobé concerne notamment le modèle d'intelligence artificielle le plus puissant développé par la société.",
+   "suivi": [
+    "Google",
+    "Gemini",
+    "cyberattaque"
+   ],
+   "echos": 3,
+   "lourd": true,
+   "sources": [
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Des millions d'identifiants de propriétaires potentiellement piratés au cadastre",
+   "resume": "La plateforme du cadastre a fait l'objet d'une cyberattaque d'ampleur. Plus de 35 millions d'identifiants de propriétaires auraient été dérobés lors de cet incident informatique.",
+   "cle": "Le service des impôts alerte les contribuables sur les risques d'escroquerie découlant de ce vol de données.",
+   "classe": "Si 35 millions d'identifiants ont été dérobés sur un total estimé à 70 millions, quelle fraction simplifiée de données cela représente-t-il ?",
+   "suivi": [
+    "cadastre",
+    "cyberattaque"
+   ],
+   "echos": 3,
+   "image": "https://img.20mn.fr/LymKae1LSnG0G7SIEUz4Pyk/1200x768_illustration-photographique-taxes-foncieres-2026-allilimages-l1030282-credit-mourad-allili-sipa-2610081535",
+   "credit": "20 Minutes",
+   "sources": [
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Deux figures de l'opposition politique libérées au Congo-Brazzaville",
+   "resume": "Jean-Marie Michel Mokoko et André Okombi Salissa ont été remis en liberté après avoir bénéficié d'une grâce présidentielle. Ces deux anciens candidats à l'élection de 2016 avaient été condamnés à vingt ans de prison.",
+   "cle": "Les deux hommes purgeaient leur peine après leurs condamnations prononcées respectivement en 2018 et 2019.",
+   "suivi": [
+    "Congo-Brazzaville",
+    "Mokoko"
+   ],
+   "echos": 2,
+   "image": "https://img.lemde.fr/2020/07/03/133/0/4818/2409/644/322/60/0/17da4aa_275716713-RTS1R0C9.JPG",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
+    },
+    {
+     "nom": "RFI",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOY0lCR3FpZjZGUU9IcXZXeC1DRWVNbDFwYVVuR0xpUUZ5RVFWeHRaaW5KckZSdElycnRVdG5jeVl5ZllGMm51ZTlHMzlCaGpwNE51QTFDVjYyWm03clpjMkFzLVo5YzJQb1QxMEJ4UDc3NVdLVURpWkIxV25LX0dZNEFKcjRSc283U3ZjcjlXNTFfTU5nS200ZEJWQmgydXB0RU9TanBGdWFybWtNWTAwY0RiS2sybmp1Uzg0RnRlUEdHb1BYWVRZbm9qOWE0b1JzZzI3RHVTT3JFS1k5ZGJzMGNWck13bXM?oc=5"
+    },
+    {
+     "nom": "France 24",
+     "lien": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Le responsable de l'intelligence artificielle chez Meta présente des excuses",
+   "resume": "Alexandr Wang s'est exprimé publiquement pour regretter des déclarations tenues lors d'une réunion privée. Le dirigeant avait tenu des propos jugés insultants envers les capacités humaines par rapport à l'IA.",
+   "cle": "Le patron a affirmé que ses déclarations avaient été sorties de leur contexte original.",
+   "suivi": [
+    "Meta",
+    "Alexandr Wang"
+   ],
+   "echos": 1,
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/11b23140754fb2af033182dbcaf06ba5d47c3840e138b125ccd65efe4aeac2f6.jpg",
+   "credit": "Le Figaro",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/secteur/high-tech/les-humains-sont-vraiment-des-attardes-le-patron-de-l-ia-chez-meta-s-excuse-apres-des-propos-polemiques-20261230"
+    }
+   ]
+  },
+  {
+   "r": "education",
+   "titre": "Un décret renforce les procédures disciplinaires dans les collèges et lycées",
+   "resume": "Le ministère de l'Éducation nationale a publié une nouvelle réglementation modifiant les sanctions scolaires au Journal officiel. Les conseils de discipline pourront désormais traiter directement des atteintes aux personnes ou aux biens.",
+   "cle": "Les compétences des directeurs académiques des services de l'Éducation nationale sont également élargies par ce texte.",
+   "suivi": [
+    "discipline",
+    "décret",
+    "DASEN"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2024/09/06/389/0/4672/2336/644/322/60/0/60895ca_5604841-01-06.jpg",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/29/au-lycee-les-conseils-de-discipline-peuvent-desormais-etre-engages-par-l-academie-pour-des-atteintes-aux-personnes-ou-aux-biens_6826231_3224.html"
+    },
+    {
+     "nom": "Le Café pédagogique",
+     "lien": "https://www.cafepedagogique.net/2026/12/29/discipline-scolaire-les-pouvoirs-des-dasen-renforces/"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Des discussions diplomatiques s'engagent entre Washington et La Havane",
+   "resume": "Le gouvernement américain fait état de contacts très étroits avec les autorités cubaines après les récents événements militaires. Des conditions précises ont été transmises au gouvernement cubain par la diplomatie des États-Unis.",
+   "cle": "Le secrétaire d'État américain a directement échangé par téléphone avec le petit-fils de Fidel Castro.",
+   "suivi": [
+    "Cuba",
+    "États-Unis",
+    "Rubio"
+   ],
+   "echos": 6,
+   "image": "https://www.franceinfo.fr/pictures/-HYSp1R1JahaO5B44RNY4e-nFTo/63x0:1298x695/432x243/filters:format(jpg)/2026/12/29/6b34121aa6f16112018637.jpg",
+   "credit": "franceinfo",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+     "nom": "BFM",
+     "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbFJoNWJoX3lndW9WenI1Nmd6Z2haS0hzWGNIM2Exd3hMMUlGNFpLUWxVU2hpSU4ydmEwNlY0bWlCd0RYODlhNzYxcjIzSEVlZTFlMk1faHpReVhPVHFVbUdDTmtoM2pNWDk4ZHNoNWVmU3Mxb1NaaDBhUDQ2YXNCeHdmc0dpOXpESklXMVhZZFhjNTA5UVJlYzBZd2tvaXFkaTNiUkxkd2Z2LXkwOW11QmxZc1Nvc3M1WmhFQmF1UjdKQkRSbTJWc0thWXphLU1mYnFvSDFXdGVaZXJuQnZjUHEzVWQ2Ym1abmdUZHBibWctclM2NndIZzdsU1d3UVlRd29yRVJhbmZsX09BR3QyUHk5Z1Qya29fU2dB?oc=5"
+    },
+    {
+     "nom": "Le Parisien",
+     "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZUcySEswYUhDSXRORFVObll4ZkhkdkFRUWFaeWhZazhmMG9kcGd1Y1JfMEpYbDRiX3l0UFlLdzlYejdRTmtEVHROYWJfS0g0dWFhSnJwNlROandnNThncG1qM1A1QldIYzBjdU1GWWRqcnlqa2RyOUFFTWtOcENDMzlObmtQNElxNjJfVEVBY3NNRXp2cHctMThwQjRtR0hfbjFSVlpPSm1MS0JkY290YV9VWDRNNFZERUNQd1RRaThQc3BPQVFfSk5fMlBZNXZJdHM5THB1X3BPMXRUTzNNdlFCaG9vcHpLa29oR0lPQVVuVUtPM1pLN1Qzdm9OSGoxSWs1aGhVbnVXcktrQzVHdUhnbjRuenpjWUdtQ1BWZ0d6T05JUnBhTEx3?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "L'Ukraine alerte sur le risque de frappes massives avant le Nouvel An",
+   "resume": "Le président ukrainien avertit sa population de la préparation de dizaines de missiles russes ciblant le pays. Cette mise en garde intervient juste avant la mise en place d'une trêve temporaire.",
+   "cle": "Un cessez-le-feu de trois jours est programmé du 31 décembre au 2 janvier pour les fêtes.",
+   "suivi": [
+    "Ukraine",
+    "trêve",
+    "missiles"
+   ],
+   "echos": 2,
+   "image": "https://www.franceinfo.fr/pictures/IsKvDKShFJzL77Z2qVStxrmsnVA/0x267:4648x2881/432x243/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg",
+   "credit": "franceinfo",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "Le Monde.fr",
+     "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQanVma0dZRk9wbFA4T1BIYzRjajNKNXZ4aWpGVWFBWTFQY0VtMGk1TzFVTHVFU2tJOC1qVHhoUnc3YzNYejVxRUQydzQybXVlU1hSbE5xMldTZ1MxTG4wR2gzUFFibU05eDhQdENydjFQcVpwZUJVQnZIYWtOQlRUMUpuRllpWXRVbmIwVDVPLTJJZXlqc3gxWVF0bjc0dWVYSFQ5dDRjY3o2UDBpRTE4ZjdUaEJ2ckdnaVZPckFXQ3FFX3Q5MzFJT1IwUGdXdmlmb0tpRGVtVmNjdDZER1FrTEd2Nzl4SEY0RVp4cmRRanNQWUVseGVWcHZIdkhDb2FXQWRZV01GWGJFWHozSXN0bXN3?oc=5"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Un enfant de onze ans intronisé comme chef spirituel en Mongolie",
+   "resume": "La Mongolie a désigné un jeune garçon pour devenir une figure religieuse majeure du bouddhisme tibétain. Cette nomination suscite une vive contestation de la part du gouvernement chinois.",
+   "cle": "La sélection des leaders spirituels fait l'objet de tensions géopolitiques régulières entre la Chine et le Dalai Lama.",
+   "suivi": [
+    "Mongolie",
+    "chef spirituel"
+   ],
+   "echos": 1,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2642+0+0/resize/3963x2642!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
+   "credit": "NPR",
+   "sources": [
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "La Chine dévoile la feuille de route de sa politique étrangère",
+   "resume": "Le ministère des Affaires étrangères chinois a présenté publiquement les grandes priorités diplomatiques de son pays. Les orientations stratégiques ont été détaillées à l'aube de l'année 2027.",
+   "cle": "Le haut diplomate a mis en avant plusieurs moments forts prévus pour orienter la diplomatie chinoise.",
+   "suivi": [
+    "Chine",
+    "diplomatie"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "Xinhua - french",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01QktMdlUyU0Z1NzJ0d0NKOGh1V3ZTY1RwbFJiLU9vRldZZTZfb2M4c1puVi1aNGdfSUxINnJoUHc4TGRqN0NKTWVqQ0IycE5wcEFpb05iaTZSR1pkWEdodHlxX0ZDZEdfYzBpMlRkOHdBalNnVXVvd05OTQ?oc=5"
+    },
+    {
+     "nom": "French.people.cn",
+     "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FOFZITjV2VzlObFZNaWdPd1BIekp1NlU0WW1CYkN0a3dhQVVaMGV0VTFpZ0pqOEp1dDF3UEZkUTFpODdyZjVWQm5nRGN5ZzJuUDhMZnU2VC1BWGJEY3NQQXczdzQ0M0tsUVlEZlB4bGtvYVMtWDlBYXFXc2s?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "L'accès payant aux publications de Donald Trump remis en cause",
+   "resume": "Un juge fédéral estime contraire à la Constitution le paiement d'un abonnement mensuel par des sociétés financières. Ces entreprises versaient d'importantes sommes pour lire en priorité certains messages sur Truth Social.",
+   "cle": "L'abonnement coûtait 100 000 dollars par mois pour obtenir des informations susceptibles d'influencer les marchés.",
+   "suivi": [
+    "Trump",
+    "Truth Social",
+    "juge"
+   ],
+   "echos": 1,
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/97cf88b3-a070-4c3f-a155-113f2f54dacc/thumbnail/1200x630/be95b40bca5e6bfa19debe29ab16fce4/gettyimages-2310719563.jpg",
+   "credit": "CBS News",
+   "sources": [
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Hyundai et Kia versent une forte somme pour régler un litige",
+   "resume": "Les deux constructeurs automobiles sud-coréens ont accepté un accord financier de 80 millions de dollars. Les autorités judiciaires américaines leur reprochaient des défauts sur des moteurs exposant les véhicules à des incendies.",
+   "cle": "Les pannes risquaient de déclencher un incendie aussi bien en circulation qu'à l'arrêt.",
+   "suivi": [
+    "Hyundai",
+    "Kia",
+    "incendie"
+   ],
+   "echos": 1,
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2023/09/27/95938263-164b-4a44-ba19-3760861998fa/thumbnail/1200x630/82c1907298e439063516dff51c9e9949/ap23243704241170.jpg",
+   "credit": "CBS News",
+   "sources": [
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Le Levski Sofia conteste des sanctions de l'UEFA devant le TAS",
+   "resume": "Le club de football bulgare du Levski Sofia a déposé un recours officiel auprès du Tribunal arbitral du sport. Cette démarche fait suite aux sanctions prises après des incidents survenus au stade Vélodrome contre Marseille.",
+   "cle": "Les faits sanctionnés s'étaient produits lors de la rencontre disputée en Ligue Europa sur le terrain de l'OM.",
+   "suivi": [
+    "Levski Sofia",
+    "TAS",
+    "UEFA"
+   ],
+   "echos": 3,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03205714/15421790.jpg",
+   "credit": "L'Équipe",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmwwV2RDUUhZRnJsN2tvRnlVQmNTVjlHVE9sUGZGQXd2UnVpSGloMWlDUmRSd0FXVng5SU0tbWdWUElGRXlnMnVueFg1cXQ3VHk0Yi1CLWxrUkppWFVaLWpXMWVmZ2FmQVpVR1BTWGhDVG5WWU9xenM2VDJQQUd0MFpnMkRleGpYZ3NvMWlwdEd5clJYMlkwaDFrUW9pbDVmRUdvYmpELUVPck9TYWxwNFdTMkNtSTJpT0pUaG5XNEQ1cjZUUlRPRU5rc3l4U2psRkJFQzRoV191cDQ?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/le-levski-sofia-depose-a-son-tour-un-recours-devant-le-tas"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/europa-league/ligue-europa-le-levski-sofia-saisit-le-tas-apres-les-incidents-face-a-l-om_AV-202612290456.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Wesley Fofana présente des excuses publiques aux supporters de Chelsea",
+   "resume": "Le défenseur français du club de Chelsea a exprimé ses regrets après la polémique déclenchée par une interview accordée en novembre. Le joueur tente de regagner la confiance du public londonien après avoir subi des sifflets.",
+   "cle": "L'entraîneur Xabi Alonso a déclaré en conférence de presse espérer un déclic positif pour relancer le joueur.",
+   "suivi": [
+    "Wesley Fofana",
+    "Chelsea"
+   ],
+   "echos": 5,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29163037/15664946.jpg",
+   "credit": "So Foot",
+   "sources": [
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/chelsea-xabi-alonso-espere-un-declic-chez-wesley-fofana"
+    },
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRUFLVFRkUXFjamxXNmNnVFJSUy13Qm9XVjNjRnYxRk52NC1FdDQ2TlFLd0VMWFhpdEZRSkc3dHpEUEhKTEpQRTJyS0RFUFpQak40bWkxZm5hWlVNWGFUYXRkbnFaeVYwcFUtNlpNUFdqVFdVZTlfRFBEYXBCYlJVbnRsVFdFOW9rNTVJYld0UGhEV3E0cjRULVIxMUlsR1FZeTZkVFJsZGlqbU5KaktNRWdoTFNzaHJTaTZoYWZqWmc0SGVXT3hwZHoxSERkSHRoMW9LZTA0Zw?oc=5"
+    },
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/foot/premier-league/mon-message-etait-mauvais-mais-je-n-ai-jamais-voulu-manquer-de-respect-au-club-pourquoi-wesley-fofana-est-pris-en-grippe-par-les-supporters-de-chelsea_8348720.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "La publicité virtuelle va être expérimentée en Ligue 1 et Top 14",
+   "resume": "Les téléspectateurs verront apparaître des publicités numériques inédites sur leurs écrans au début de l'année. Ce dispositif permettra de diffuser des visuels spécifiques sans modifier l'affichage réel dans les stades.",
+   "cle": "Le test débutera formellement le 1er janvier 2027 pour les diffusions télévisées.",
+   "suivi": [
+    "publicité virtuelle",
+    "Ligue 1",
+    "Top 14"
+   ],
+   "echos": 3,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29145243/15591221.jpg",
+   "credit": "L'Équipe",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbkt5X3BCZUhhalIxWElmTXlNZlNXRnJiNFhYLTR3aXpYRXZ3VEN0NXp5WGc1ZEJPcWxnSkNZODRtMlNnenlyb2hHUlI3am1MbXFwWlMwVlpESTlpWGcwTzNSc25KNXBJTEExTnlZeFlGdWM0SURldDhTTWFLRF9Edlh4Q0Z5QkQ5amFLRDVhUGR3LUFVY1lrdkpQeGZSOHJ4M1llMGlIbjBYYVVJZXBRTldPYkFnVnY5eW9MamlpZ1I1QlhJRUFnbE4tYlVCWVJPUjBDazN6dzBINTNxN2ptZ2VjUkVrM2g5QUZHU0tVd3R2ZWJoN2dKb2pZeUxPMGJCdjdacm1YZHFvOEU?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/ligue-1-de-la-publicite-virtuelle-va-etre-diffusee-a-titre-experimental-pendant-les-matchs-du-championnat-de-france-de-football"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/ligue-1/grande-nouveaute-a-partir-du-1er-janvier-la-publicite-virtuelle-debarque-en-ligue-1-et-en-top-14_AV-202612290306.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "La Chine accentue ses investissements dans les sports d'hiver",
+   "resume": "Le gouvernement chinois développe activement la pratique des sports de glisse sur l'ensemble de son territoire. Le pays compte désormais plusieurs centaines de stations de ski et des millions de pratiquants réguliers.",
+   "cle": "La gratuité est accordée à certains groupes d'écoliers pour inciter la jeunesse à découvrir le ski.",
+   "suivi": [
+    "Chine",
+    "sports d'hiver"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/NJckHrKGsZnoFOZF_mXmitEHKAk/0x33:1349x791/432x243/filters:format(jpg)/2026/12/29/6b34247c02edf965928872.jpg",
+   "credit": "franceinfo sport",
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Un créateur de jeux contraint de vendre son logement après un bug",
+   "resume": "Le créateur du jeu indépendant Food Devils fait face à d'importantes difficultés financières suite à un problème survenu sur la plateforme Steam. Pour continuer à payer le salaire de ses employés, le responsable du studio met sa maison en vente.",
+   "cle": "L'équipe du Studio Daimon travaillait sur ce titre indépendant depuis quatre années.",
+   "suivi": [
+    "Food Devils",
+    "Steam",
+    "Studio Daimon"
+   ],
+   "echos": 1,
+   "image": "https://image.jeuxvideo.com/medias-lg/179854/1798535915-6842-card.jpg",
+   "credit": "JeuxVideo.com",
+   "sources": [
+    {
+     "nom": "JeuxVideo.com",
+     "lien": "https://www.jeuxvideo.com/news/2121902/ce-developpeur-independant-vend-sa-maison-pour-payer-ses-salaries-apres-une-erreur-de-steam.htm"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Le jeu de gestion portuaire Tiny Harbor fixe sa date de sortie",
+   "resume": "Les amateurs de jeux de gestion pourront découvrir ce titre dans les toutes premières semaines de l'année. Les développeurs ont confirmé une disponibilité sur ordinateur PC ainsi que sur la console Nintendo Switch.",
+   "cle": "La date officielle de commercialisation est fixée au 14 janvier 2027.",
+   "suivi": [
+    "Tiny Harbor"
+   ],
+   "echos": 2,
+   "sources": [
+    {
+     "nom": "Actua",
+     "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ickFtV0l4Z3ZkVXFGbVhqOGFRY0NJRUVOUjU1VlN4OG0zc292Mk5sYXdqaWlma01KbGU3RW9TRTU2d0g3WTJFdjN5Um1pcFpSekhCSGoyd0QwNldhVXU4UkJfZkdIWlhfT3ZTV19Kdw?oc=5"
+    },
+    {
+     "nom": "EGW.News",
+     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHg1SEhYS2RLZ0pxQlNwakQ5ZFgwWE1OeXZBNU82NTNoZEc3bng3VWRQQzlWSzMyaXYzWm43ellNLVBtN3N6akRkajRrNHE3emRjWFIyVF9kNnNmcXl1d2Uzd2FXc3ppbEV4WDBUWHRVczRISGFBc3lzX3FSYmQwYmdJQW82UHZNX0YxS09lSURmQjdZZmNZ?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Un documentaire choc s'immerge dans le quotidien d'Elizabeth Holmes",
+   "resume": "Le film You Can See Everything suit l'ancienne dirigeante de Theranos juste avant son incarcération pour escroquerie. Tourné sur une période de trois ans, le long-métrage explore la frontière entre illusion et réalité.",
+   "cle": "Le projet a été coréalisé par l'humoriste Nathan Fielder et le cinéaste Lance Oppenheim.",
+   "suivi": [
+    "You Can See Everything",
+    "Elizabeth Holmes"
+   ],
+   "echos": 2,
+   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/460bdb6bc92a876c24f6de77c6d8f131e8a26eed6d5da522dcc03b6ebe17859f.jpg",
+   "credit": "Le Figaro",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/cinema/you-can-see-everything-qui-est-nathan-fielder-le-vrai-personnage-du-docu-fiction-sur-l-arnaqueuse-elizabeth-holmes-20261229"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-le-documentaire-vertigineux-de-nathan-fielder-et-lance-oppenheim-sur-elizabeth-holmes-ex-icone-de-la-silicon-valley_8312970.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "John Turturro tient le premier rôle dans un polar new-yorkais",
+   "resume": "Le comédien américain incarne un personnage de voleur à la tire dans The Last Pickpocket in New York. Ce long-métrage réalisé par Noah Segan adopte un style vintage en réunissant des acteurs chevronnés et de nouveaux comédiens.",
+   "cle": "Le réalisateur Noah Segan a fait appel à des acteurs familiers des univers de Spike Lee et des frères Coen.",
+   "suivi": [
+    "The Last Pickpocket in New York",
+    "John Turturro"
+   ],
+   "echos": 3,
+   "image": "https://img.lemde.fr/2026/12/18/162/0/8000/4000/644/322/60/0/b38d4bc_upload-1-jc626wgofddf-pickpocket7.jpg",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/the-last-pickpocket-in-new-york-john-turturro-en-loser-magnifique-dans-un-polar-au-charme-vintage_6826273_3246.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/the-last-pickpocket-in-new-york-john-turturro-bouleversant-en-detrousseur-de-genie-embringue-dans-une-sale-affaire_8347466.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    },
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/cinema/the-last-pickpocket-in-new-york-le-beau-numero-de-john-turturro-20261228"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Une réplique tirée d'un dessin animé Spider-Man devient un mème",
+   "resume": "Une courte séquence issue de la série d'animation Ultimate Spider-Man est abondamment reprise sur TikTok et Instagram. La scène montre le personnage du Docteur Doom interrompre une discussion avec une demande absurde.",
+   "cle": "Le personnage de Docteur Doom intervient à l'écran en prononçant la phrase « Doom demands a banana split ».",
+   "echos": 1,
+   "image": "https://i.kym-cdn.com/entries/icons/mobile/000/058/030/doomcover.jpg",
+   "credit": "Know Your Meme",
+   "sources": [
+    {
+     "nom": "Know Your Meme",
+     "lien": "https://knowyourmeme.com/memes/doom-demands-a-banana-split"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Une parodie musicale décrivant la série Family Guy devient populaire",
+   "resume": "Un mème circule sur les réseaux sociaux sous la forme de reprises de chansons populaires. Les paroles originales sont remplacées par une énumération simpliste décrivant les membres de la famille de la série d'animation.",
+   "cle": "Les vidéos parodiques remplacent le texte des chansons par des phrases énonçant « Lois is the mom, Brian is the dog ».",
+   "echos": 1,
+   "image": "https://i.kym-cdn.com/entries/icons/mobile/000/058/028/briandogcover.jpg",
+   "credit": "Know Your Meme",
+   "sources": [
+    {
+     "nom": "Know Your Meme",
+     "lien": "https://knowyourmeme.com/memes/lois-is-the-mom-peter-is-the-dad-brian-is-the-dog"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "L'expression Fanum Tax se répand largement sur Internet",
+   "resume": "Ce concept humoristique issu des diffusions en direct du streamer Kai Cenat continue de faire réagir les utilisateurs. Le terme désigne sur le ton de la rigolade le fait de subtiliser un morceau de nourriture dans l'assiette d'un ami.",
+   "cle": "",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "Dexerto",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnRPSUdiYWpyVzVXQ2xsTTBvcl8wTGlGbHE3UkwydXpKMUp1MHk3Rm96M3Q2Rl8ycXRGTHR0NWVhanQwdC1pQzM1elZ3Z1VWdjJQd1p4VkxUcFdlV0JHazNaeEFacERHeDVnZXhucFROM2w5QTJ0MWpmekJXV21EY19GTGpFaFpEM3lORWFxUkt5YVp6V1JQM1V1Y2xvNHV4eDI0MQ?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "positif",
+   "titre": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+   "resume": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966. Despite 60 years, an ocean, the fog of war, and a rather significant language barrier separating Dave Jacobson and the card…",
+   "cle": "",
+   "echos": 1,
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-GNN-by-fireswepttrail.org_-1.jpg",
+   "credit": "Good News Network",
+   "sources": [
+    {
+     "nom": "Good News Network",
+     "lien": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/"
+    }
+   ]
+  },
+  {
+   "r": "savoir",
+   "titre": "Des géologues découvrent les traces d'une gigantesque chaîne de montagnes",
+   "resume": "Des recherches scientifiques ont mis au jour l'existence passée d'un relief rocheux plus vaste que l'Himalaya. Cette immense formation s'étendait à une époque où les premiers animaux n'étaient pas encore apparus sur Terre.",
+   "cle": "Les géologues ont établi que cette chaîne disparue s'étirait sur une longueur supérieure à 6 000 kilomètres.",
+   "suivi": [
+    "géologie",
+    "chaîne de montagnes"
+   ],
+   "echos": 1,
+   "image": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/c/a/6/ca62fdba80_50265287_himalaya-iss075-e-267074-lrg.jpg",
+   "credit": "Futura",
+   "sources": [
+    {
+     "nom": "Futura",
+     "lien": "https://www.futura-sciences.com/planete/actualites/geologie-geologues-retrouvent-traces-chaine-montagnes-plus-grande-himalaya-reconstituent-ce-pourrait-etre-plus-imposante-histoire-terre-140575/#xtor%3DRSS-8"
+    }
+   ]
+  }
+ ],
+ "reserve": [
+  {
+   "r": "france",
+   "titre": "Le Brésil menace l'Union européenne de mesures de rétorsion commerciale",
+   "resume": "Les autorités brésiliennes contestent l'interdiction d'exporter leur viande et leur miel vers le territoire européen. Le gouvernement étudie l'application de principes de réciprocité face à ces restrictions.",
+   "cle": "Brasilia dénonce un traitement discriminatoire et envisage d'utiliser tous les recours juridiques possibles.",
+   "suivi": [
+    "Brésil",
+    "Union européenne",
+    "viande"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2026/12/30/308/0/3691/1845/644/322/60/0/b3d061d_upload-1-t5yvtf3o2frk-2026-01-07t120046z-1746562632-rc2ciia39i7c-rtrmadp-3-global-beef-brazil.JPG",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "La Bulgarie et la Roumanie célèbrent vingt ans d'adhésion européenne",
+   "resume": "Les deux nations du sud-est de l'Europe fêtent deux décennies de présence au sein de l'Union européenne. Cet anniversaire marque une étape importante dans leur intégration politique et économique.",
+   "cle": "Les deux pays ont rejoint les institutions européennes lors de la vague d'élargissement entamée dans les années 2000.",
+   "suivi": [
+    "Bulgarie",
+    "Roumanie",
+    "Union européenne"
+   ],
+   "echos": 1,
+   "image": "https://www.bing.com/th?id=ONUT.rl-F1zu9ytMMoykxvlyXiQ&pid=News&w=800&h=450&c=14",
+   "credit": "France Diplomatie",
+   "sources": [
+    {
+     "nom": "France Diplomatie",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnd4dFBzSXlqSGc2QlhLQWN3TnBjOU5zenJ2TUxKTzRsQkVRX3ZmekFhd3NDRVdYQXRsV2NEaWpXMlBtYU5qOHVSemU3OUNWclhiYVZ6VFZUT0cwZFh3M1hyb1g3MHlMc2FLdURuT1BUUF9OWXY2cjJxVjVXWFBoRjBuaFl2LXJjemx3LU9vTll1b0tBdEtJeEVqaHJ3c09MU1luTHdXMDV5bDdvTW1uVXAyWXYwX2QxUms1Z0xDekp3SV9GclNEaGtzRmQybFVLeEdNa29wTm0?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Un supporter condamné à dix ans de prison pour des menaces",
+   "resume": "La justice argentine a prononcé une lourde peine à l'encontre d'un chef de groupe d'ultra. L'individu avait cherché à intimider le joueur Angel Di Maria pour l'empêcher de s'engager avec un club rival.",
+   "cle": "Des menaces explicites incluant l'envoi d'une tête de porc avaient été proférées en 2024.",
+   "suivi": [
+    "Di Maria",
+    "Argentine",
+    "menaces"
+   ],
+   "echos": 1,
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/jhmzs-qLxzsbDz7hvjwag13hiqw=/0x0:1584x891/800x0/images/Angel-Di-Maria-lors-d-un-match-du-club-argentin-de-Rosario-Central-en-aout-2026-2408515.jpg",
+   "credit": "RMC Sport",
+   "sources": [
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/une-tete-de-porc-pour-lui-faire-peur-un-leader-ultra-argentin-condamne-a-10-ans-de-prison-apres-des-menaces-contre-di-maria_AV-202612290541.html"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Le lancement du jeu Warhammer 40,000: Dark Heresy est décalé",
+   "resume": "La sortie officielle de cette nouvelle adaptation vidéoludique ne se fera pas à la date initialement prévue. Les joueurs devront patienter jusqu'à la fin du mois de février pour pouvoir y jouer.",
+   "cle": "Le titre est désormais officiellement attendu pour le 25 février 2027.",
+   "suivi": [
+    "Warhammer",
+    "Dark Heresy"
+   ],
+   "echos": 2,
+   "image": "https://www.bing.com/th?id=ONUT.6vQjjxKnRxZpqa23enEEYQ&pid=News&w=800&h=450&c=14",
+   "credit": "Linformatique.org",
+   "sources": [
+    {
+     "nom": "big-n.fr",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdDVvMXZKQzlRTXdKNU93b1d3OVJnbnNRdVE3OUNtRFpMclBoeDBQWTh0RHNLV0hyZDdpX1JpekZxOUs4M281ek5ZZ2FRcWNzZzcwQTQxajUyOWV6djNqRWpXQUplUGtHSjIteW01Y1pCdTdJdEFWZEVpYlBwdDQ5QjZDRWVHQmNvMEV6cg?oc=5"
+    },
+    {
+     "nom": "Outsider Gaming",
+     "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RUEg3SU9Ncl90NGtXZF9qWEhUelNIc2FqOHVpWHpTMFRfbGFybUF2LTlmUGlBQndTTHpiVjZIQ3k4OHZlWGFsRk9maW5lVy1ueHB4YldCYTEtX1owWWFfTVM2dFdWbXBVeU83ZS1uU2JVbjdsLTlyeXVLdWx4UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Le film d'animation japonais Un monde entre nous arrive en salles",
+   "resume": "Le cinéaste Kohei Kadowaki signe un long-métrage d'animation centré sur la relation entre deux camarades de classe. L'histoire retrace leur évolution et la trajectoire de leur amitié depuis l'enfance jusqu'à l'âge adulte.",
+   "cle": "La narration alterne régulièrement les points de vue des deux protagonistes principaux.",
+   "suivi": [
+    "Un monde entre nous",
+    "Kohei Kadowaki"
+   ],
+   "echos": 2,
+   "image": "https://img.lemde.fr/2026/12/28/100/0/5120/2560/644/322/60/0/ba5f346_upload-1-gwq45lr6gnim-desannees.jpg",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/un-monde-entre-nous-les-aleas-d-une-amitie-de-l-enfance-a-l-age-adulte_6826277_3246.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/un-monde-entre-nous-une-histoire-d-amitie-enfantine-aux-images-eblouissantes_8346902.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Un manteau boutonné jusqu'au col devient un sujet de mème",
+   "resume": "Une tenue vestimentaire arborée par l'actrice Lily-Rose Depp alimente de nombreux contenus comiques sur les plateformes. L'intéressée s'est exprimée sur la portée virale de cette image.",
+   "cle": "Le mème repose sur l'image d'un trench-coat fermé et totalement boutonné jusqu'en haut.",
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "Fashion Times UK",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdjRtYm0wLUJpeHBIVmRwMENUeU1BNEJWLWI2a0hiS3psYVJzVDA0c00ya2cxOHpOXzFNYVBFeUtDVzBUR2JQRWhWeW82bjlrOEk1LWlnUFlUS0hVbzdhYnF0VmpFdVViUm50MVhWMHBFQU9aanBUemRPenBRMVh5QUhwZExSQ0JkSzRr?oc=5"
+    }
+   ]
+  }
+ ]
+}
