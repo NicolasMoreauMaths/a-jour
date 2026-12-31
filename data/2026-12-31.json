@@ -1,0 +1,1211 @@
+{
+ "jour": "2026-12-31",
+ "cree": "2026-12-31T03:35:09.691Z",
+ "redaction": "gemini-3.8-flash",
+ "mot": "Tu as repris du temps sur ton téléphone. Dépense-le bien.",
+ "ville": {
+  "nom": "L'Haÿ-les-Roses",
+  "lat": 48.78,
+  "lon": 2.337
+ },
+ "meteo": {
+  "current": {
+   "time": "2026-12-31T04:30",
+   "interval": 900,
+   "temperature_2m": 7.2,
+   "weather_code": 3,
+   "is_day": 0
+  },
+  "hourly": {
+   "time": [
+    "2026-12-31T00:00",
+    "2026-12-31T01:00",
+    "2026-12-31T02:00",
+    "2026-12-31T03:00",
+    "2026-12-31T04:00",
+    "2026-12-31T05:00",
+    "2026-12-31T06:00",
+    "2026-12-31T07:00",
+    "2026-12-31T08:00",
+    "2026-12-31T09:00",
+    "2026-12-31T10:00",
+    "2026-12-31T11:00",
+    "2026-12-31T12:00",
+    "2026-12-31T13:00",
+    "2026-12-31T14:00",
+    "2026-12-31T15:00",
+    "2026-12-31T16:00",
+    "2026-12-31T17:00",
+    "2026-12-31T18:00",
+    "2026-12-31T19:00",
+    "2026-12-31T20:00",
+    "2026-12-31T21:00",
+    "2026-12-31T22:00",
+    "2026-12-31T23:00",
+    "2027-01-01T00:00",
+    "2027-01-01T01:00",
+    "2027-01-01T02:00",
+    "2027-01-01T03:00",
+    "2027-01-01T04:00",
+    "2027-01-01T05:00",
+    "2027-01-01T06:00",
+    "2027-01-01T07:00",
+    "2027-01-01T08:00",
+    "2027-01-01T09:00",
+    "2027-01-01T10:00",
+    "2027-01-01T11:00",
+    "2027-01-01T12:00",
+    "2027-01-01T13:00",
+    "2027-01-01T14:00",
+    "2027-01-01T15:00",
+    "2027-01-01T16:00",
+    "2027-01-01T17:00",
+    "2027-01-01T18:00",
+    "2027-01-01T19:00",
+    "2027-01-01T20:00",
+    "2027-01-01T21:00",
+    "2027-01-01T22:00",
+    "2027-01-01T23:00"
+   ],
+   "precipitation_probability": [
+    3,
+    0,
+    5,
+    60,
+    90,
+    53,
+    18,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    5,
+    23,
+    20,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3,
+    25,
+    35,
+    75,
+    93,
+    100,
+    100,
+    98,
+    98,
+    95,
+    63,
+    45,
+    40,
+    23,
+    15,
+    13,
+    0,
+    3,
+    0
+   ],
+   "temperature_2m": [
+    8.3,
+    7.9,
+    7.8,
+    7.7,
+    7.4,
+    7,
+    6.5,
+    6,
+    5.6,
+    5.4,
+    5.4,
+    5.9,
+    6.7,
+    7.1,
+    7.4,
+    7.6,
+    7.6,
+    7.2,
+    6.6,
+    6.1,
+    5.6,
+    5.4,
+    5.2,
+    5,
+    5,
+    4.9,
+    4.8,
+    4.9,
+    4.9,
+    4.7,
+    5,
+    5.3,
+    5.9,
+    6.3,
+    7.1,
+    7.8,
+    7.3,
+    9,
+    10.3,
+    9.9,
+    9.1,
+    6.7,
+    5.9,
+    5.6,
+    5.5,
+    5,
+    4.4,
+    4
+   ],
+   "weather_code": [
+    3,
+    2,
+    2,
+    61,
+    61,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    61,
+    61,
+    61,
+    61,
+    61,
+    96,
+    81,
+    61,
+    80,
+    80,
+    61,
+    61,
+    3,
+    2,
+    1,
+    0,
+    0
+   ],
+   "wind_speed_10m": [
+    13.8,
+    15.1,
+    15.9,
+    16.1,
+    14.8,
+    15.1,
+    14.1,
+    15,
+    15.3,
+    13.5,
+    15.1,
+    18.8,
+    16.8,
+    21.1,
+    20.1,
+    16.3,
+    15.5,
+    14,
+    15,
+    15.6,
+    15.6,
+    17.3,
+    16.8,
+    16.4,
+    15.9,
+    12.9,
+    14.2,
+    15.3,
+    16.6,
+    16.7,
+    15.5,
+    18.2,
+    20.8,
+    22.9,
+    27.9,
+    25.5,
+    35.8,
+    23.5,
+    27.5,
+    27.9,
+    27.7,
+    32.3,
+    30.6,
+    26.8,
+    20.3,
+    17,
+    12.6,
+    11.5
+   ]
+  },
+  "daily": {
+   "time": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "weather_code": [
+    61,
+    96
+   ],
+   "temperature_2m_max": [
+    8.3,
+    10.3
+   ],
+   "temperature_2m_min": [
+    5,
+    3.6
+   ],
+   "sunrise": [
+    "2026-12-31T08:43",
+    "2027-01-01T08:43"
+   ],
+   "sunset": [
+    "2026-12-31T17:03",
+    "2027-01-01T17:04"
+   ]
+  }
+ },
+ "ecarte": {
+  "lourd": 31,
+  "sante": 17,
+  "bloque": 16
+ },
+ "flux": [
+  {
+   "r": "france",
+   "nom": "franceinfo",
+   "n": 30
+  },
+  {
+   "r": "france",
+   "nom": "Le Monde",
+   "n": 16
+  },
+  {
+   "r": "france",
+   "nom": "Le Figaro",
+   "n": 18
+  },
+  {
+   "r": "france",
+   "nom": "20 Minutes",
+   "n": 30
+  },
+  {
+   "r": "france",
+   "nom": "Google Actualités",
+   "n": 34
+  },
+  {
+   "r": "education",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "education",
+   "nom": "Google Actualités",
+   "n": 44
+  },
+  {
+   "r": "education",
+   "nom": "Le Café pédagogique",
+   "n": 10
+  },
+  {
+   "r": "monde",
+   "nom": "France 24",
+   "n": 24
+  },
+  {
+   "r": "monde",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "RFI",
+   "n": 23
+  },
+  {
+   "r": "monde",
+   "nom": "Google Actualités",
+   "n": 100
+  },
+  {
+   "r": "usa",
+   "nom": "NPR",
+   "n": 10
+  },
+  {
+   "r": "usa",
+   "nom": "The New York Times",
+   "n": 20
+  },
+  {
+   "r": "usa",
+   "nom": "CBS News",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "RMC Sport",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "So Foot",
+   "n": 50
+  },
+  {
+   "r": "sport",
+   "nom": "franceinfo sport",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "jeux",
+   "nom": "JeuxVideo.com",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "Google Actualités",
+   "n": 59
+  },
+  {
+   "r": "jeux",
+   "nom": "Gamekult",
+   "n": 50
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "AlloCiné",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Figaro",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Télérama",
+   "n": 30
+  },
+  {
+   "r": "cinema",
+   "nom": "20 Minutes",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "franceinfo",
+   "n": 19
+  },
+  {
+   "r": "trends",
+   "nom": "Know Your Meme",
+   "n": 7
+  },
+  {
+   "r": "trends",
+   "nom": "Presse française",
+   "n": 7
+  },
+  {
+   "r": "trends",
+   "nom": "Google Trends",
+   "n": 10
+  },
+  {
+   "r": "trends",
+   "nom": "Presse US",
+   "n": 17
+  },
+  {
+   "r": "trends",
+   "nom": "L'ADN",
+   "n": 10
+  },
+  {
+   "r": "positif",
+   "nom": "Positive News",
+   "n": 2
+  },
+  {
+   "r": "positif",
+   "nom": "Good News Network",
+   "n": 50
+  },
+  {
+   "r": "positif",
+   "nom": "Positivr",
+   "n": 30
+  },
+  {
+   "r": "savoir",
+   "nom": "Futura",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "Sciences et Avenir",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "CNRS Le Journal",
+   "n": 10
+  }
+ ],
+ "items": [
+  {
+   "r": "france",
+   "titre": "Démission de Sabrina Roubache du gouvernement après dix mois d'exercice",
+   "resume": "La ministre déléguée chargée de l'Enseignement professionnel et de l'Apprentissage a annoncé son départ ce mercredi. Proche d'Emmanuel Macron, elle a expliqué vouloir se consacrer à nouveau à sa famille et à ses activités de cheffe d'entreprise. Son passage au sein de l'exécutif aura duré dix mois.",
+   "cle": "Elle occupait le poste de ministre de l'Enseignement professionnel et de l'Apprentissage.",
+   "suivi": [
+    "Sabrina Roubache"
+   ],
+   "echos": 4,
+   "image": "https://img.20mn.fr/rMKJQ7GlTQWn2utUjokWIik/1200x768_mme-sabrina-roubache-ministre-deleguee-chargee-de-l-enseignement-professionnel-de-la-formation-et-de-l-apprentissage-a-visite-le-centre-de-formation-du-cecof-a-amberieu-en-bugey-dans-le-departement-de-l-ain-amberieu-en-bugey-le-30-novembre-2026-alli-limourad-sipa-11309-credit-mourad-allili-sipa-2612011004",
+   "credit": "20 Minutes",
+   "sources": [
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Le Conseil constitutionnel censure la taxe pour rendez-vous médicaux manqués",
+   "resume": "Les Sages ont validé l'essentiel des textes du budget de l'État pour l'année 2027. Ils ont en revanche totalement censuré la mesure dite de la « taxe lapin ». Ce dispositif prévoyait une pénalité financière contre les patients ne se présentant pas à leurs consultations médicales.",
+   "cle": "La taxe lapin devait faire payer les Français pour les rendez-vous médicaux injustement manqués.",
+   "suivi": [
+    "Conseil constitutionnel",
+    "taxe lapin"
+   ],
+   "echos": 4,
+   "image": "https://www.franceinfo.fr/pictures/saT2rTdBdKBFG47ofVKUcfb9360/0x204:3981x2444/432x243/filters:format(jpg)/2026/12/30/6b354af85563f263354183.jpg",
+   "credit": "Sud Ouest",
+   "sources": [
+    {
+     "nom": "Sud Ouest",
+     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWWZSQllWTVkzR0hZRUVmVWpGMjFSRHBpTnVKUkFkdUNQUWNobmZqZDhOUGI2M1N2b211ODA1MmQzM0JTR19LNWpXSE9yU0E0MHBxcUNYc1IzY2dEU1dMTXVfam8xQ2szbjQ2T0txZ1VHeDItSDl6cTFxcEJqb0g5dl9xeTZlX1BPTVpZNi1GTUxFSlFrYjBBQTFVUU9kTlBBdFRMWWJwWWd0RWNkTFVWLW9HUzlrclh2dVdudkxKbDZpNkUwRzFGODRnWkI2ZWMtX3VqSDYtU2RFNFc1MGtOUUluWDhFT0VZcEpiUnhleTYwZ1dwWXp4Rg?oc=5"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Polémique après la remise en liberté par erreur d'un narcotrafiquant",
+   "resume": "Le ministère de la Justice a qualifié d'incompréhensibles les circonstances ayant mené à la libération de Mouez Kattoursi. Cet homme, présenté comme un narcotrafiquant majeur, avait été relâché à la mi-décembre en raison d'une défaillance judiciaire. Les autorités sont toujours à sa recherche depuis le 25 décembre.",
+   "cle": "Gérald Darmanin a annoncé vouloir déterminer les causes de ce dysfonctionnement.",
+   "suivi": [
+    "Mouez Kattoursi"
+   ],
+   "echos": 3,
+   "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/c0778e81bb3325432d5ab7dfb2088ce18b46ae86c514d4d3da9ea4bf66404150.JPG",
+   "credit": "Le Figaro",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/justice/4272814-20261230-apres-liberation-erreur-narcotrafiquant-chancellerie-evoque-faits-incomprehensibles?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "La France veut défendre les appellations fromagères face aux producteurs américains",
+   "resume": "La ministre de l'Agriculture Annie Genevard a dénoncé les récentes dispositions législatives adoptées aux États-Unis. Ce texte américain entend autoriser ses producteurs à exploiter à l'étranger des dénominations protégées comme le munster ou le neufchâtel. La ministre compte saisir les instances de l'Union européenne sur ce dossier.",
+   "cle": "Les appellations mentionnées par la ministre sont le munster et le neufchâtel.",
+   "suivi": [
+    "Annie Genevard",
+    "appellations"
+   ],
+   "echos": 2,
+   "image": "https://img.20mn.fr/mt9MWwUlSlypPntjVya_Eyk/1200x768_paris-26-fevrier-2026-le-premier-ministre-sebastien-lecornu-et-la-ministre-de-l-agriculture-annie-genevard-au-salon-international-de-l-agriculture-de-la-porte-de-versailles-a-paris-paris-le-26-fevrier-2026-le-premier-ministre-sebastien-lecornu-et-la-ministre-de-l-agriculture-annie-genevard-au-salon-international-de-l-agriculture-a-la-porte-de-versailles-a-paris-arnaud-cesar-vilette-sipa-press-vilette-arnaud-1-000843-credit-arnaud-cesar-vilette-sipa-2602270803",
+   "credit": "20 Minutes",
+   "sources": [
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/politique/4272825-20261230-agriculture-ministre-annie-genevard-denonce-offensive-etats-unis-veut-proteger-appellations?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-loi-americaine-qui-liberalise-les-appellations-alimentaires-est-une-offensive-des-etats-unis-sur-les-marches-tiers-selon-la-ministre-de-l-agriculture_8350451.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "education",
+   "titre": "Contestation syndicale après un décret sur les conseils de discipline au lycée",
+   "resume": "Un texte paru au Journal officiel autorise désormais les directeurs académiques à engager seuls une procédure disciplinaire contre un lycéen. Cette réforme permet de se dispenser de l'accord préalable du chef d'établissement concerné. Les organisations syndicales expriment leur vive inquiétude face à cette décision prise dans le sillage de blocages scolaires.",
+   "cle": "Le décret a été publié au Journal officiel un mardi.",
+   "suivi": [
+    "conseils de discipline"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2026/10/01/643/0/4782/2391/644/322/60/0/cdba301_ftp-1-wru2zmhnaybv-5236652-01-06.jpg",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/30/lycees-pourquoi-le-decret-autorisant-les-directeurs-academiques-a-engager-seuls-des-conseils-de-discipline-suscite-des-inquietudes_6826616_3224.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Tensions après des frappes américaines sur des installations portuaires à Cuba",
+   "resume": "Le chef de l'État cubain Miguel Díaz-Canel a réagi fermement après le bombardement mené par Washington sur des sites industriels militaires de La Havane. Il a affirmé que les drones de son pays n'ont à aucun moment menacé la sécurité des États-Unis. Des discussions téléphoniques ont néanmoins eu lieu par la suite avec la diplomatie américaine.",
+   "cle": "Les frappes américaines visaient la zone portuaire de La Havane.",
+   "suivi": [
+    "Cuba",
+    "frappes"
+   ],
+   "echos": 3,
+   "lourd": true,
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4272760-20261230-frappes-americaines-cuba-attention-videos-detournees?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "The New York Times",
+     "lien": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Entrée en vigueur d'une trêve temporaire entre les armées russe et ukrainienne",
+   "resume": "Un cessez-le-feu négocié à l'occasion des célébrations du Nouvel An a débuté sur le front d'Europe orientale. La journée précédant cet arrêt des combats avait été marquée par d'intenses échanges de tirs de part et d'autre. Moscou et Kiev ont tous deux prévenu qu'ils répliqueraient immédiatement en cas d'infraction au cessez-le-feu.",
+   "cle": "Un échange de plusieurs centaines de prisonniers de guerre s'est déroulé en parallèle sous médiation américaine.",
+   "suivi": [
+    "trêve",
+    "Ukraine",
+    "Russie"
+   ],
+   "echos": 4,
+   "image": "https://www.franceinfo.fr/pictures/1YHUYhNeTuPSohhl92YFlJh3vvM/0x572:5499x3666/432x243/filters:format(jpg)/2026/12/30/6b3582201aa61033711710.jpg",
+   "credit": "franceinfo",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-%5Bmonde%5D"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html"
+    },
+    {
+     "nom": "RFI",
+     "lien": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Vague de piratages informatiques visant les institutions et ministères en France",
+   "resume": "Plusieurs portails administratifs dont ceux de l'Assemblée nationale et des élections législatives ont subi d'importantes attaques informatiques. Le Premier ministre Sébastien Lecornu a souligné la gravité et le volume inhabituel de ces agressions numériques. Ces blocages s'ajoutent à d'autres pannes récentes survenues sur les sites du cadastre et du ministère de l'Intérieur.",
+   "cle": "Le Premier ministre Sébastien Lecornu a évoqué une ampleur sans précédent.",
+   "suivi": [
+    "cyberattaques",
+    "Assemblée nationale"
+   ],
+   "echos": 2,
+   "image": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg",
+   "credit": "France 24",
+   "sources": [
+    {
+     "nom": "France 24",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates"
+    },
+    {
+     "nom": "RFI",
+     "lien": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "La Turquie abandonne ses missiles russes pour apaiser les relations avec Washington",
+   "resume": "Le gouvernement turc a officialisé son renoncement aux systèmes de défense antiaérienne S-400 achetés auprès de Moscou. Cette acquisition d'armes russes constituait un point de discorde diplomatique majeur avec les États-Unis depuis plusieurs années. Ankara cherche ainsi à lever les blocages qui pesaient sur ses relations avec ses alliés occidentaux.",
+   "cle": "Le différend initial portait sur l'acquisition du système de défense russe S-400.",
+   "suivi": [
+    "Turquie",
+    "S-400"
+   ],
+   "echos": 1,
+   "image": "https://www.bing.com/th?id=ONUT.BH9FZ8BvR-SqtVFPtWOsJQ&pid=News&w=800&h=450&c=14",
+   "credit": "France 24",
+   "sources": [
+    {
+     "nom": "France 24",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmNJS2otbUhmZ0RfS1dwcXhQTTR4RFJSalZmYk1QRkxCT0FaYUlsSENDb096MFVGNzVCSldLOHR5cFZnMnRZVGVkX3ZTemEwSjV3Rl8wYTd5dk5WSGZMSHplU3o4Q0pLd1dKa2pLTHlDQjhHQkVkVlVMbTBLUTFFd0xGTmwyejVvdE1UTi16RVNqXzZ6RklyMnlnNHUtbkdJS1g1cmtQd09xWTk4Y1duNVp4R0xaQkFZcEZqUmVFRE5zb3R3NUhLYURWMl81ZXc5WHN5di1DOA?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Vol du code source de l'intelligence artificielle Gemini chez Google",
+   "resume": "Une attaque informatique ciblée a permis à un pirate de dérober une partie des programmes qui font fonctionner le modèle Gemini de Google. L'intrusion s'est appuyée sur le vol des identifiants d'accès d'un collaborateur du géant californien. Les services de police fédérale tentent désormais d'identifier et de localiser l'auteur de cette fuite.",
+   "cle": "L'intrusion s'est produite après le vol des identifiants d'un employé du groupe.",
+   "suivi": [
+    "Gemini",
+    "Google"
+   ],
+   "echos": 1,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x5062+0+0/resize/7593x5062!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
+   "credit": "NPR",
+   "sources": [
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Tempêtes hivernales d'une intensité historique sur les côtes de l'ouest américain",
+   "resume": "Des chutes de neige exceptionnelles et des pluies diluviennes perturbent gravement le fonctionnement de plusieurs États côtiers de l'Ouest. Dans la région de San Francisco, près de 38 millimètres d'eau sont tombés en moins d'une heure, établissant un nouveau record local. Les violentes intempéries ont également contraint les organisateurs à reporter le célèbre défilé de la Rose à Pasadena.",
+   "cle": "Le défilé de la Rose de Pasadena a été reporté pour la première fois de son histoire.",
+   "suivi": [
+    "Rose Parade"
+   ],
+   "echos": 1,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg",
+   "credit": "NPR",
+   "sources": [
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/"
+    },
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+    },
+    {
+     "nom": "The New York Times",
+     "lien": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Arsenal s'impose contre Fulham et conforte sa place de leader du championnat",
+   "resume": "Les Gunners d'Arsenal ont remporté leur match à l'extérieur face au club londonien de Fulham sur le score de deux buts à un. Cette première victoire en déplacement depuis novembre leur confère six points d'avance sur Manchester City en Premier League. La rencontre a notamment été marquée par une relance à la main spectaculaire de leur gardien David Raya sur le second but.",
+   "cle": "Le score final entre Fulham et Arsenal est de 1-2.",
+   "suivi": [
+    "Arsenal",
+    "Fulham"
+   ],
+   "echos": 3,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30215409/15679324.jpg",
+   "credit": "L'Équipe",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNamQ3WG5ZUHBiOWxEVWR3TGVqRGR2cVgzM2JsUHNaZ1NoUUNXQnprZGFHb1F1MmhRNEhGS1Z0NWw1SGV3V2ttV3ZSZU14aVM5T01OVG0xMUNIOUJ1RUxyYzlkdFdVc3VlSUhNUXFqX01mNDVxeTFVdWgzdTBySm40bzl4NTBWQ1EzODNfSERPS25tbXhKZWpxUHk1UTcxSVNwbmlIRHlCN3VaaEdrMXhyRS1IUG51aWRFaHhRMTM4NG9xVUlqWU14T3hyVy1XcU9hSVE?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/premier-league-arsenal-sen-sort-a-fulham-et-accroit-son-avance"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city_DN-202304160353.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Liverpool renverse complètement la situation sur le terrain d'Aston Villa",
+   "resume": "Les joueurs de Liverpool se sont largement imposés face à Aston Villa lors d'un match riche en buts après une première mi-temps disputée. L'attaquant français Bradley Barcola, titulaire pour son retour au jeu, a toutefois dû quitter ses partenaires prématurément sur blessure. Cette victoire permet aux Reds de suivre le rythme des équipes de tête du championnat anglais.",
+   "cle": "Bradley Barcola est sorti sur blessure après avoir débuté titulaire.",
+   "suivi": [
+    "Liverpool",
+    "Barcola"
+   ],
+   "echos": 4,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30232816/15680376.jpg",
+   "credit": "So Foot",
+   "sources": [
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/liverpool-de-retour-comme-titulaire-bradley-barcola-est-sorti-blesse-a-villa"
+    },
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2pVVHl5QW44dnFzUHVYeU1JZVYwU0V6WjZLQVAyeUo1UWRUVFJLS3VCYXlxVUdmbElPMTd5UG9YdUcwSEZDclJhTENmbWlmWGVOd3ZZektwZkVPaWhWZlFOVEF6QWZQbmVhRkI4NHVoVEMxOURveHllUXZSVG1TcS13TkhfSjM3cVVHeEk1SmJ0bUFfM1Q2clhXVk9jSGM5RFhZNzZZNnU3VV9PQ2lHeExzWGEtNWp6ZTVvcTZQQkR5U3VOSHVKaWZwMGxJekZWbVdoanRQT084UjVl?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Omar Daf prend les commandes de la sélection de football de la République du Congo",
+   "resume": "L'ancien international sénégalais a été choisi pour diriger l'équipe nationale congolaise après une vacance du poste de quelques semaines. Il succède à Claude Le Roy, qui avait démissionné de façon inattendue en novembre dernier au terme de quatre matchs seulement. Le nouveau technicien aura la charge de relancer les résultats sportifs des Diables Rouges.",
+   "cle": "Claude Le Roy avait démissionné après seulement quatre matchs à la tête du Congo.",
+   "suivi": [
+    "Omar Daf",
+    "Congo"
+   ],
+   "echos": 3,
+   "foot": true,
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/izRdPwFx4-2XPRErypqOjQ8ruX4=/0x96:2048x1248/800x0/images/Omar-DAF-2408859.jpg",
+   "credit": "RMC Sport",
+   "sources": [
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/omar-daf-nomme-selectionneur-du-congo-apres-la-demission-surprise-de-claude-le-roy_AN-202612300496.html"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/omar-daf-succede-a-claude-le-roy-comme-selectionneur-du-congo"
+    },
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVNSaTlraDE4bjVaRG9PMVNtT2FKYkxaRXRTTVQwZkcyVTFkdDZ5a1dXUzZDYnRtclYxeUp6WmViQVlOVkprdTliVUJMaVlsSlB0cHRfSWhXTGRaVVFwM1BBeEdXTkxjUGZwZWgyYmNhRE5VOHNFa2E4Si1Wb19MR1JkS2lSZjZ2MWstdmpJdXd6cnNzbjM5dDN3dFNCemZDRDREOWFXa0ZIQWl5YnAwY1Rn?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Le gymnaste Samir Aït Saïd en quête urgente de financements pour 2028",
+   "resume": "À moins de deux ans des prochains Jeux olympiques d'été, le spécialiste français des anneaux s'active pour trouver des sponsors. Samir Aït Saïd a expliqué avoir besoin de ressources financières pérennes pour continuer à s'entraîner dans des conditions de très haut niveau. L'athlète tricolore affirme sa détermination totale à se donner les moyens de participer à la compétition.",
+   "cle": "L'échéance visée par l'athlète correspond aux Jeux olympiques de 2028.",
+   "suivi": [
+    "Samir Aït Saïd"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/yYpfqUeqSydDOu-pKGjOj4jpUPE/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/30/6b34ed4763532692103470.jpg",
+   "credit": "franceinfo sport",
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/reportage-je-me-donnerais-les-moyens-a-200-le-champion-mondial-de-gymnastique-samir-ait-said-a-la-recherche-de-nouveaux-sponsors_8349815.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Owlcat Games décale la sortie de Warhammer 40,000 Dark Heresy à février",
+   "resume": "Le studio Owlcat Games a annoncé le report de son jeu de rôle tactique initialement prévu pour la fin du mois de janvier. La sortie officielle de Warhammer 40,000 : Dark Heresy interviendra finalement le 25 février sur PC, PlayStation 5 et Xbox Series. Une adaptation ultérieure sur Nintendo Switch 2 reste également programmée par les équipes de développement.",
+   "cle": "Le titre sortira le 25 février sur PS5, Xbox Series et PC, puis plus tard sur Switch 2.",
+   "suivi": [
+    "Dark Heresy",
+    "Owlcat"
+   ],
+   "echos": 3,
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873691/voila-que-warhammer-40-000-dark-heresy-est-repousse-d-un-mois-a-la-fin-fevrier-fe8b9a81__930_300__0-246-1080-594.jpg",
+   "credit": "www.justfocus.fr",
+   "sources": [
+    {
+     "nom": "www.justfocus.fr",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWFTeFpVNnBnX25EX3E2NFlqVU9ndTBVaU84SllOVjY2Zjc4RXBoSmlXb2E2VWw0c2RtT0tnY0VWNVZFZDVWRUFDb052OXdxVWZzNFB5Y2xhWDRUbHRCU3RBU0ZOYUdORU5Kc2NocEJnenlSYkVZb3JYNDNDQ1ZNUjE0Q3pKc1JaSDhpS3pYMlQwU000WWRoazlBdVNxZ0d1?oc=5"
+    },
+    {
+     "nom": "Gamekult",
+     "lien": "https://www.gamekult.com/actualite/voila-que-warhammer-40-000-dark-heresy-est-repousse-d-un-mois-a-la-fin-fevrier-3050873691.html"
+    },
+    {
+     "nom": "Big N",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdDVvMXZKQzlRTXdKNU93b1d3OVJnbnNRdVE3OUNtRFpMclBoeDBQWTh0RHNLV0hyZDdpX1JpekZxOUs4M281ek5ZZ2FRcWNzZzcwQTQxajUyOWV6djNqRWpXQUplUGtHSjIteW01Y1pCdTdJdEFWZEVpYlBwdDQ5QjZDRWVHQmNvMEV6cg?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "DragonSword Awakening dépasse le demi-million de ventes et vise les consoles de salon",
+   "resume": "Le studio Hound13 a annoncé sur Steam que son jeu d'action en monde ouvert avait franchi le cap des 500 000 exemplaires écoulés. Fort de cet accueil commercial, le président du studio Park Jungsic a confirmé le développement de portages destinés aux consoles PlayStation 5 et Switch 2. La mise à jour future intégrera par ailleurs un doublage complet en langue japonaise.",
+   "cle": "Le jeu d'action en monde ouvert a franchi le cap des 500 000 exemplaires vendus sur Steam.",
+   "suivi": [
+    "DragonSword Awakening"
+   ],
+   "echos": 2,
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873692/mine-de-rien-l-action-rpg-dragonsword-awakening-depasse-les-500-000-ventes-d25b2215__930_300__0-242-1920-862.jpg",
+   "credit": "Gamekult",
+   "sources": [
+    {
+     "nom": "Gamekult",
+     "lien": "https://www.gamekult.com/actualite/mine-de-rien-l-action-rpg-dragonsword-awakening-depasse-les-500-000-ventes-3050873692.html"
+    },
+    {
+     "nom": "Switch-Actu",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNWVoVDNCN1lYVDhLdlItSktReWx1SldEQXZQZTVEUmU5SnlKYUZmbndpdzZYaS1VZ1lFZDEwamtZdlliQTh3R1N0SWxFdzZYcl9UcS15a3hPSUFYTGItUnVjMkwweGlHNmFWcG5Xa201SmVmQmxuRG5iMGFiLUp6TEVTYWpmVU1ZMTNnV25nWmxOZDczNnpubWRzcXBSUV9na0Y1QjYtNVowMS1QVGJsZ0hDaEQyX242SHpfeGJhUGlDOTNTMlEzSEtHRGNYUHFJMjRHcnln?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Fréquentation cinématographique au sommet en France avec 190 millions d'entrées annuelles",
+   "resume": "Les salles de cinéma françaises ont comptabilisé 190 millions de spectateurs sur l'ensemble des douze mois de l'année 2026. Ce résultat constitue le plus haut total enregistré pour l'industrie nationale du cinéma depuis le début de la décennie. Le succès public a notamment été porté par de grosses productions comme Spider-Man ainsi que le diptyque historique La Bataille de Gaulle.",
+   "cle": "Le président du CNC Gaëtan Bruel a salué ce bilan tout en mettant en garde contre la concurrence des plateformes.",
+   "classe": "Si les cinémas français ont attiré 190 millions de spectateurs en 365 jours, quel est le nombre moyen d'entrées enregistrées par jour, arrondi à l'unité près ?",
+   "suivi": [
+    "box-office",
+    "CNC"
+   ],
+   "echos": 1,
+   "image": "https://img.20mn.fr/wsKzNFLaQ6G5VBfufsVV-yk/1200x768_30-juillet-2026-katmandou-bagmati-nepal-des-fans-deguises-en-spider-man-posent-dans-une-salle-de-cinema-lors-de-la-sortie-au-nepal-de-spider-man-brand-new-day-jeudi-image-de-credit-amit-machamasi-zuma-press-wire-20260730-zip-m204-005-zeus-2607310253",
+   "credit": "20 Minutes",
+   "sources": [
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/cinema/4272689-20261230-porte-spiderman-marsupilami-cinema-connait-annee-record-france?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "Télérama",
+     "lien": "https://www.telerama.fr/cinema/box-office-2026-un-tres-bon-cru-tisse-par-un-surpuissant-spider-man-et-la-belle-resistance-tricolore-de-la-bataille-de-gaulle-7034548.php"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Sortie en salles du documentaire You Can See Everything consacré à Elizabeth Holmes",
+   "resume": "Le long-métrage coréalisé par Nathan Fielder et Lance Oppenheim explore la trajectoire de l'ancienne dirigeante de l'entreprise Theranos, condamnée pour escroquerie. Brouillant la frontière entre documentaire classique et mise en scène, le film confronte l'humoriste canadien à l'ancienne entrepreneuse américaine. Cette sortie arrive sur les écrans après avoir rencontré un important succès public outre-Atlantique.",
+   "cle": "Le film a été coréalisé par Lance Oppenheim et l'humoriste canadien Nathan Fielder.",
+   "suivi": [
+    "You Can See Everything",
+    "Nathan Fielder"
+   ],
+   "echos": 2,
+   "image": "https://www.franceinfo.fr/pictures/CaKDVPxi6yocK1PuTzBZYShRqkM/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/29/6b3379ed701e3430027597.jpg",
+   "credit": "franceinfo",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/nathan-fielder-corealisateur-de-you-can-see-everything-l-art-de-jouer-avec-le-malaise-entre-reel-et-fiction_8346950.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    },
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/arts-stars/cinema/4272627-20261229-you-can-see-everything-nathan-fielder-humoriste-canadien-fait-malaise-art?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Une réplique involontairement mal orthographiée de Hazbin Hotel reprise en boucle",
+   "resume": "Une internaute incarnant le personnage fictif d'Alastor a suscité un engouement massif sur TikTok après avoir écorché le mot anglais pleasure. La formule déformée a rapidement été copiée mot pour mot par des dizaines de milliers de comptes sur plusieurs réseaux sociaux. La citation loufoque est désormais réutilisée comme phrase d'accroche comique dans de nombreux messages.",
+   "cle": "La phrase reconnaissable s'écrit « I am Alastor preaure to meet you oh what a pressure~ » avec deux fautes sur pleasure.",
+   "suivi": [
+    "Hazbin Hotel",
+    "Alastor"
+   ],
+   "echos": 2,
+   "image": "https://i.kym-cdn.com/entries/icons/mobile/000/058/035/preaurecover.jpg",
+   "credit": "Know Your Meme",
+   "sources": [
+    {
+     "nom": "Know Your Meme",
+     "lien": "https://knowyourmeme.com/memes/preaure-to-meet-you-oh-what-a-pressure"
+    },
+    {
+     "nom": "Dexerto",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTUyT0xfQnZTTTF1LWlRdS1rRFR5bGxDbng5LVd6LVNISTBuOHRsQWd5MGdoeWtRNFdTSG5VQlJqV0lGbUtJV2QxVlRiM2dzSldpdEYzV2szMVFWbnZ0bVc5bS1MQXRmTFRPWnMzX1JsZUNWV0QwOTg1TDREZkRvNWswQmtoRUhrNDJxNkp0VzVNMzdYS0pDdlBDRUxNaEZrUjFiRS1oOWg?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Les avatars interactifs Emma et Nora deviennent un sujet d'expérimentation virale",
+   "resume": "La firme Nuance Labs a mis en ligne deux personnalités virtuelles capables de converser en direct et en vidéo avec le public. Les internautes ont multiplié les vidéos de dialogues absurdes ou inattendus en tentant de tester la spontanéité de ces agents conversationnels. Les extraits de ces interactions vidéo se propagent abondamment sur les plateformes de partage.",
+   "cle": "Les deux avatars conçus par la société de Seattle se nomment précisément Emma et Nora.",
+   "suivi": [
+    "Nuance Labs"
+   ],
+   "echos": 1,
+   "image": "https://i.kym-cdn.com/entries/icons/mobile/000/058/036/nlabscover.jpg",
+   "credit": "Know Your Meme",
+   "sources": [
+    {
+     "nom": "Know Your Meme",
+     "lien": "https://knowyourmeme.com/memes/cultures/nuance-labs-ai-emma-and-nora"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Une plaisanterie autour du méchant Docteur Doom et d'un banana split",
+   "resume": "Les amateurs de comics ont fait circuler en masse une série d'images détournées mettant en scène le super-vilain Docteur Doom. Le gag récurrent représente ce souverain machiavélique réclamant obstinément un dessert glacé au lieu de conquérir la planète. Cette vague humoristique accompagne l'attente grandissante autour de la future production cinématographique de Marvel.",
+   "cle": "La trend se reconnaît aux partages de l'expression et de visuels associant « Doom demands a banana split ».",
+   "suivi": [
+    "Docteur Doom",
+    "banana split"
+   ],
+   "echos": 1,
+   "image": "https://i.kym-cdn.com/editorials/icons/mobile/000/019/010/doomsplit.jpg",
+   "credit": "Know Your Meme",
+   "sources": [
+    {
+     "nom": "Know Your Meme",
+     "lien": "https://knowyourmeme.com/editorials/guides/what-is-the-doom-demands-a-banana-split-meme-the-context-of-the-viral-avengers-doomsday-memes-explained"
+    }
+   ]
+  },
+  {
+   "r": "positif",
+   "titre": "La déforestation en Amazonie brésilienne chute à son niveau le plus bas",
+   "resume": "Les relevés environnementaux officiels indiquent une diminution spectaculaire de la destruction forestière dans le bassin amazonien ainsi que dans la savane du Cerrado. Entre juillet 2025 et juillet 2026, les surfaces boisées abattues ont reculé de 42 % par rapport à l'année précédente, atteignant un minimum historique. Cette nette amélioration confirme les effets concrets des mesures de protection renforcées sur le terrain.",
+   "cle": "La superficie de forêt perdue sur la période s'est limitée à 3 336 kilomètres carrés (1 288 miles carrés).",
+   "classe": "Si la superficie déboisée a baissé de 42 % pour s'établir à environ 3 336 km², quelle était approximativement la superficie déboisée l'année précédente ?",
+   "suivi": [
+    "déforestation",
+    "Amazonie"
+   ],
+   "echos": 1,
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
+   "credit": "Good News Network",
+   "sources": [
+    {
+     "nom": "Good News Network",
+     "lien": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/"
+    }
+   ]
+  },
+  {
+   "r": "savoir",
+   "titre": "Un ruban peut n'avoir qu'une seule face",
+   "resume": "Prends une bande de papier, fais un demi-tour et colle les bouts. Trace une ligne au milieu sans lever le crayon : tu reviens au départ après avoir parcouru les « deux » côtés.",
+   "cle": "",
+   "sources": [
+    {
+     "nom": "Wikipédia",
+     "lien": "https://fr.wikipedia.org/w/index.php?search=Ruban%20de%20M%C3%B6bius"
+    }
+   ],
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/M%C3%B6bius_strip.jpg/1280px-M%C3%B6bius_strip.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+   "credit": "Wikipédia"
+  }
+ ],
+ "reserve": [
+  {
+   "r": "france",
+   "titre": "Fin du contentieux judiciaire de longue date dans l'affaire des actions Hermès",
+   "resume": "Le groupe de luxe LVMH a formalisé l'arrêt des poursuites judiciaires qui l'opposaient à Nicolas Puech. L'arrière-petit-fils du créateur d'Hermès contestait les conditions patrimoniales liées à la détention de ses titres. Les deux parties ont désormais clos leurs litiges devant les tribunaux.",
+   "cle": "Nicolas Puech réclamait plus de 14 milliards d'euros au groupe de luxe LVMH.",
+   "suivi": [
+    "Nicolas Puech",
+    "Hermès",
+    "LVMH"
+   ],
+   "echos": 3,
+   "image": "https://www.franceinfo.fr/pictures/fTYRKWLC70K1aVGZtPPTUdqpxoQ/0x192:3693x2269/432x243/filters:format(jpg)/2026/12/30/6b35678f3bc25475403577.jpg",
+   "credit": "franceinfo",
+   "sources": [
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "nom": "BFM",
+     "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOZ0R3ajh3OFRUWnpHbzg5Z1ljd0t2dXhMZXN6bWFPXzlYaHZqZ01DemF3OWlNZG0wVmZBQVhYOG9aVy1kNlcxR2hoR3ZFSHdTdWdzTEJ4bGU3WG1qU3ljNnNESTA1aVp1U3lnSW9UdjAtandJS2xQM1FlbnNQZjU3aHpMZ2Qxb1hHeGEwY3VMRlZaQUVMTTFBVE11T1dmV3E3cmZEejR3YWVOaFdxQjZ4bnpodTFzMXpWNE1JQU5UYVljV1VDc2xkOFBZSzlVUmZJWkpwYktObXltemEyRUtzZ3lFaTk1OGFtZEpsNk9Da2R1TDczbjh5V3FQanBGWUtmUXJmZ3VXeVlHTG0zVDZCSUl3NFdYOXRTcjlacDZfQWM1dmppRmQ5Q2N2SU5IcGhR?oc=5"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/30/affaire-des-actions-hermes-disparues-lvmh-et-l-heritier-nicolas-puech-annoncent-la-fin-des-procedures-judiciaires_6826638_3224.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Condamnation unanime par la Ligue arabe après des opérations éthiopiennes au Soudan",
+   "resume": "Les pays membres de l'organisation panarabe ont adopté une position commune ferme contre les interventions menées par l'Éthiopie. L'instance diplomatique a formellement qualifié d'agression les récentes initiatives militaires éthiopiennes constatées sur le sol soudanais. Cette décision fait suite à une réunion d'urgence convoquée sur la crise frontalière.",
+   "cle": "La résolution a été adoptée à l'unanimité des membres de la Ligue arabe.",
+   "suivi": [
+    "Ligue arabe",
+    "Soudan",
+    "Éthiopie"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "RFI",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3F2Q1pIUS1jQUw4aUw1WTdOcVdHTUZFZWtvRkVJT0FHSF95US1tUUxnYTV0cWc1dnVFNFUxU3ZBTTFuMlhiOUlrRE5DbEV6cHZocFlvcG1SUS1kaF9XX2JtWTJtTzlXa1BQMHNVM3lnczFqS2pIQ3U3T01LSjNNU2hseFNpT3hDLUhIZlBjZmJvTmN5bmloZlAzb3pTbTVLMmxRQUY1QmUzMGhlRmE3dXBXQTRmMFFjQkpLX0F1MA?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Forte baisse de popularité pour Teddy Riner dans le classement des personnalités",
+   "resume": "Le judoka multimédaillé a enregistré un recul spectaculaire dans le baromètre annuel mesurant l'affection des Français pour les personnalités publiques. Selon l'institut Ifop, son engagement récent en politique dans la perspective de l'élection présidentielle a pesé sur son image. L'athlète a perdu cinquante-sept places au sein de la liste des soixante personnalités favorites.",
+   "cle": "Teddy Riner a chuté de 57 places dans la liste des 60 personnalités de l'Ifop.",
+   "suivi": [
+    "Teddy Riner",
+    "Ifop"
+   ],
+   "echos": 3,
+   "image": "https://www.franceinfo.fr/pictures/PD8VfQMgK9aUDr-EMxajedjdsYQ/0x0:6192x3483/432x243/filters:format(jpg)/2026/12/30/6b355b8f1e5fe914623287.jpg",
+   "credit": "franceinfo sport",
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/judo/teddy-riner/teddy-riner-fait-une-chute-spectaculaire-dans-le-classement-des-personnalites-preferees-des-francais-selon-le-directeur-general-de-l-ifop_8350460.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/les-footballeurs-en-force-parmi-les-personnalites-preferees-des-francais"
+    },
+    {
+     "nom": "Sud Ouest",
+     "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUnM5dmJ3bDJ0NlpxNTdfdnRCNG5xSXVfSjh0ZDZfT3dMX2hRNTFpdzR4T3R4LWFxenJmeGU4MHUtUkpCRVBVekVia3JIWFZRWGNHM2l1Q214cWh1WHlUb2FHZ1lha1R1RFBlaEpEM1pHcnVxNDdhV1hVWjlfQ3JBZ2NRNHpUUFE5Q0RUbFlqdTJHUGJNMk9VYXJPdmJzMEZIQmZPWXFGTFF6akVNOHBGNGVKbXlxRmJzTEJ0cFhPc3lSazRKcHFiWGVYQ0t5NnZjSFFydDU0ZWxsOHZxXzY3US1RSTNiQW02ZXhTVkxRbW1acElN?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Ghost of Yōtei Legends et Kena annoncés dans le programme PlayStation Plus",
+   "resume": "Sony a révélé la liste des jeux offerts aux abonnés de son service en ligne pour le mois de janvier 2027. La sélection comprend notamment le multijoueur Ghost of Yōtei Legends ainsi que le jeu d'aventure Kena : Bridge of Spirits. Deux autres productions complètent cette offre accessible dès le début de l'année aux possesseurs des consoles de la marque.",
+   "cle": "Les titres seront accessibles dans le catalogue des abonnés dès janvier 2027.",
+   "suivi": [
+    "PlayStation Plus"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "GeeksLands",
+     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BN2hJR2I3dmpsaTgxRWZaUW5CenF0WnRHdnlDdGk0QXFHaWZINU9iejQ3TTlKeExUVE9uVTJhUERHTVFTTWNnbi1XeDhNQjdUNUNHRGdST1JIUE5NRTJ1SGFheV90NlROMkotUUVlT0w4N2dxbHFlaENzSQ?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Nanni Moretti revient au cinéma d'auteur romantique avec Les Cœurs affamés",
+   "resume": "Le réalisateur italien Nanni Moretti propose cette semaine son tout nouveau film qui réunit les comédiens Louis Garrel et Jasmine Trinca. Longtemps réputé pour son regard politique mordant, le cinéaste choisit cette fois de se concentrer sur un récit sentimental intimiste. L'auteur a précisé dans des entretiens son envie d'explorer l'émotion amoureuse sans intervention du commentaire politique.",
+   "cle": "Les rôles principaux sont confiés aux comédiens Jasmine Trinca et Louis Garrel.",
+   "suivi": [
+    "Les Cœurs affamés",
+    "Nanni Moretti"
+   ],
+   "echos": 2,
+   "image": "https://i.f1g.fr/media/cms/2000x1125_crop/2026/12/29/eceacbdc5af6ddc6282aa7c4482c51cd64cf91c8c4b24b6b58f1f9ad95de7b85.jpg",
+   "credit": "Le Figaro",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/cinema/nanni-moretti-je-reve-de-tourner-une-comedie-musicale-20261229"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/les-c-urs-affames-nanni-moretti-de-retour-avec-une-comedie-romantique-enflammee-portee-par-louis-garrel_8312853.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/30/je-ne-veux-pas-parler-de-politique-nanni-moretti-l-intime-et-rien-que-l-intime_6826592_4500055.html"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Un titre musical composé par une intelligence artificielle déclenche le débat",
+   "resume": "Le morceau intitulé Bad Times attribué à l'artiste Imael Angel suscite la curiosité et de multiples partages sur les réseaux. Cette chanson populaire a la particularité singulière d'avoir été élaborée presque exclusivement par le biais d'un logiciel génératif. Les animateurs radio et internautes se divisent sur la place de ces créations automatisées dans les classements d'écoute.",
+   "cle": "Le morceau en question s'intitule Bad Times sous le pseudonyme d'artiste Imael Angel.",
+   "suivi": [
+    "Bad Times",
+    "Imael Angel"
+   ],
+   "echos": 1,
+   "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/22/cover-r4x3w1200-6b2aab8211dda-robot.jpg",
+   "credit": "Sciences et Avenir",
+   "sources": [
+    {
+     "nom": "Facebook",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSUtBMW12N0VIYWlrYmpDc3VJMzY5VzVQdXM5NXJKWjZSblNWUDFDYTJqdXFGSzcxcl8xR2VTeUxaOG9zNDJtMjY4NzAzQU1OMmlmSnROb1gzVEIyd1pGTFMyNjV0UXBrdHEyN1BWRzYzLVM3OTVxVHpTTXJ5MHE4bzRkbERaNVlDUzlNXzljXzBpR0hnRk9vTlRXOGdrXzdiVTc0X1FDNm1Fd0ZydU1EMERlY3VZR21GdzJGRkNZZE44dGFVbV80eVI0QmFFNk1HUllOTVRqZGt3c09PZDZHZGpqTUwwTGM?oc=5"
+    }
+   ]
+  }
+ ]
+}
