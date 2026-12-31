@@ -31,13 +31,15 @@ jobs:
     outputs:
       go: ${{ steps.h.outputs.go }}
     steps:
-      - uses: actions/checkout@v7
       - id: h
         run: |
           go=oui
           if [ "${{ github.event_name }}" = schedule ]; then
             h=$(TZ=Europe/Paris date +%-H); j=$(TZ=Europe/Paris date +%F)
-            if [ "$h" -lt 4 ] || [ -f "data/$j.json" ]; then go=non; fi
+            # On regarde le site lui-même : une édition écrite mais jamais mise en ligne doit repartir.
+            enligne=$(curl -fsS --max-time 20 --retry 2 "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/data/index.json?t=$(date +%s)" | grep -o '[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]' | head -1 || true)
+            echo "En ligne : ${enligne:-inconnu}, aujourd'hui : $j"
+            if [ "$h" -lt 4 ] || [ "$enligne" = "$j" ]; then go=non; fi
           fi
           echo "Édition à préparer : $go"; echo "go=$go" >> "$GITHUB_OUTPUT"
   edition:
@@ -47,7 +49,7 @@ jobs:
     timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -69,7 +71,7 @@ jobs:
       - name: Retrouver le podcast déjà enregistré
         # Une simple mise à jour de l'appli ne le refait pas.
         id: podcast
-        uses: actions/cache@v6
+        uses: actions/cache/restore@v6
         with:
           path: audio
           key: podcast-${{ hashFiles('data/2*.json', 'robot/voix.py', 'robot/reglages.mjs') }}
@@ -92,14 +94,54 @@ jobs:
           python3 -m venv ~/venv
           ~/venv/bin/pip install -q sherpa-onnx==1.13.8 soundfile numpy
           ~/venv/bin/python robot/voix.py ~/voix/vits-piper-fr_FR-siwis-medium audio
+      - name: Garder le podcast
+        # Tout de suite : si la mise en ligne échoue, on n'aura pas à le réenregistrer.
+        if: steps.podcast.outputs.cache-hit != 'true' && hashFiles('audio/brief.json') != ''
+        continue-on-error: true
+        uses: actions/cache/save@v6
+        with:
+          path: audio
+          key: ${{ steps.podcast.outputs.cache-primary-key }}
       - name: Assembler le site
         run: |
           mkdir _site
           cp -r index.html app.js perso.js style.css sw.js manifest.webmanifest icon-192.png fonts icons lib data _site/
           [ -d audio ] && cp -r audio _site/ || true
       - uses: actions/configure-pages@v6
+      # Mise en ligne, avec deux nouveaux essais si GitHub a un raté.
       - uses: actions/upload-pages-artifact@v5
+        id: envoi1
+        continue-on-error: true
         with:
           path: _site
-      - id: deploy
+      - id: deploy1
+        if: steps.envoi1.outcome == 'success'
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+      - if: steps.deploy1.outcome != 'success'
+        run: sleep 60
+      - uses: actions/upload-pages-artifact@v5
+        id: envoi2
+        if: steps.deploy1.outcome != 'success'
+        continue-on-error: true
+        with:
+          name: github-pages-2
+          path: _site
+      - id: deploy2
+        if: steps.envoi2.outcome == 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-2
+      - if: steps.deploy1.outcome != 'success' && steps.deploy2.outcome != 'success'
+        run: sleep 180
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.deploy1.outcome != 'success' && steps.deploy2.outcome != 'success'
+        with:
+          name: github-pages-3
+          path: _site
+      - id: deploy3
+        if: steps.deploy1.outcome != 'success' && steps.deploy2.outcome != 'success'
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-3
