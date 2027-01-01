@@ -1,0 +1,1154 @@
+{
+ "jour": "2027-01-01",
+ "cree": "2027-01-01T03:11:14.523Z",
+ "redaction": "gemini-3.8-flash",
+ "mot": "Laisse une idée te trouver. Elles viennent quand on ne les cherche pas.",
+ "ville": {
+  "nom": "L'Haÿ-les-Roses",
+  "lat": 48.78,
+  "lon": 2.337
+ },
+ "meteo": {
+  "current": {
+   "time": "2027-01-01T04:00",
+   "interval": 900,
+   "temperature_2m": 4.8,
+   "weather_code": 3,
+   "is_day": 0
+  },
+  "hourly": {
+   "time": [
+    "2027-01-01T00:00",
+    "2027-01-01T01:00",
+    "2027-01-01T02:00",
+    "2027-01-01T03:00",
+    "2027-01-01T04:00",
+    "2027-01-01T05:00",
+    "2027-01-01T06:00",
+    "2027-01-01T07:00",
+    "2027-01-01T08:00",
+    "2027-01-01T09:00",
+    "2027-01-01T10:00",
+    "2027-01-01T11:00",
+    "2027-01-01T12:00",
+    "2027-01-01T13:00",
+    "2027-01-01T14:00",
+    "2027-01-01T15:00",
+    "2027-01-01T16:00",
+    "2027-01-01T17:00",
+    "2027-01-01T18:00",
+    "2027-01-01T19:00",
+    "2027-01-01T20:00",
+    "2027-01-01T21:00",
+    "2027-01-01T22:00",
+    "2027-01-01T23:00",
+    "2027-01-02T00:00",
+    "2027-01-02T01:00",
+    "2027-01-02T02:00",
+    "2027-01-02T03:00",
+    "2027-01-02T04:00",
+    "2027-01-02T05:00",
+    "2027-01-02T06:00",
+    "2027-01-02T07:00",
+    "2027-01-02T08:00",
+    "2027-01-02T09:00",
+    "2027-01-02T10:00",
+    "2027-01-02T11:00",
+    "2027-01-02T12:00",
+    "2027-01-02T13:00",
+    "2027-01-02T14:00",
+    "2027-01-02T15:00",
+    "2027-01-02T16:00",
+    "2027-01-02T17:00",
+    "2027-01-02T18:00",
+    "2027-01-02T19:00",
+    "2027-01-02T20:00",
+    "2027-01-02T21:00",
+    "2027-01-02T22:00",
+    "2027-01-02T23:00"
+   ],
+   "precipitation_probability": [
+    3,
+    3,
+    0,
+    0,
+    5,
+    3,
+    10,
+    45,
+    88,
+    100,
+    100,
+    100,
+    98,
+    90,
+    88,
+    70,
+    65,
+    55,
+    40,
+    28,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3,
+    0,
+    0,
+    5,
+    8,
+    8,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0
+   ],
+   "temperature_2m": [
+    4.6,
+    4.2,
+    4.4,
+    4.6,
+    4.8,
+    4.6,
+    4.8,
+    5.2,
+    5.5,
+    5.7,
+    6.4,
+    7.2,
+    8.2,
+    8.9,
+    9.1,
+    10.2,
+    9.6,
+    7.3,
+    6.4,
+    5.6,
+    5.4,
+    5.5,
+    5.1,
+    4.7,
+    4,
+    3.5,
+    3,
+    2.8,
+    2.5,
+    2.5,
+    2.5,
+    2.4,
+    2.5,
+    2.5,
+    2.9,
+    4,
+    5.3,
+    6.4,
+    7.1,
+    7.4,
+    7.1,
+    6.5,
+    5.7,
+    5,
+    4.6,
+    4.1,
+    4,
+    3.8
+   ],
+   "weather_code": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    61,
+    61,
+    61,
+    61,
+    61,
+    61,
+    63,
+    63,
+    63,
+    61,
+    80,
+    61,
+    61,
+    61,
+    61,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    2,
+    2,
+    2,
+    2,
+    80,
+    2,
+    1,
+    1,
+    3,
+    2
+   ],
+   "wind_speed_10m": [
+    12.6,
+    14.9,
+    15.5,
+    16.1,
+    18.4,
+    15.5,
+    17.8,
+    18.7,
+    19.3,
+    22.7,
+    25.9,
+    27.3,
+    16.8,
+    28.3,
+    25.4,
+    29.7,
+    32.9,
+    33.5,
+    36.1,
+    33.5,
+    30.1,
+    21.8,
+    19.5,
+    15.5,
+    12.9,
+    10.8,
+    10.5,
+    10.7,
+    9.3,
+    7.9,
+    6.8,
+    6.5,
+    7.6,
+    6.7,
+    6.3,
+    8.4,
+    10.1,
+    11.2,
+    12.7,
+    13.6,
+    12,
+    10.7,
+    10.4,
+    8.3,
+    7.2,
+    6.6,
+    6.2,
+    4.9
+   ]
+  },
+  "daily": {
+   "time": [
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "weather_code": [
+    80,
+    80
+   ],
+   "temperature_2m_max": [
+    10.2,
+    7.4
+   ],
+   "temperature_2m_min": [
+    4,
+    2.4
+   ],
+   "sunrise": [
+    "2027-01-01T08:43",
+    "2027-01-02T08:43"
+   ],
+   "sunset": [
+    "2027-01-01T17:04",
+    "2027-01-02T17:05"
+   ]
+  }
+ },
+ "ecarte": {
+  "lourd": 16,
+  "sante": 24,
+  "bloque": 16
+ },
+ "flux": [
+  {
+   "r": "france",
+   "nom": "Le Figaro",
+   "n": 19
+  },
+  {
+   "r": "france",
+   "nom": "franceinfo",
+   "n": 31
+  },
+  {
+   "r": "france",
+   "nom": "Le Monde",
+   "n": 16
+  },
+  {
+   "r": "france",
+   "nom": "20 Minutes",
+   "n": 30
+  },
+  {
+   "r": "france",
+   "nom": "Google Actualités",
+   "n": 34
+  },
+  {
+   "r": "education",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "education",
+   "nom": "Google Actualités",
+   "n": 47
+  },
+  {
+   "r": "education",
+   "nom": "Le Café pédagogique",
+   "n": 10
+  },
+  {
+   "r": "monde",
+   "nom": "France 24",
+   "n": 24
+  },
+  {
+   "r": "monde",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "franceinfo",
+   "n": 20
+  },
+  {
+   "r": "monde",
+   "nom": "RFI",
+   "n": 23
+  },
+  {
+   "r": "monde",
+   "nom": "Google Actualités",
+   "n": 100
+  },
+  {
+   "r": "usa",
+   "nom": "NPR",
+   "n": 10
+  },
+  {
+   "r": "usa",
+   "nom": "The New York Times",
+   "n": 20
+  },
+  {
+   "r": "usa",
+   "nom": "CBS News",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "RMC Sport",
+   "n": 30
+  },
+  {
+   "r": "sport",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "franceinfo sport",
+   "n": 20
+  },
+  {
+   "r": "sport",
+   "nom": "So Foot",
+   "n": 50
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "sport",
+   "nom": "L'Équipe",
+   "n": 100
+  },
+  {
+   "r": "jeux",
+   "nom": "JeuxVideo.com",
+   "n": 20
+  },
+  {
+   "r": "jeux",
+   "nom": "Google Actualités",
+   "n": 55
+  },
+  {
+   "r": "jeux",
+   "nom": "Gamekult",
+   "n": 50
+  },
+  {
+   "r": "cinema",
+   "nom": "AlloCiné",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "20 Minutes",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Monde",
+   "n": 20
+  },
+  {
+   "r": "cinema",
+   "nom": "Télérama",
+   "n": 30
+  },
+  {
+   "r": "cinema",
+   "nom": "franceinfo",
+   "n": 19
+  },
+  {
+   "r": "cinema",
+   "nom": "Le Figaro",
+   "n": 20
+  },
+  {
+   "r": "trends",
+   "nom": "Know Your Meme",
+   "n": 7
+  },
+  {
+   "r": "trends",
+   "nom": "Presse française",
+   "n": 10
+  },
+  {
+   "r": "trends",
+   "nom": "Google Trends",
+   "n": 10
+  },
+  {
+   "r": "trends",
+   "nom": "Presse US",
+   "n": 22
+  },
+  {
+   "r": "trends",
+   "nom": "L'ADN",
+   "n": 10
+  },
+  {
+   "r": "positif",
+   "nom": "Positive News",
+   "n": 2
+  },
+  {
+   "r": "positif",
+   "nom": "Good News Network",
+   "n": 50
+  },
+  {
+   "r": "positif",
+   "nom": "Positivr",
+   "n": 30
+  },
+  {
+   "r": "savoir",
+   "nom": "Futura",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "Sciences et Avenir",
+   "n": 50
+  },
+  {
+   "r": "savoir",
+   "nom": "CNRS Le Journal",
+   "n": 10
+  }
+ ],
+ "items": [
+  {
+   "r": "france",
+   "titre": "Emmanuel Macron s'adresse aux Français lors de ses derniers vœux présidentiels",
+   "resume": "À quatre mois de la fin de son mandat et de l'élection présidentielle de 2027, le chef de l'État a prononcé ses ultimes vœux depuis l'Élysée. Il a défendu son bilan de dix années de présidence tout en concédant ne pas avoir tout réussi. Il a également appelé à l'unité et à l'esprit de résistance.",
+   "cle": "Le président a prononcé son allocution à quatre mois de l'élection présidentielle.",
+   "suivi": [
+    "vœux",
+    "Macron"
+   ],
+   "echos": 4,
+   "image": "https://i.f1g.fr/media/cms/2365x1331_crop/2026/12/31/024b04eca2d1f3bde9156e7c96e747f38140aca6a891698af05523fbce7c6d77.jpg",
+   "credit": "Le Monde.fr",
+   "sources": [
+    {
+     "nom": "Le Monde.fr",
+     "lien": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPenAzTXRuQ2hXdjAtOTlPRzVlOUlneXdlN0dadm40dEhtUDdNX0c4Qm94NGZNZUxxbldZTnc1N2hFMktLaUF2d3I3RTU0WDdjaDBBT0lqdGVtc3NCX0pHRjhOY3VjZnR2aWxHY3VObFU4QUxmXzk4SDZIOV9WMXA1X3M5QmpxUGdia2NpNFRlbFNqUHdzR3pPMVJKbVZMaXFzbTVQX2JJUmJXY2hvUkhXRUxtZHhwM2VuVllfOFpuZVd2R3VvRWRmVDBEM0Y2TGVwcjVrQ0R0TXVfdHdtN3JfdDhveWlJbXVGZmswRmRIXzYzT0ZMb3RGMWhWZVZTRDhTRUwyaHljeHYzXzY1SWZnX0U5YTROWXhoZEZPNHkyZDN6Mll0WG03czZLQ3RnUElJQVZGcGQwbGNSaEpYYUlXV3lYQnBhdTVMRHdiRndkWklnTWd5cU8tRE1SRFRvR1FpTDYtZTd3?oc=5"
+    },
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "La tempête Éric place plus de soixante départements en vigilance orange",
+   "resume": "Le passage de la tempête Éric sur le territoire français entraîne de fortes intempéries dès ce 1er janvier. Les premières rafales touchent l'ouest du pays au matin avant d'importantes précipitations prévues dans le Sud-Ouest. Les autorités invitent les automobilistes à la prudence sur les routes.",
+   "cle": "Plus de 60 départements ont été placés en vigilance orange par Météo-France.",
+   "suivi": [
+    "tempête",
+    "Éric"
+   ],
+   "echos": 3,
+   "image": "https://img.lemde.fr/2026/12/31/436/0/5240/2620/644/322/60/0/1b35bc4_ftp-1-vuvofej922wt-afp-e3q727g.jpg",
+   "credit": "TF1 Info",
+   "sources": [
+    {
+     "nom": "TF1 Info",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZHlxN2dLcDR4aktFZERFSWpxY3J5djlfRnBrVGlzRHFvYi03cVpNdlR6cW03aGJWUkJvX0Vjb0c3M1N1MmozMVc2ekVGYkRFWDhQcEg4dC16Tjl6dVRrZE1rQzFJV0luZk5LODZ6Szlqb1U0bHVTVHpQME9PVGMwd2tXcHoxMk9sZWlUQTl2LW5kb0lPN3BkMGRnTVc3ZWpLZzF1NDFnSzE2aERmbFd3MmR2R3p6bVZvUkc2cTR5c3hFZHFTUU85Y1lZRjUzZUlZ?oc=5"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html"
+    },
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Les prisons françaises enregistrent un nouveau record du nombre de personnes incarcérées",
+   "resume": "La surpopulation carcérale atteint un niveau inédit en France au 1er décembre avec 91 606 personnes détenues. Le parc pénitentiaire ne dispose pourtant que de 63 481 places opérationnelles. Cette saturation contraint près de 9 500 prisonniers à dormir sur des matelas posés à même le sol.",
+   "cle": "Près de 9 500 personnes incarcérées sont contraintes de dormir sur un matelas au sol.",
+   "classe": "Sachant qu'il y a 91 606 détenus pour 63 481 places, combien de prisonniers sont en surnombre dans les établissements français ?",
+   "suivi": [
+    "prisons",
+    "surpopulation"
+   ],
+   "echos": 3,
+   "image": "https://img.20mn.fr/uLmXPjnLTrSylNrClcZkZyk/1200x768_greve-des-surveillants-penitentiaires-devant-la-maison-d-arret-de-douai-le-16-octobre-2026-greuezfrancois-14070523-credit-francois-greuez-sipa-2610161612",
+   "credit": "20 Minutes",
+   "sources": [
+    {
+     "nom": "20 Minutes",
+     "lien": "https://www.20minutes.fr/societe/4272981-20261231-prisons-91-606-detenus-france-bat-enieme-record-carceral?at_medium=display&at_campaign=149"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "france",
+   "titre": "Un appel à la grève illimitée lancé dans les Samu dès début janvier",
+   "resume": "Un syndicat d'urgentistes annonce un mouvement social reconductible à partir du 4 janvier pour alerter sur la situation du service public d'urgence. L'organisation déplore l'absence de mesures gouvernementales et craint pour la sécurité comme pour la continuité des soins. Elle estime faire face à une crise intenable.",
+   "cle": "Le mouvement de grève illimité est prévu pour démarrer le 4 janvier.",
+   "suivi": [
+    "Samu",
+    "grève"
+   ],
+   "echos": 2,
+   "image": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg",
+   "credit": "Orange Actualités",
+   "sources": [
+    {
+     "nom": "Orange Actualités",
+     "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaGlDSUU1VXhlT1BhTXMwUW9UWVNjbGdtQkVmNFJPNmtjVFBNOFh1aS1aLUVmNmRWRUpGdFVNVUxrcFVqTDhaYlFhM09ZTjZwdXVOTV9paUR2Y2hTbGV6TnlJaV9fX2hTYldoU0NRaEhqUS01TERGdzNNVm1JNkhCbzZqbTlDT1JYdW4xYkphRzB5dmRQRFhZYk0weGJ3R1RmWmNONV8xMnR2UkxGU2ZRYXN1X09SZ3cxUVdSemd0VXZuVjc0SzNNVkJIbWJ6NmxJVUg3d21nVEVMZTNkOVVUSnotYUhCVExCcktnV3R0cGQ?oc=5"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "r": "education",
+   "titre": "Parcoursup visé par une cyberattaque revendiquée avant l'ouverture de sa plateforme",
+   "resume": "Le portail d'orientation dans l'enseignement supérieur fait l'objet d'une cyberattaque revendiquée à moins de trois semaines du lancement des inscriptions. Selon des révélations spécialisées, plus de deux millions d'enregistrements auraient fuité. Les services spécialisés enquêtent sur cette entrave aux systèmes de l'État.",
+   "cle": "La fuite annoncée concerne plus de 2 millions d'enregistrements.",
+   "suivi": [
+    "Parcoursup",
+    "cyberattaque"
+   ],
+   "echos": 1,
+   "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/cyberattaque-300x300.png",
+   "credit": "Le Café pédagogique",
+   "sources": [
+    {
+     "nom": "Le Café pédagogique",
+     "lien": "https://www.cafepedagogique.net/2026/12/31/parcoursup-piratee-une-cyberattaque-revendiquee-plus-de-2-millions-de-donnees-concernees/"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Cuba se dit prêt à un dialogue respectueux avec les États-Unis",
+   "resume": "Le président cubain Miguel Díaz-Canel a affirmé sur son compte X qu'un dialogue respectueux restait envisageable avec Washington. Cette prise de parole intervient quelques jours après des frappes américaines sur la capitale La Havane. Le dirigeant estime que les différends bilatéraux peuvent être abordés dans ce cadre.",
+   "cle": "",
+   "suivi": [
+    "Cuba",
+    "Díaz-Canel"
+   ],
+   "echos": 2,
+   "lourd": true,
+   "sources": [
+    {
+     "nom": "RFI",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington"
+    },
+    {
+     "nom": "France 24",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "L'Ukraine et la Russie réalisent un échange de plusieurs centaines de prisonniers",
+   "resume": "Moscou et Kiev ont procédé jeudi à la libération mutuelle de 350 prisonniers de guerre de chaque camp. Cette opération parachève un vaste échange conclu en novembre prévoyant la libération de 3 404 personnes au total. Il s'agit d'une avancée humanitaire significative entre les deux belligérants.",
+   "cle": "L'échange global négocié depuis novembre concerne un total de 3 404 personnes.",
+   "suivi": [
+    "prisonniers",
+    "Ukraine",
+    "Russie"
+   ],
+   "echos": 4,
+   "image": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg",
+   "credit": "France 24",
+   "sources": [
+    {
+     "nom": "France 24",
+     "lien": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie"
+    },
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Kinshasa et la rébellion du FRN s'accordent sur une trêve humanitaire",
+   "resume": "Le gouvernement de la République démocratique du Congo et les rebelles du FRN ont acté un cessez-le-feu d'un mois. Entrée en vigueur au soir du 31 décembre, cette pause humanitaire interrompt les hostilités sur l'ensemble des fronts actifs. L'accord vise à soulager la situation des populations touchées par le conflit.",
+   "cle": "La trêve est conclue pour une durée initiale d'un mois.",
+   "suivi": [
+    "Kinshasa",
+    "FRN"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2026/12/08/655/0/6000/3000/644/322/60/0/d9d22fd_ftp-1-76dmnfwhrezo-2026-12-08t191728z-181867074-rc2k3pateoha-rtrmadp-3-congo-security.JPG",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Le Soudan accuse les autorités éthiopiennes de soutenir une faction paramilitaire",
+   "resume": "Le pouvoir soudanais de Khartoum reproche à l'Éthiopie de faciliter les incursions des Forces de soutien rapide sur son territoire. Cette mise en cause ravive les craintes d'un élargissement du conflit à l'ensemble de la région. Les tensions diplomatiques continuent ainsi de croître entre les deux capitales.",
+   "cle": "",
+   "suivi": [
+    "Soudan",
+    "Éthiopie"
+   ],
+   "echos": 1,
+   "image": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg",
+   "credit": "France 24",
+   "sources": [
+    {
+     "nom": "France 24",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Donald Trump relève à 35 % les droits de douane automobiles canadiens",
+   "resume": "Le président américain a annoncé une forte hausse des taxes douanières sur les véhicules et pièces détachées provenant du Canada. Donald Trump motive cette décision par la volonté de répondre aux prélèvements canadiens qui pèsent sur les constructeurs des États-Unis.",
+   "cle": "Le taux des droits de douane imposés sur les véhicules et pièces canadiennes grimpe à 35 %.",
+   "suivi": [
+    "douane",
+    "Canada",
+    "Trump"
+   ],
+   "echos": 2,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
+   "credit": "CBS News",
+   "sources": [
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+     "nom": "NPR",
+     "lien": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+    }
+   ]
+  },
+  {
+   "r": "usa",
+   "titre": "Lee Zeldin est nommé ambassadeur par intérim des États-Unis à l'ONU",
+   "resume": "Le chef de l'agence de protection environnementale a été choisi par Donald Trump pour exercer par intérim les fonctions d'ambassadeur aux Nations unies. Ancien parlementaire et vétéran de l'armée, Lee Zeldin est un fidèle soutien de la ligne présidentielle. Cette désignation renforce sa visibilité sur la scène diplomatique.",
+   "cle": "",
+   "suivi": [
+    "Lee Zeldin",
+    "ONU"
+   ],
+   "echos": 2,
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
+   "credit": "CBS News",
+   "sources": [
+    {
+     "nom": "CBS News",
+     "lien": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
+    },
+    {
+     "nom": "The New York Times",
+     "lien": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Le Paris Saint-Germain affiche ses grandes ambitions sportives pour l'année 2027",
+   "resume": "Dans son message de vœux, le président Nasser Al-Khelaïfi a dévoilé les priorités du club parisien pour la nouvelle année. L'effectif dirigé par Luis Enrique vise notamment un triplé historique consécutif en Ligue des champions. La Coupe de France et l'avenir de l'enceinte sportive figurent également parmi les principaux chantiers.",
+   "cle": "Le club parisien ambitionne de remporter une troisième Ligue des champions d'affilée.",
+   "suivi": [
+    "PSG",
+    "Ligue des champions"
+   ],
+   "echos": 3,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/31163504/15671321.jpg",
+   "credit": "So Foot",
+   "sources": [
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/psg-nasser-al-khelaifi-adresse-ses-voeux-aux-supporters-et-presente-les-objectifs-de-2027"
+    },
+    {
+     "nom": "RMC Sport",
+     "lien": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/nous-continuerons-a-repousser-les-limites-nasser-al-khelaifi-fixe-les-objectifs-du-psg-en-2027_AV-202612310370.html"
+    },
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2VhSWRiMWRhZHl4WFRoSG9ka3Y5Q241aV9PcEZnbFQ1dWZlMmNFNmZCVVZ6c3JLZ1F3N09ibTFXNWFMVnR3UXpGanZoYjdsU3FNQkQyRXZpT0swb2RfaHRZckdqak9aamRQczJ5Z1dqYWo0OUFBUE9mdk1WVW5DdDBtTnQtY1VPWjIxV3EzdmlzaWhhRE93aG1sMzBYVUxyRDZFSV8ybFYtOFYtenZUaEJRaUxjelNUZlJoZXF4WlZHOUhCZjRsOS1EQWlVRkdzTDJPTjd4cU9kYTI1aTJKX2JkdTBQRGRPclVnSGJKMEJUVzhLS21ISzIzZWpPdms?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Le jeune footballeur Max Dowman signe professionnel avec le club d'Arsenal",
+   "resume": "Le milieu offensif Max Dowman a signé son tout premier contrat professionnel avec Arsenal le jour exact de ses dix-sept ans. La formation londonienne sécurise ainsi l'un de ses plus jeunes talents prometteurs. Cette signature marque une étape charnière pour le jeune joueur anglais.",
+   "cle": "Le joueur a signé son contrat le jour exact de ses 17 ans.",
+   "suivi": [
+    "Dowman",
+    "Arsenal"
+   ],
+   "echos": 2,
+   "foot": true,
+   "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/31144158/15680025.jpg",
+   "credit": "L'Équipe",
+   "sources": [
+    {
+     "nom": "L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDBLaUE2ZEtFV0MxU1gxdjRORXE4WFBHbm12VnpFVlBOQzVwY2VlckJzYWdWa0dVMkU4SFFxbVMyYjg2ZkF5YjVJRXJrOXpjSXhqQXZuQlZRcER6eUJLclRxUHc4MTB0U1RlM2JCdl83NVBHdGFTU1ctQktoVUw2SFd2VmpWSFBPakF5d1FjOVU1THMxY1NOSzFjX0RmREpjcHUzeVNaOHMyQVRwMTlDNmR6RmprM1RPOFJWblo1aEpWXzZj?oc=5"
+    },
+    {
+     "nom": "So Foot",
+     "lien": "https://www.sofoot.com/breves/la-pepite-darsenal-max-dowman-signe-son-premier-contrat-professionnel-a-17-ans"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "La suppression du Pass Sport pour l'année 2027 suscite de vives critiques",
+   "resume": "Amélie Oudéa-Castéra juge très sévèrement la disparition des crédits alloués au Pass Sport dans le budget 2027 promulgué jeudi. Cette aide de cinquante euros aidait de nombreux foyers modestes à régler les licences sportives de leurs enfants. La présidente du Comité national olympique dénonce une décision préjudiciable pour le milieu sportif.",
+   "cle": "Le montant de cette aide financière publique s'élevait à 50 euros par licence.",
+   "classe": "Si une famille utilise cette aide de 50 euros pour payer une licence sportive coûtant 140 euros, quelle somme reste à sa charge ?",
+   "suivi": [
+    "Pass Sport"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/vENoKOvKfEEsWvpMvJKtYeGYmNY/0x378:4800x3078/432x243/filters:format(jpg)/2026/12/31/6b3600373c613771303571.jpg",
+   "credit": "franceinfo sport",
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/le-transfert-du-budget-alloue-au-pass-sport-est-une-erreur-grave-juge-amelie-oudea-castera-presidente-du-comite-national-olympique_8350973.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "Le meneur Nadir Hifi attendu comme la vedette du All Star Game",
+   "resume": "Le basket professionnel tricolore se réunit pour la grande fête annuelle opposant les meilleurs joueurs français aux meilleurs joueurs étrangers du championnat national. Le meneur du Paris Basketball Nadir Hifi est particulièrement attendu pour faire le spectacle sur le parquet.",
+   "cle": "",
+   "suivi": [
+    "Nadir Hifi",
+    "basket"
+   ],
+   "echos": 1,
+   "image": "https://www.franceinfo.fr/pictures/jr76607nXT-6RnH2Dq66_SOMseA/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b363738ac00b420078507.jpg",
+   "credit": "franceinfo sport",
+   "sources": [
+    {
+     "nom": "franceinfo sport",
+     "lien": "https://www.franceinfo.fr/sports/basket/nadir-hifi-l-autre-star-du-basket-francais_8351249.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Nintendo prépare une présentation spéciale dédiée au jeu Metroid Varia le 7 janvier",
+   "resume": "L'éditeur japonais diffusera un Nintendo Direct entièrement consacré au titre Metroid Varia. L'événement est programmé en ligne pour le jeudi 7 janvier à 15 heures. Les amateurs de la série attendent de découvrir les premières informations concrètes sur cette nouvelle aventure.",
+   "cle": "La diffusion en direct est programmée pour le jeudi 7 janvier à 15 h 00.",
+   "suivi": [
+    "Nintendo",
+    "Metroid Varia"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "DL GAMING",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWjFiXzhfNXYwSUIzWV9hSnM2cFN4Um82TGh2T2lGTGdCc3lOT2FnR1F5T1dLSEM4MF9kcmlBMG5MMkllcHFtc2M3ZmNTUUFaZzRlRHFadXVyNU00R1VuOXhLTEt3b2lwVFdOaUZMNkJDUS03ZVBQandLaFFIZkxUODVuMXdqdXdmX1J5bXhSTE5aVlRRbHlLNTZINWgzMXpq?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Quatre titres dont Ghost of Yōtei Legends intègrent le PlayStation Plus en janvier",
+   "resume": "Sony a officialisé le catalogue mensuel mis à la disposition des abonnés de son service de jeux pour démarrer l'année. La sélection comprend exceptionnellement quatre titres au lieu des trois habituels, avec notamment Ghost of Yōtei Legends et Kena : Bridge of Spirits.",
+   "cle": "Quatre jeux sont proposés aux abonnés au lieu des trois habituellement offerts.",
+   "suivi": [
+    "PlayStation Plus",
+    "Ghost of Yōtei"
+   ],
+   "echos": 1,
+   "image": "https://cdn.gamekult.com/optim/images/news/30/3050873708/ps-c7ad56d1__930_300__0-260-1920-882.jpg",
+   "credit": "Gamekult",
+   "sources": [
+    {
+     "nom": "Gamekult",
+     "lien": "https://www.gamekult.com/actualite/le-playstation-plus-passe-deja-a-l-heure-de-2027-ghost-of-yotei-legends-et-kena-bridge-of-spirits-pour-commencer-l-annee-3050873708.html"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Le documentaire You Can See Everything domine les démarrages au box-office en France",
+   "resume": "Le long-métrage consacré à Elizabeth Holmes s'installe en tête des entrées en France avec 44 490 billets vendus. Cette œuvre confronte l'ancienne patronne de la tech à l'humoriste Nathan Fielder dans un registre déroutant. Le film devance plusieurs comédies françaises à l'affiche pour sa première semaine.",
+   "cle": "Le documentaire a réuni 44 490 spectateurs au démarrage de son exploitation.",
+   "suivi": [
+    "You Can See Everything",
+    "Holmes"
+   ],
+   "echos": 2,
+   "image": "https://fr.web.img6.acsta.net/img/20/f8/20f817478f80fc5d92e5965606b0fb93.jpg",
+   "credit": "AlloCiné",
+   "sources": [
+    {
+     "nom": "AlloCiné",
+     "lien": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000239575.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/avis-de-tempete-christian-clavier-embarque-la-joconde-pour-un-voyage-rocambolesque_8350094.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    },
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/cinema/you-can-see-everything-le-jeu-troublant-entre-l-arnaqueuse-de-la-tech-et-un-maitre-du-malaise-20261229"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Un monde entre nous explore les chemins d'une amitié d'enfance au Japon",
+   "resume": "Le cinéaste japonais Kohei Kadowaki signe un film d'animation centré sur les trajectoires contrastées de deux amis de longue date. Le récit suit leurs évolutions respectives de l'enfance jusqu'à l'âge adulte en croisant alternativement leurs regards.",
+   "cle": "",
+   "suivi": [
+    "Un monde entre nous",
+    "Kadowaki"
+   ],
+   "echos": 2,
+   "image": "https://img.lemde.fr/2026/12/28/100/0/5120/2560/644/322/60/0/ba5f346_upload-1-gwq45lr6gnim-desannees.jpg",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/un-monde-entre-nous-les-aleas-d-une-amitie-de-l-enfance-a-l-age-adulte_6826277_3246.html"
+    },
+    {
+     "nom": "franceinfo",
+     "lien": "https://www.franceinfo.fr/culture/cinema/un-monde-entre-nous-une-histoire-d-amitie-enfantine-aux-images-eblouissantes_8346902.html#xtor=RSS-3-%5Bculture%2Fcinema%5D"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Des concours de beauté improvisés dans la rue rassemblent des centaines d'adolescents",
+   "resume": "Des rassemblements informels réunissent de nombreux jeunes dans l'espace public britannique autour de défis d'allure et de style. Les participants se défient en se notant mutuellement sur leur posture et leur tenue vestimentaire. Ces séquences filmées sont ensuite partagées à grande échelle sur les réseaux sociaux.",
+   "cle": "Pour repérer la trend : deux participants se font face dans la rue et comparent leur mâchoire et leur démarche devant un public d'ados.",
+   "suivi": [
+    "mog battles"
+   ],
+   "echos": 1,
+   "image": "https://www.bing.com/th?id=ONUT.PubGbrSN544iOnYy-y0x9A&pid=News&w=800&h=450&c=14",
+   "credit": "TF1 INFO",
+   "sources": [
+    {
+     "nom": "TF1 Info",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdUd6SXNiU3Vvc2pENDZqZk5YdDlFWVltd3VIX2VxdFNUdmlDX3ZZLWVYT21ibmNTV0RlTTYzWmhCOFBVRW9xNFd0TG5WdzJzNkM4UlQydFZKX3habzFiek5TWnlDLUNqenFqa0V6QVRNQl80NTlGRHRDVC1JTjFMa0t1ZG5mdGtrTGZieURZYl9WQkk1cE45cmFCMzEtb0lBS2wxa0pwQWZvSDk5VDllNEFLR3ZhOW5sSXNOUlUxZmRFSHQ4bU1iZy1Ba3VmM2UwcklBZDg4RWZNYWdIS2NXenA2cGRLb28?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "L'expression comportement de lion devient un mème d'autodérision sur les réseaux",
+   "resume": "Une citation de la série Game of Thrones vantant la force solitaire a été reprise de manière parodique par les internautes. La formule sert désormais à illustrer avec dérision des maladresses ou des habitudes gênantes de la vie quotidienne. Les créateurs l'utilisent à l'opposé de son sens héroïque d'origine.",
+   "cle": "Pour repérer la trend : un texte affiche « Lion behavior » en légende d'une habitude banale ou embarrassante du quotidien.",
+   "suivi": [
+    "Lion Behavior"
+   ],
+   "echos": 1,
+   "image": "https://i.kym-cdn.com/editorials/icons/mobile/000/019/042/Lion_Behavior.jpg",
+   "credit": "Know Your Meme",
+   "sources": [
+    {
+     "nom": "Know Your Meme",
+     "lien": "https://knowyourmeme.com/editorials/guides/what-does-lion-behavior-mean-how-lion-became-a-slang-term-and-catchphrase-in-memes-explained"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Un filtre vidéo inspiré d'un manga explose les compteurs sur TikTok",
+   "resume": "Un effet numérique reprenant les codes visuels du personnage de Gojo connaît un engouement massif sur les plateformes de vidéos courtes. L'animation a généré plus de 345 millions de vues en quelques jours. Elle s'impose parmi les tendances visuelles les plus partagées du moment chez les ados.",
+   "cle": "Pour repérer la trend : l'utilisateur filme sa main paume ouverte d'où jaillit une sphère lumineuse violette en rotation.",
+   "suivi": [
+    "Gojo",
+    "Hollow Purple"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "www.mcgoo.com.au",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMm5fbWk1NmZTeWlrTUE5VXp4Y0JnNG1Ga1RzTVZ2SWlEUmRmYjFNdG5IcS1zaGJDanBqNVVubjRhTmlwdWJDRFVVa0k5ZWxCRFhpUWpiMFNXMUp4cFNScm5Ra0RhWjlWVjBWT0VOcnRwejhOdElWZ1EwTHBWVm52YXphR3lwZENaY0h3R3BvR2hfb2dCVjdUdTlHcw?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "positif",
+   "titre": "Le caracal fait son grand retour dans les espaces naturels d'Arabie saoudite",
+   "resume": "Deux caracals d'Arabie ont été réintroduits au sein d'une réserve naturelle saoudienne par des équipes de conservation. Ce félin n'avait plus été recensé dans cette zone du pays depuis les années 1990. Cette libération constitue la première étape d'un vaste programme de restauration écologique de la faune locale.",
+   "cle": "Cette espèce de félin n'avait plus été observée dans le nord-ouest du pays depuis les années 1990.",
+   "suivi": [
+    "caracal",
+    "Arabie"
+   ],
+   "echos": 1,
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+   "credit": "Good News Network",
+   "sources": [
+    {
+     "nom": "Good News Network",
+     "lien": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/"
+    }
+   ]
+  },
+  {
+   "r": "savoir",
+   "titre": "Une usine sous-marine norvégienne exploite la pression des abysses pour dessaler l'eau",
+   "resume": "Une entreprise en Norvège a installé une unité de dessalement immergée à 500 mètres sous le niveau de la mer. En tirant parti de la pression naturelle exercée par les grands fonds marins, l'installation parvient à séparer l'eau du sel avec une dépense d'énergie nettement réduite par rapport aux infrastructures terrestres.",
+   "cle": "L'usine de dessalement est immergée à 500 mètres sous le niveau de la mer pour exploiter la pression naturelle.",
+   "suivi": [
+    "dessalement",
+    "Norvège"
+   ],
+   "echos": 1,
+   "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/05/cover-r4x3w1200-6b08428a9dec2-ar-1747125-tf-68278737-1-normal-jpg.jpg",
+   "credit": "Sciences et Avenir",
+   "sources": [
+    {
+     "nom": "Sciences et Avenir",
+     "lien": "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15"
+    }
+   ]
+  }
+ ],
+ "reserve": [
+  {
+   "r": "france",
+   "titre": "Sébastien Lecornu passe le réveillon aux côtés des militaires en Guyane",
+   "resume": "Le Premier ministre s'est rendu en Guyane pour partager le réveillon du Nouvel An avec les forces armées déployées sur place. Durant ce déplacement, le chef du gouvernement a détaillé plusieurs engagements en faveur de ce territoire ultramarin. Ces annonces ciblent notamment la pauvreté, le chômage et l'insécurité.",
+   "cle": "",
+   "suivi": [
+    "Lecornu",
+    "Guyane"
+   ],
+   "echos": 2,
+   "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/31/93ee3927c2b4d11f2922d37e2cf0348258840cefd5c52d6690ab1ea7589c2c7a.jpg",
+   "credit": "Le Figaro",
+   "sources": [
+    {
+     "nom": "Le Figaro",
+     "lien": "https://www.lefigaro.fr/politique/en-guyane-sebastien-lecornu-reveillonne-avec-les-forces-armees-20261231"
+    },
+    {
+     "nom": "Le Parisien",
+     "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQVVcyWlA4OUJTV0tYOXN3MWg4M2NVaW5yc1Z5UmRNakZfWlpnNjlrWW5XR3ZkdXFibmNjSjB0SWp5WlNxX1AxOUYwYnVrLTJSeExaRGFJelRMaTh2Vnhfc09rUms2SElxVFlJc1d4TEJ4UVVGemxIbHd5NkJNUnFCVjU4Nzd0SDdzYkxEM09yT3hqbTBkYlJpZ3RHRF9NMVlDeGFfRTFTejF6VWJ4SElzc2RVRGhpMWhFNENLMUI1Ti1SM3NITFhuQy1wUHZ1NFhBNjFXMHhHVkpncXJEU3JZb2pRajczZUhIdmV1RWdER21PdlVETGtYMXA4Ykl3TlVkY1NvREs3MTI2NmdXZjZOQlV2YTR4VmdSNGtJX05KS1h0X3ZibUQ3bFNGNnRWelU?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "monde",
+   "titre": "Vladimir Poutine formule des excuses officielles auprès de la présidence finlandaise",
+   "resume": "Le président russe a présenté ses excuses à son homologue Alexander Stubb après le survol de la Finlande par un missile russe. Dans le même temps, Moscou dément toute implication dans l'écrasement d'un drone en Pologne. Le Premier ministre polonais y voit une tentative de fracturer la cohésion des alliés.",
+   "cle": "",
+   "suivi": [
+    "Poutine",
+    "Finlande"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2026/12/28/534/0/5865/2932/644/322/60/0/f5702d6_ftp-1-9kys2cf2blmt-2026-12-28t185928z-791877152-rc25hpa5wfty-rtrmadp-3-ukraine-crisis-russia-finland-putin.JPG",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html"
+    }
+   ]
+  },
+  {
+   "r": "sport",
+   "titre": "L'Hyrox fait son entrée officielle au sein de la fédération de triathlon",
+   "resume": "Cette pratique sportive combinant course à pied et séances d'exercices physiques intègre officiellement la fédération internationale de triathlon. Portée par un fort engouement en ligne, la discipline séduit un public élargi d'adeptes. L'organisation vise désormais une future reconnaissance sur la scène olympique.",
+   "cle": "L'objectif assumé de cette intégration est une reconnaissance olympique.",
+   "suivi": [
+    "Hyrox",
+    "triathlon"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2026/12/22/109/0/3000/1500/644/322/60/0/2bdf1d9_upload-1-81g4s3nbvyvl-sports-sous-influence-hyrox.jpg",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/31/l-hyrox-cette-discipline-qui-mele-running-et-fitness-mise-sur-les-reseaux-sociaux-de-ses-pratiquants-ambassadeurs-pour-muscler-son-business_6826964_3242.html"
+    }
+   ]
+  },
+  {
+   "r": "jeux",
+   "titre": "Le jeu de construction insulaire Risen Isles fera ses débuts sur Steam",
+   "resume": "Les développeurs du jeu de création d'îles Risen Isles annoncent son arrivée sur la boutique Steam pour février 2027. Ce titre mise sur un principe d'aménagement relaxant très proche de l'univers de Townscaper.",
+   "cle": "La sortie sur la plateforme Steam est prévue pour février 2027.",
+   "suivi": [
+    "Risen Isles",
+    "Steam"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "Big N",
+     "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGdkZGNXeGhvbi1xVThMYnZyMHdDNWNhLXRvcHhSMWVZNkxTNkhxMXp1RVZXdFd0R21qMWs1OHRJbzZtaXo1MUNKaUhvZWRLMW9ua0FBQ1lXeWZtaGFGQVNZVGg4UmR4Xy1qbjR0ZnZuekdmR0lNcDJmcGtNTDFvUDZzZXZ2czJEN1VV?oc=5"
+    }
+   ]
+  },
+  {
+   "r": "cinema",
+   "titre": "Le film 9 temples vers le ciel raconte un voyage familial et spirituel",
+   "resume": "Le réalisateur thaïlandais Sompot Chidgasornpongse signe son tout premier long-métrage avec ce récit de pèlerinage collectif. L'histoire embarque les membres d'une même famille à travers un périple spirituel qui sert d'observation sociale. Le film avait été remarqué lors du Festival de Cannes 2026.",
+   "cle": "Ce premier long-métrage a été distingué lors du Festival de Cannes 2026.",
+   "suivi": [
+    "9 temples vers le ciel",
+    "Chidgasornpongse"
+   ],
+   "echos": 1,
+   "image": "https://img.lemde.fr/2026/12/18/38/0/1920/960/644/322/60/0/6f4706b_upload-1-nxb5babopvyq-photo-8.jpg",
+   "credit": "Le Monde",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/9-temples-vers-le-ciel-en-thailande-un-voyage-familial-presque-ordinaire-au-c-ur-du-sacre_6826291_3246.html"
+    }
+   ]
+  },
+  {
+   "r": "trends",
+   "titre": "Manger douze raisins sous la table s'impose comme rituel viral du réveillon",
+   "resume": "Une ancienne coutume de la Saint-Sylvestre a été massivement remise au goût du jour par les jeunes sur les réseaux sociaux. Les utilisateurs se filment en train de consommer douze grains de raisin dissimulés sous une table pour attirer la chance. Ces vidéos humoristiques se sont multipliées lors du passage à la nouvelle année.",
+   "cle": "Pour repérer la trend : la personne s'assoit au sol sous une nappe de table pour manger douze grains de raisin aux douze coups de minuit.",
+   "suivi": [
+    "12 Grapes"
+   ],
+   "echos": 1,
+   "sources": [
+    {
+     "nom": "RVCJ Media",
+     "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VTJKOHFfMi1CLW1XXy1pdmV6eFR2VlRwN3UtTkx0aGxmNnJ1dXNzQ0laSDJhR25WeEVzb1pkRHlKSUQ5ZU1Mb24yZjU5dy0yZmdwSF9WMEpCcVlNTVA2b0Z1ajFjRlE?oc=5"
+    }
+   ]
+  }
+ ]
+}
